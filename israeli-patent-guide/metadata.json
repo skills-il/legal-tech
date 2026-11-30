@@ -38,7 +38,8 @@
     "cursor",
     "chatgpt",
     "openclaw",
-    "gemini-cli"
+    "gemini-cli",
+    "claude-ai"
   ],
   "openclaw": true
 }
