@@ -1,0 +1,42 @@
+{
+  "cycles": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-08",
+      "eval_set": {
+        "file": "eval_queries.txt",
+        "positive": 22,
+        "negative": 13,
+        "edge": 6,
+        "split": "70/30 per section, random.Random(20261208).shuffle, first round(0.7*n) to train",
+        "train": ["P01", "P03", "P05", "P07", "P08", "P09", "P10", "P13", "P14", "P15", "P16", "P19", "P20", "P21", "P22", "N01", "N02", "N05", "N06", "N07", "N10", "N11", "N12", "N13", "E03", "E04", "E05", "E06"],
+        "holdout": ["P02", "P04", "P06", "P11", "P12", "P17", "P18", "N03", "N04", "N08", "N09", "E01", "E02"]
+      },
+      "before": {
+        "train": {"correct": 22, "total": 28, "rate": 0.786, "positive_rate": 1.0, "misses": ["N05 contract review before signing", "N07 tax withheld and net pay on severance", "N11 employer asking about a resignation", "N12 employee tax refund on severance", "N13 spreading tax on severance via Form 161", "E04 business closure dismissing three employees"]},
+        "holdout": {"correct": 11, "total": 13, "rate": 0.846, "positive_rate": 1.0, "misses": ["N04 contract review before signing", "N09 first hire, opening a deductions file and severance deposits"]}
+      },
+      "after_training_refinement": {
+        "train": {"correct": 28, "total": 28, "rate": 1.0},
+        "holdout": {"correct": 12, "total": 13, "rate": 0.923, "misses": ["N09 first hire"]}
+      },
+      "after_cross_skill_step": {
+        "note": "Phase 2.7 rule 4 cross-skill check against the new sibling israeli-first-employee-hiring-kit (which already routes dismissals here) added 'hiring' to the boundary. N09 is a holdout query, so the holdout figure below is no longer blind.",
+        "train": {"correct": 28, "total": 28, "rate": 1.0},
+        "holdout": {"correct": 13, "total": 13, "rate": 1.0}
+      },
+      "changes": [
+        "Boundary added in EN, HE and display_description: reviewing a contract before signing, a resignation, hiring, net pay (israeli-payroll-calculator), tax on severance, several dismissals at once or a business closure, and an employee preparing for their own hearing.",
+        "'mass layoffs' widened to 'several dismissals, closures': the skill stops at intake item 10 on any multi-employee dismissal, not only a mass one.",
+        "Length paid for by dropping '(1 to 20 staff)' / '1 עד 20 עובדים', 'offline' / 'שעובד בלי אינטרנט', and shortening the why-sentence. Legal opening clause untouched. Final raw quoted length: EN 949, HE 950."
+      ],
+      "lessons": [
+        "Every training miss was a negative sharing vocabulary with the skill (Section 14, notice, severance, Form 161, final pay). Positives were never the problem; the boundary was.",
+        "Form 161 is in scope for the employer's data sheet but out of scope for the employee's tax choices; the description now says 'tax on severance' so a spreading or refund question does not ride in on '161'.",
+        "Resignation was excluded in the body (calculator exit 4) but not in the description, so an employer asking what a resigning employee is owed would have been routed here.",
+        "The 950 cap was nearly spent before the edit (EN 947); headcount and 'offline' carried little routing value and were the cheapest cuts.",
+        "israeli-employment-contract-reviewer is named by function, not slug, to stay inside the cap; revisit if the cap is ever raised."
+      ]
+    }
+  ]
+}

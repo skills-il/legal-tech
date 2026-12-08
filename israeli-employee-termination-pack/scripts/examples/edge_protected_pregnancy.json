@@ -1,0 +1,24 @@
+{
+  "start_date": "2019-03-01",
+  "notice_date": "2026-12-15",
+  "notice_mode": "pay_in_lieu",
+  "pay_basis": "monthly",
+  "monthly_wage": 12000,
+  "position_scope": 1.0,
+  "section14_periods": [
+    {
+      "from": "2019-09-01",
+      "to": "end",
+      "rate_pct": 6.0,
+      "deposit_share": 1.0
+    }
+  ],
+  "non_section14_severance_balance": 0,
+  "vacation_balance_days": 9,
+  "vacation_accrual": "net5",
+  "havraa_paid_through": "2026-06-30",
+  "last_salary_owed": 5806.45,
+  "protected": {
+    "pregnant": true
+  }
+}

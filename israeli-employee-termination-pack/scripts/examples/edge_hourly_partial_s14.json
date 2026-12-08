@@ -1,0 +1,23 @@
+{
+  "start_date": "2025-07-01",
+  "notice_date": "2026-12-01",
+  "notice_mode": "work",
+  "pay_basis": "hourly",
+  "hourly_rate": 45,
+  "avg_monthly_hours": 120,
+  "position_scope": 0.66,
+  "section14_periods": [
+    {
+      "from": "2025-07-01",
+      "to": "end",
+      "rate_pct": 6.0,
+      "deposit_share": 0.8
+    }
+  ],
+  "vacation_balance_days": 5,
+  "vacation_accrual": "net5",
+  "hourly_best3_months_total": 17550,
+  "havraa_paid_through": "2026-06-30",
+  "last_salary_owed": 0,
+  "protected": {}
+}

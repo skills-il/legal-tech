@@ -1,0 +1,49 @@
+{
+  "display_name": {
+    "he": "חבילת פיטורי עובד למעסיק",
+    "en": "Employee Termination Pack for Employers"
+  },
+  "display_description": {
+    "he": "מכין מסמכים לבדיקת המעסיק, ואינו מחליף עורך דין לדיני עבודה. מוביל מעסיק קטן (מרפאה, חנות, משרד) בפיטורי עובד אחד לפי הסדר שהחוק מחייב: קודם בדיקה אם העובד מוגן (היריון, טיפולי פוריות, חופשת לידה, מילואים, מחלה) ועצירה מוחלטת אם כן, אחר כך הזמנה לשימוע, פרוטוקול ומכתב החלטה, ובסוף גמר חשבון עם מחשבון מצורף: הודעה מוקדמת לפי הטבלה החודשית או השעתית, פיצויי פיטורים והפער שנשאר כשסעיף 14 כיסה רק חלק, פדיון חופשה ודמי הבראה לפי התעריף של כל שנה, וגם מכתב שחרור לקופה, דף נתונים לטופס 161 ומועדי התשלום. מתי להשתמש: כשמחליטים להיפרד מעובד ורוצים לעשות את זה נכון לפני שמוסרים מכתב כלשהו. למה זה חשוב: פיטורים של עובד מוגן בלי היתר בטלים, שימוע שנעשה כלאחר יד והשלמת פיצויים שלא שולמה הם המקור לרוב התביעות נגד מעסיקים קטנים. לא מיועד לעובד שבודק את הזכויות של עצמו או מתכונן לשימוע שלו (israeli-workplace-rights-navigator), לניסוח חוזה עבודה (israeli-employment-contracts) או לבדיקת חוזה לפני חתימה, להתפטרות, לגיוס עובד, לשכר נטו (israeli-payroll-calculator), למס על הפיצויים, או לפיטורי כמה עובדים יחד, לסגירת עסק ולמקומות עבודה עם הסכם קיבוצי.",
+    "en": "Prepares documents for the employer to review, does not replace a labor lawyer. Walks a small employer (clinic, shop, office) through letting one employee go in the order the law requires: first a check whether the employee is protected (pregnancy, fertility treatment, birth leave, reserve duty, sick leave), with a hard stop if so; then the hearing invitation, minutes and decision letter; then the final pay with a bundled calculator for notice under the monthly or hourly table, severance and the gap left when Section 14 covered only part, vacation redemption and havraa at each year's rate, plus the pension-fund release letter, a Form 161 data sheet and the payment deadlines. Use when you have decided to let an employee go and want to do it right before any letter is handed over. Why it matters: dismissing a protected employee without a permit is void, and a token hearing or an unpaid severance top-up is where most claims against small employers come from. Not for an employee checking their own rights or preparing for their own hearing (israeli-workplace-rights-navigator), drafting an employment contract (israeli-employment-contracts) or reviewing one before signing, a resignation, hiring, net pay (israeli-payroll-calculator), tax on severance, or dismissing several employees at once, closing the business, or unionised workplaces with a collective agreement."
+  },
+  "tags": {
+    "he": ["פיטורים", "שימוע", "פיצויי פיטורים", "סעיף 14", "גמר חשבון", "מעסיקים"],
+    "en": ["dismissal", "hearing", "severance", "section-14", "final-pay", "employers"]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+    "https://he.wikisource.org/wiki/חוק_פיצויי_פיטורים",
+    "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+    "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+    "https://www.kolzchut.org.il/he/שימוע_לפני_פיטורים",
+    "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+    "https://www.kolzchut.org.il/he/דמי_הבראה",
+    "https://www.gov.il/he/service/notice-of-retirement"
+  ],
+  "domain_checklist_version": 1
+}

@@ -1,0 +1,1213 @@
+{
+  "skill_slug": "israeli-employee-termination-pack",
+  "schemaVersion": "1.0",
+  "generated_at": "2026-12-08",
+  "claims": [
+    {
+      "id": "notice-monthly-y1-first6",
+      "claim": "Prior Notice Law Section 3 (סעיף 3): monthly worker, first 6 months, one day per month worked",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "של יום אחד בשל כל חודש עבודה;",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-monthly-y1-7to12",
+      "claim": "Prior Notice Law Section 3: months 7 to 12, 6 days plus 2.5 days per month",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "של 6 ימים, בתוספת של יומיים וחצי בשל כל חודש עבודה בתקופה האמורה;",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-after-y1",
+      "claim": "Prior Notice Law: monthly worker after the first year, one month",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לאחר שנת עבודתו הראשונה",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-hourly-y2",
+      "claim": "Prior Notice Law Section 4 (סעיף 4): hourly worker second year, 14 days plus one day per two months",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "של 14 ימים, בתוספת של יום אחד בשל כל שני חודשי עבודה בשנה האמורה;",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-hourly-y3",
+      "claim": "Prior Notice Law Section 4: hourly worker third year, 21 days plus one day per two months; after year 3 one month",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "של 21 ימים, בתוספת של יום אחד בשל כל שני חודשי עבודה בשנה האמורה;",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-cert-14-days",
+      "claim": "Prior Notice Law Section 8 (סעיף 8): written employment-period certificate within 14 days of the last work day or 7 days of a written request",
+      "claim_type": "deadline",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הודעה_מוקדמת_לפיטורים_ולהתפטרות",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עד תום ארבעה עשר ימים מיום העבודה האחרון של העובד או עד תום שבעה ימים מיום דרישת העובד בכתב, לפי המוקדם מביניהם",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-in-lieu-div30",
+      "claim": "Pay in lieu of notice: monthly wage divided by 30 per notice day",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "כדי לחשב את ערך תמורת ההודעה המוקדמת יש לחלק את שכרו החודשי של העובד ב-30 ולהכפיל את השכר היומי ב-23.",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-partial-months",
+      "claim": "Partial months are not counted for notice seniority",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "ויומיים וחצי בגין כל חודש עבודה מלא נוסף (חלקי חודש אינם נלקחים בחשבון).",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-calendar-days",
+      "claim": "Notice is counted in calendar days (example 13.5 days)",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "המשמעות היא שהעובד זכאי לקבל מהמעסיק הודעה בכתב על פיטוריו 13.5 ימים קלנדריים מראש.",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-unpaid-leave",
+      "claim": "Unpaid leave does not count toward notice seniority",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "תקופה שבה שהה העובד בחופשה ללא תשלום, אינה נספרת לצורך חישוב הוותק של העובד.",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-vacation-14",
+      "claim": "Vacation may overlap notice only in good faith, and at least 14 notice days stay free of vacation",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "ובתנאי שלפחות 14 ימים מתוך תקופת ההודעה המוקדמת לא ינוצלו לחופשה",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-hourly-base",
+      "claim": "Hourly worker with varying hours: pay in lieu uses average monthly hours over the whole employment",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "יש לחשב את ממוצע שעות עבודתו החודשיות של העובד לאורך כל תקופת העסקתו",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-ordinary-wage",
+      "claim": "Pay in lieu base is the ordinary wage as computed for severance",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בסיס השכר לחישוב פיצוי הודעה מוקדמת הוא \"השכר הרגיל\" של העובד כפי שהוא מחושב לפיצויי פיטורים",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-s12-rate",
+      "claim": "Severance Pay Law Section 12 (סעיף 12): one month wage per year for a monthly worker, partial year proportional",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שכר חודש אחד לכל שנת עבודה בעובד במשכורת אצל מעסיק, או באותו מקום עבודה, ושכר שבועיים לכל שנת עבודה בעובד בשכר כאמור; חלק של שנה שלאחר שנת עבודה מזכה את העובד בפיצויים יחסיים",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-wage-worker-1983",
+      "claim": "Severance regulations 1983: wage (hourly/daily) worker gets one month wage per year",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_פיצויי_פיטורים_(שיעורי_פיצויי_פיטורים_לעובד_בשכר)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שכר חודש אחד לכל שנת עבודה אצל אותו מעביד או באותו מקום עבודה.",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-hourly-avg-scope",
+      "claim": "Hourly worker with varying hours: severance wage uses average scope over the whole employment",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/פיצויי_הפיטורים_לעובד_שעתי_אשר_היקף_שעות_עבודתו_משתנה,_יחושבו_לפי_היקף_המשרה_הממוצע_בכל_תקופת_העסקתו",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "ייעשה לפי ממוצע חלקיות המשרה של העובד לאורך כל תקופת העסקתו",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-s14-833",
+      "claim": "Section 14 (סעיף 14) deposits replace full severance only at 8.33% monthly",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "ההפרשות יהוו תחליף למלוא סכום הפיצויים רק בתנאי שהמעסיק הפריש את מלוא פיצויי הפיטורים - 8.33% מדי חודש.",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-s14-233-notice",
+      "claim": "Employer depositing an extra 2.33% may notify the fund in writing with a copy to the employee",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מעסיק שמפריש לרכיב הפיצויים גם 2.33% השלמת פיצויי הפיטורים (כך שסה\"כ הוא מפריש 8.33% מהשכר לרכיב הפיצויים), רשאי להודיע בהודעה בכתב לקופה עם העתק לעובד",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-s14-example",
+      "claim": "Kolzchut worked example: 2.33% gap x last salary 10,000 x 60 months = 13,980",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "כלומר 13,980 ₪ ((2.33% כפול 10,000 כפול 60).",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-s14-late-start",
+      "claim": "Years with no deposit: last salary times the years without deposits",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "הפיצויים יחושבו על פי השכר האחרון של העובד לפני פיטוריו כפול מספר השנים שעבורן לא בוצעה הפרשה לקופה.",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-s14-law-text",
+      "claim": "Severance Pay Law Section 14 text: fund payment replaces severance only by collective agreement or ministerial approval",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יבוא במקום פיצויי פיטורים אלא אם נקבע כך בהסכם הקיבוצי",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-6pct-2017",
+      "claim": "Extension order since January 2017: 18.5% total, employer 6.5% benefits and 6% severance",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "החל ממשכורת ינואר 2017, שיעור ההפרשות הוא 18.5% מהשכר, מתוכם 6% על חשבון העובד והיתר (12.5%) על חשבון המעסיק (6.5% הפרשות מעסיק לרכיב תגמולים ו-6% הפרשות מעסיק לרכיב פיצויים).",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-2008-start",
+      "claim": "Mandatory pension deposits began in 2008",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "החל משנת 2008 יש לבטח כל עובד בביטוח פנסיוני",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-2008-first-rate",
+      "claim": "First phase-in rate from 01.01.2008 for the severance component was 0.834%",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "01.01.2008 0.833% 0.833% 0.834% 2.5%",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-avg-wage-cap",
+      "claim": "Deposits may be computed on the average wage, 13,769 as of 2026, if lower than the actual wage",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "השכר הממוצע במשק (13,769 ₪ נכון ל-2026), לפי הנמוך מבין השניים.",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-6-month-wait",
+      "claim": "A worker with no prior pension is entitled only after 6 months",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "הוא יהיה זכאי לביטוח הפנסיוני רק לאחר שחלפו 6 חודשים מהיום שהתחיל את עבודתו באותו מקום עבודה",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-prior-fund-day-one",
+      "claim": "A worker who already had an active pension fund when hired is entitled to deposits from the first day",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "הוא יהיה זכאי להפרשות לביטוח פנסיוני כבר מיומו הראשון בעבודה, כלומר לא תחול עליו תקופת המתנה",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-pre2008",
+      "claim": "Before 2008 severance was last salary times years; employer who began depositing in 2008 pays the undeposited share",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/חישוב_פיצויי_פיטורים_לעובד_שהחל_לעבוד_לפני_שנת_2008",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מעסיק שהתחיל להפריש בשנת 2008 חלק מפיצויי הפיטורים באופן שוטף לביטוח הפנסיוני ישלם פיצויי פיטורים לפי החלק היחסי שלא הופרש",
+      "confidence": "high"
+    },
+    {
+      "id": "late-sev-15-days",
+      "claim": "Protection of Wages Law Section 20 (סעיף 20): severance is late if unpaid within 15 days of the due date",
+      "claim_type": "deadline",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "יראו פיצויי פיטורים כמולנים אם לא שולמו תוך 15 ימים מהמועד לתשלומם",
+      "confidence": "high"
+    },
+    {
+      "id": "late-sev-20pct",
+      "claim": "After day 30: linkage plus 20% per month on severance",
+      "claim_type": "rate",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בתוספת 20% על הסכום הכולל של פיצויי הפיטורים והפרשי ההצמדה כאמור בעד כל חודש שבו לא שולמו פיצויי הפיטורים",
+      "confidence": "high"
+    },
+    {
+      "id": "late-sev-16-30",
+      "claim": "Days 16 to 30: linkage differentials only",
+      "claim_type": "rate",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שולמו פיצויי הפיטורים בתקופה שבין היום הששה עשר לבין היום השלושים שלאחר המועד לתשלומם",
+      "confidence": "high"
+    },
+    {
+      "id": "wages-s12-final",
+      "claim": "Final salary is due on the date it would have been due had the employee kept working (Section 12)",
+      "claim_type": "deadline",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "חדל עובד להיות מועסק על ידי מעסיקו, ישולם שכרו במועד שבו היה משתלם לפי הסעיפים 9, 10 או 11, אילו המשיך לעבוד.",
+      "confidence": "high"
+    },
+    {
+      "id": "wages-9th-day",
+      "claim": "Wage paid after the ninth day after the due date is late, so lateness runs from the tenth day",
+      "claim_type": "deadline",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "היום התשיעי שלאחר המועד לתשלום שכר העבודה או הקצבה",
+      "confidence": "high"
+    },
+    {
+      "id": "wages-s9-monthly",
+      "claim": "Monthly wage is due at the end of the month it is paid for (Section 9)",
+      "claim_type": "deadline",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שכר עבודה המשתלם על בסיס של חודש ישולם עם תום החודש בעדו הוא משתלם.",
+      "confidence": "high"
+    },
+    {
+      "id": "late-wage-17",
+      "claim": "Late wage compensation: 5% for the first week, 10% per week after",
+      "claim_type": "rate",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנת_השכר",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בעד השבוע הראשון שלאחר המועד לתשלום שכר העבודה",
+      "confidence": "high"
+    },
+    {
+      "id": "release-letter-15",
+      "claim": "Release letter to the fund within 15 days of the severance due date",
+      "claim_type": "deadline",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "את המכתב יש למסור לעובד בתוך 15 יום מהמועד שבו היו אמורים הפיצויים להיות משולמים.",
+      "confidence": "high"
+    },
+    {
+      "id": "release-no-waiver",
+      "claim": "Employer may not demand a waiver as a condition for severance or the release letter",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אסור למעסיק לדרוש מהעובד לחתום על כתב ויתור (מסמך שבו העובד מוותר על זכויותיו) כתנאי לקבלת פיצויי פיטורים או כתנאי לקבלת מכתב שחרור כספים.",
+      "confidence": "high"
+    },
+    {
+      "id": "release-4-months",
+      "claim": "If employer gives no position within 4 months the employee may withdraw",
+      "claim_type": "deadline",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "המעסיק לא העביר את עמדתו לחברה שמנהלת את קופת הגמל או את הביטוח הפנסיוני תוך 4 חודשים ממועד סיום יחסי העבודה",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-part-a",
+      "claim": "Form 161 (טופס 161): employer fills Part A and gives it to the employee",
+      "claim_type": "form",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "על המעסיק למלא את חלק א' בטופס 161 ולמסור אותו לעובד.",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-govil",
+      "claim": "Form 161 new version mandatory since 1 January 2024",
+      "claim_type": "form",
+      "source_url": "https://www.gov.il/he/service/notice-of-retirement",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מעסיקים מחויבים להודיע על פרישה מעבודה של עובדיהם באמצעות טופס 161 החדש.",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-govil-deliver",
+      "claim": "Completed Form 161 goes to the assessing officer and to the employee",
+      "claim_type": "form",
+      "source_url": "https://www.gov.il/he/service/notice-of-retirement",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לאחר שתסיימו למלא את הטופס, עליכם למסור את הטופס המלא: לפקיד השומה בו מתנהל תיק הניכויים שלהם. ובנוסף, לעובדים, לשאריהם או לנציגיהם.",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-digital",
+      "claim": "Digital Form 161 reporting system for employers",
+      "claim_type": "form",
+      "source_url": "https://www.gov.il/he/service/system-reporting-job-departures",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שירות זה מאפשר למעסיקים לדווח דיגיטלית את נתוני הפרישה של עובדיהם (חלק א' בטופס 161)",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-reasonable",
+      "claim": "Form 161 delivered and severance paid within reasonable time: no late-severance compensation",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/אם_המעסיק_המציא_לעובד_טופס_161_ושילם_לו_פיצויים_תוך_זמן_סביר,_העובד_לא_יהיה_זכאי_לפיצויי_הלנת_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שחרור כספי הפיצויים מחייב על פי דיני המס בהמצאת טפסי 161 (דיווח מעסיק)",
+      "confidence": "high"
+    },
+    {
+      "id": "hearing-notice-time",
+      "claim": "Hearing: 24 hours or even 2 work days held insufficient notice",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/שימוע_לפני_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "פרק זמן של 24 שעות או אפילו 2 ימי עבודה אינם מספיקים",
+      "confidence": "high"
+    },
+    {
+      "id": "hearing-rep",
+      "claim": "Employee may bring a representative: lawyer, committee rep, family member",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/שימוע_לפני_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "העובד רשאי להזמין לשימוע נציג מטעמו: עו\"ד, נציג ועד עובדים, בן משפחה וכד'",
+      "confidence": "high"
+    },
+    {
+      "id": "hearing-open-mind",
+      "claim": "Listen with an open mind; appointing a replacement before the hearing signals a closed mind",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/שימוע_לפני_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מינוי מחליף לעובד טרם השימוע או הודעת פיטורים תוך כדי השימוע או זמן קצר מאוד לאחר השימוע, עלולים להצביע על כך שהמעסיק לא שקל בפתיחות את טענות העובד ולא בדק אותן.",
+      "confidence": "high"
+    },
+    {
+      "id": "hearing-minutes",
+      "claim": "Minutes: record employee response, employee signs with date, copy given",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/שימוע_לפני_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "על המעסיק להחתים את העובד על הפרוטוקול בציון התאריך שבו התקיים השימוע, ולמסור עותק ממנו לעובד.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-rate-2026",
+      "claim": "Havraa private sector 451.5 per day for havraa year 2026 (1.7.2025 to 30.6.2026), previous rate 418",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "תעריף דמי ההבראה התעדכן ביום 18.08.2026 לגבי התקופה שהחל מ-1.7.2025 ועד 30.6.2026. מעסיקים שכבר שילמו דמי הבראה עבור תקופה זו לפי התעריף הישן (418 ש\"ח), יצטרכו לשלם הפרשים לסכום העדכני של 451.5 ש\"ח.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-public",
+      "claim": "Public sector havraa 511.6",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "דמי ההבראה במגזר הציבורי עומדים על 511.6 ש\"ח",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-12-months",
+      "claim": "Havraa entitlement after 12 months, retroactive from day one",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לאחר שהשלים העובד שנת עבודה (12 חודשים) אצל המעסיק, הוא זכאי לתשלום דמי הבראה רטרואקטיבית, החל מיום עבודתו הראשון.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-table",
+      "claim": "Havraa days: year 1 5, years 2-3 6, 4-10 7, 11-15 8, 16-19 9, 20+ 10",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שנה ראשונה 5 ימים שנה שנייה ושנה שלישית 6 ימים שנים רביעית עד עשירית 7 ימים שנים אחת עשרה עד חמש עשרה 8 ימים שנים שש עשרה עד תשע עשרה 9 ימים שנה עשרים ואילך 10 ימים",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-prorata",
+      "claim": "Havraa pro rata to scope and partial year",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "דמי ההבראה מחושבים באופן יחסי לפי חלקיות המשרה ובאופן יחסי לתקופת העסקה חלקית במהלך השנה.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-hourly-42",
+      "claim": "Hourly havraa: weekly hours x days x rate / 42",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מספר שעות העבודה השבועיות של העובד X מספר ימי הבראה לפי הוותק X שווי יום הבראה, וכל זאת חלקי 42.",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-div-2167",
+      "claim": "Vacation day value, 5-day week: monthly wage / 21.67",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_עבור_ימי_חופשה_שלא_נוצלו_(פדיון_חופשה_שנתית)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "במקומות שעובדים בהם 5 ימים בשבוע - שווי יום החופשה הוא השכר החודשי חלקי 21.67.",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-hourly-best3",
+      "claim": "Hourly vacation day value: the 3 CONSECUTIVE fullest months of the last 12",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_עבור_ימי_חופשה_שלא_נוצלו_(פדיון_חופשה_שנתית)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שווי יום חופשה לעובד בשכר שעתי יחושב לפי 3 חודשי העבודה הרצופים המלאים ביותר (3 חודשים רצופים שבהם עבד הכי הרבה ימים בהשוואה לכל החודשים האחרים) מתוך 12 החודשים האחרונים.",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-statute-16",
+      "claim": "Annual Leave Law Section 3 (סעיף 3): 16 days for each of the first 5 years",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_חופשה_שנתית",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בעד כל אחת מ־5 השנים הראשונות",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-statute-28",
+      "claim": "Annual Leave Law: from year 8 one more day per year up to 28",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_חופשה_שנתית",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בעד השנה השמינית ואילך",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-pregnancy",
+      "claim": "Pregnancy, 6 months tenure: no dismissal without permit from the Employment of Women Law commissioner, never because of pregnancy (Section 9, סעיף 9)",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורי_עובדת_בהיריון",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם העובדת מועסקת לפחות 6 חודשים אצל אותו מעסיק או באותו מקום עבודה, אסור לפטר אותה מכל סיבה שהיא אלא בהיתר מאת הממונה על חוק עבודת נשים",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-women-s9",
+      "claim": "Employment of Women Law Section 9 text: pregnant worker with six months tenure",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובדת שהיא בהריון וטרם יצאה לתקופת לידה והורות אלא בהיתר",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-maternity-absolute",
+      "claim": "During birth leave the ban is absolute, no permit",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורי_עובד/ת_במהלך_חופשת_לידה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "איסור זה הוא מוחלט, ואין למעסיק אפשרות לבקש היתר פיטורים מהממונה על חוק עבודת נשים במשרד העבודה.",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-60-after",
+      "claim": "60 days after birth leave: no dismissal without a permit (see prot-60-after-closure for when a permit is possible)",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורי_עובד/ת_לאחר_חופשת_לידה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אסור למעסיק לפטר עובד או עובדת במשך 60 ימים מתום חופשת לידה ללא היתר.",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-fertility-150",
+      "claim": "Fertility treatment: during absence and 150 days after, within two years",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/בקשה_להיתר_לפיטורים_או_פגיעה_בהיקף_משרה_לפי_חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בתקופת ההיעדרות לצורך הטיפולים ובמשך 150 ימים לאחר תום ההיעדרות, כל עוד לא עברו שנתיים מיום תחילת ההיעדרות באותו מקום עבודה.",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-reserve",
+      "claim": "Reserve duty: no dismissal during service without the Defence Ministry employment committee permit",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורים_או_פגיעה_בתנאי_העסקת_עובדים_שיצאו_לשירות_מילואים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אסור לפטר עובד מכל סיבה שהיא במהלך שירות המילואים אלא בהיתר מוועדת התעסוקה במשרד הביטחון",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-reserve-30",
+      "claim": "More than two consecutive days: 30 days after service also protected",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורים_או_פגיעה_בתנאי_העסקת_עובדים_שיצאו_לשירות_מילואים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עובד ששירת במילואים מעל יומיים רצופים, אסור לפטר במשך 30 ימים מתום השירות, אלא באישור ועדת התעסוקה במשרד הביטחון",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-spouse-reserve",
+      "claim": "Temporary order from 29.4.2026: parent of a child whose spouse serves in reserves, protected during service and 14 days after, with conditions",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בתקופת שירותו במילואים של בן זוגו או הורהו האחר של ילדו או בתקופה של 14 ימים לאחר תום שירות המילואים אלא בהיתר מאת ועדת התעסוקה",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-spouse-21",
+      "claim": "Spouse protection applies when service is emergency or at least 21 consecutive days, and the employee notified in writing within 3 work days",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שירות המילואים הוא בנסיבות חירום לפי סעיף 8 לחוק שירות המילואים או שמשכו בפועל או משכו הצפוי הוא 21 ימים רצופים לפחות;",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-sick",
+      "claim": "Sick Pay Law Section 4A (סעיף 4א): no dismissal of an employee absent sick within accrued sick-pay entitlement",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_דמי_מחלה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מעסיק לא יפטר עובד שנעדר מעבודתו עקב מחלתו, במהלך תקופת הזכאות לדמי מחלה הצבורה לו לפי חוק זה או לפי הסכם קיבוצי",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-dispute-3y",
+      "claim": "Wrong payslip balance: current year plus the three previous years",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_עבור_ימי_חופשה_שלא_נוצלו_(פדיון_חופשה_שנתית)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם יתרת ימי החופשה שמופיעה בתלוש אינה נכונה, העובד יהיה זכאי לתשלום עבור כל ימי החופשה שנצברו בשנה הנוכחית ובשלוש השנים הקודמות לה ושלא נוצלו.",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-div-25",
+      "claim": "6-day week: monthly wage / 25",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_עבור_ימי_חופשה_שלא_נוצלו_(פדיון_חופשה_שנתית)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "במקומות שעובדים בהם 6 ימים בשבוע - שווי יום החופשה הוא השכר החודשי חלקי 25.",
+      "confidence": "high"
+    },
+    {
+      "id": "vac-div-30",
+      "claim": "Calendar-day accrual: monthly wage / 30",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_עבור_ימי_חופשה_שלא_נוצלו_(פדיון_חופשה_שנתית)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שווי יום חופשה הוא השכר החודשי חלקי 30.",
+      "confidence": "high"
+    },
+    {
+      "id": "hearing-mandatory-private",
+      "claim": "Hearing is mandatory in both the public and the private sector",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/מדריך_בנושא_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "תהליך השימוע הוא חובה גם במגזר הציבורי וגם במגזר הפרטי.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-year-july",
+      "claim": "Private-sector havraa rate changes in July and applies until end of June the following year",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "גובה דמי ההבראה במגזר הפרטי משתנה בדרך כלל בחודש יולי, וחל מחודש יולי עד לתום חודש יוני בשנה שאחריה.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-7-years",
+      "claim": "Havraa redemption claim covers the 7 years before filing",
+      "claim_type": "deadline",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עובד שסיים את העסקתו רשאי לתבוע פדיון דמי הבראה עבור 7 השנים שקדמו למועד הגשת התביעה.",
+      "confidence": "high"
+    },
+    {
+      "id": "s14-2014-6pct",
+      "claim": "From 2014 the extension order requires 6% to the severance component and Section 14 applies automatically to it",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בהתאם לצו ההרחבה, החל משנת 2014 חלה על המעסיק חובה להפריש 6% מהשכר לרכיב הפיצויים בקופת הגמל או בקרן הפנסיה וההסדר של סעיף 14 חל באופן אוטומטי על הפרשה זו.",
+      "confidence": "high"
+    },
+    {
+      "id": "s14-gap-per-year",
+      "claim": "Top-up per year: difference between 8.33% and the rate deposited that year, times the last wage",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/סעיף_14_לחוק_פיצויי_פיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "(ההפרש בין 8.33% מהשכר ובין שיעור ההפרשות שבוצע בכל שנה) במכפלת השכר האחרון",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-60-after-closure",
+      "claim": "Within 60 days after birth leave (Employment of Women Law s.9(c)(1a)) a permit is possible only if unrelated to the birth AND the business stopped operating, or the employer was declared bankrupt or put into liquidation",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עסקו של המעסיק חדל לפעול או שהמעסיק הוכרז כפושט רגל",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-60-after-conditions",
+      "claim": "s.9(c)(1a): 60 days after birth and parenting leave, no dismissal and no notice dated inside it, permit only if all conditions are met",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובדת או עובד בתקופה של 60 ימים לאחר תום תקופת הלידה וההורות או לאחר תום ימי ההיעדרות, כאמור בפסקה (1), לפי העניין, ולא ייתן הודעת פיטורים למועד החל בתקופה האמורה, אלא בהיתר מאת שר התעשיה המסחר והתעסוקה; השר לא יתיר פיטורים לפי פסקה זו אלא אם כן שוכנע כי מתקיימים כל אלה:",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-maternity-no-notice",
+      "claim": "During birth and parenting leave and s.7(c)(2)/(c2) absences: no dismissal and no notice dated to take effect inside them",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובדת או עובד בתקופת לידה והורות או בימי היעדרם מעבודה לפי סעיף 7(ג)(2) או (ג2) , ולא ייתן הודעת פיטורים למועד החל בתקופות האמורות.",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-post-birth-absence",
+      "claim": "s.9(c)(2): absences under s.7(c)(1c), (d)(1), (d1) and 60 days after: permit required, never if related",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובד או עובדת, בימי העדרם מהעבודה לפי סעיף 7(ג)(1ג), (ד)(1) או (ד1) או במשך תקופה של שישים ימים לאחר תום ההיעדרות כאמור, ולא יתן הודעת פיטורים למועד החל בתקופות האמורות, אלא בהיתר",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-temp-order-unpaid-header",
+      "claim": "Temporary order 31.3.2026 to 31.3.2027 (Employment of Women Law s.9(c)(2c))",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "(הוראת שעה מיום 31.3.2026 עד יום 31.3.2027):",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-temp-order-unpaid",
+      "claim": "Unpaid leave of the set length inside the 60-day window is not counted toward the 60 days",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא תובא תקופת החופשה ללא תשלום במניין 60 הימים",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-women-notice-excluded",
+      "claim": "The s.9(c)(1), (1a), (2) periods are not counted in the notice",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "במניין ימי הודעה מוקדמת לפיטורים לא יבואו התקופות האמורות בפסקאות (1), (1א) ו־(2).",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-shelter-150",
+      "claim": "Shelter for battered women: the absence and 150 days after; permit; not counted in notice",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובדת השוהה במקלט לנשים מוכות בימי העדרה מעבודתה לפי סעיף 7(ג)(5) או במשך תקופה של 150 ימים לאחר תום ימי ההיעדרות כאמור",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-fertility-3-workdays",
+      "claim": "Fertility treatment without absence: protected during treatment or 150 days from its start if the employer was told within 3 work days of the notice",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "הודיעו למעסיק על הטיפולים לא יאוחר משלושה ימי עבודה ממועד מתן ההודעה המוקדמת לפיטורים",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-fertility-doctor-14",
+      "claim": "Doctor note within 14 days; six months of tenure",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "ומסרו למעסיק אישור רופא כאמור בתוך 14 ימים מאותו מועד",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-fertility-150-start",
+      "claim": "Non-absent fertility protection: 150 days from the start of treatment",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "או במשך תקופה של 150 ימים לאחר מועד תחילת טיפולי הפוריות",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-miscarriage",
+      "claim": "Absence after a miscarriage (s.7(a)): no dismissal and no notice dated inside it",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובדת בימי היעדרה מעבודה לפי סעיף 7(א) ולא ייתן הודעת פיטורים למועד החל בתקופה האמורה",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-adoption",
+      "claim": "Notice of intent to adopt: pregnancy protections apply until the child arrives or nine months, whichever is earlier",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "יחולו על עובדת או עובד שמסרו הודעה על כוונה לאמץ ממועד מסירת ההודעה כאמור עד יום קבלת הילד לביתם או עד תום תשעה חודשים",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-surrogacy",
+      "claim": "Surrogacy: pregnancy protections apply until the child is received into custody",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "יחולו על עובדת או עובד שמסרו הודעה על היריונה של האם הנושאת ממועד מסירת ההודעה כאמור עד יום קבלת הילד למשמורת ההורה המיועד",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-foster",
+      "claim": "Foster placement: pregnancy protections apply until the child arrives",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "יחולו על עובדת או עובד שמסרו הודעה על כוונה לשמש הורה במשפחת אומנה ממועד מסירת ההודעה כאמור עד יום קבלת הילד לביתם או עד תום תשעה חודשים",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-sick-exception-notice",
+      "claim": "Sick Pay Law s.4A(b)(1): the ban does not apply where notice was given before the absence",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_דמי_מחלה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "המעסיק נתן לעובד הודעה מוקדמת לפיטורים לפי חוק הודעה מוקדמת לפיטורים ולהתפטרות, התשס״א-2001 , בטרם נעדר העובד עקב מחלתו;",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-sick-exception-closure",
+      "claim": "Sick Pay Law s.4A(b)(2): workplace stopped operating or employer bankrupt",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_דמי_מחלה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מקום עבודתו של העובד פסק מלפעול או שהמעסיק הוכרז פושט רגל",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-sick-after-notice",
+      "claim": "Notice given before the sick absence: dismissal at the end of the notice is allowed",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם המעסיק נתן לעובד הודעה מוקדמת לפיטורים לפני שנעדר העובד עקב מחלתו, רשאי המעסיק לפטר את העובד בסיום תקופת ההודעה המוקדמת",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-reserve-60",
+      "claim": "60+ reserve days in a calendar year, at least 7 consecutive: 60 days protection after service",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורים_או_פגיעה_בתנאי_העסקת_עובדים_שיצאו_לשירות_מילואים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם העובד שירת במילואים לפחות 60 יום במהלך שנה קלנדרית, מתוכם לפחות 7 ימים רצופים, אסור לפטר אותו במשך 60 ימים מתום השירות",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-reserve-60-committees",
+      "claim": "Days 1-30 Defence Ministry employment committee; days 31-60 supervision committee at the Labor Ministry",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורים_או_פגיעה_בתנאי_העסקת_עובדים_שיצאו_לשירות_מילואים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם מעוניינים לפטר את העובד במהלך 30 הימים האחרונים של התקופה (ימים 60-31 מתום השירות) יש לקבל אישור מיוחד של ועדת פיקוח במשרד העבודה.",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-reserve-pause",
+      "claim": "Reserve duty during notice: notice stops at the start of service and resumes 30 days after it ends",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורים_או_פגיעה_בתנאי_העסקת_עובדים_שיצאו_לשירות_מילואים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם ניתנה הודעה מוקדמת לפני שירות המילואים, תיעצר תקופת ההודעה המוקדמת עם תחילת השירות, והיא תימשך לאחר שחלפו 30 יום מתום השירות.",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-reserve-law",
+      "claim": "Discharged Soldiers Law s.41A(c): protected periods are not counted in the notice",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "במניין ימי ההודעה המוקדמת לפיטורים, לא יבואו התקופות המפורטות בסעיף קטן (ב).",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-spouse-temp-order-end",
+      "claim": "Spouse protection temporary order runs from 29.4.2026 until 30 days after the home-front special situation declaration ends",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "(הוראת שעה מיום 29.4.2026 עד 30 יום מסיום תקופת תוקפה של ההכרזה על מצב מיוחד בעורף)",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-spouse-notify-3",
+      "claim": "The employee must notify in writing within 3 work days of being told of the intent to dismiss",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "העובד הודיע למעסיק בכתב לגבי שירות המילואים לא יאוחר משלושה ימי עבודה מהמועד שבו המעסיק הודיע לעובד על הכוונה לפטרו",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-spouse-child-14",
+      "claim": "Child: under 14, or a special-needs student",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "”ילד“ - מי שטרם מלאו לו 14 שנים, וכן תלמיד עם צרכים מיוחדים",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-spouse-service-excluded",
+      "claim": "Spouse service period not counted in a notice given during it",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא תבוא תקופת שירות המילואים האמורה.",
+      "confidence": "high"
+    },
+    {
+      "id": "equal-grounds",
+      "claim": "Equal Employment Opportunities Law s.2: prohibited grounds including pregnancy, fertility treatment, parenthood, age, religion, views, reserve duty of the employee or spouse",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שוויון_ההזדמנויות_בעבודה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפלה מעסיק בין עובדיו או בין דורשי עבודה מחמת מינם, נטייתם המינית, מעמדם האישי, הריון, טיפולי פוריות, טיפולי הפריה חוץ־גופית, היותם הורים, גילם, גזעם, דתם, לאומיותם, ארץ מוצאם, מקום מגוריהם, השקפתם, מפלגתם או שירות במילואים שלהם, של בני זוגם או של הורהו האחר של ילדם",
+      "confidence": "high"
+    },
+    {
+      "id": "equal-dismissal",
+      "claim": "Dismissal is one of the acts covered",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שוויון_ההזדמנויות_בעבודה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "פיטורים או פיצויי פיטורים;",
+      "confidence": "high"
+    },
+    {
+      "id": "equal-burden",
+      "claim": "Burden shifts to the employer where the employee shows no reason in their own conduct",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שוויון_ההזדמנויות_בעבודה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לענין פיטורים מהעבודה - אם הוכיח העובד שלא היתה בהתנהגותו או במעשיו סיבה לפיטוריו.",
+      "confidence": "high"
+    },
+    {
+      "id": "whistle-s2",
+      "claim": "Protection of Employees (Exposure of Offences) Law: no dismissal for filing a complaint against the employer or a colleague",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנה_על_עובדים_(חשיפת_עבירות_ופגיעה_בטוהר_המידות_או_במנהל_התקין)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפגע מעסיק בענייני עבודתו של עובד ולא יפטרו בשל כך שהגיש תלונה נגד מעסיקו או נגד עובד אחר של אותו מעסיק",
+      "confidence": "high"
+    },
+    {
+      "id": "harass-retaliation",
+      "claim": "Prevention of Sexual Harassment Law: harm stemming from a harassment complaint is prohibited retaliation",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "התנכלות היא פגיעה מכל סוג שהוא שמקורה בהטרדה מינית, או בתלונה או בתביעה, שהוגשו על הטרדה מינית.",
+      "confidence": "high"
+    },
+    {
+      "id": "emergency-absence",
+      "claim": "Emergency law s.2(a): no dismissal for absence under an instruction given during an attack",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנה_על_עובדים_בשעת_חירום",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובד בשל היעדרותו מהעבודה או אי־ביצוע העבודה, מחמת הוראה שניתנה בשעת התקפה",
+      "confidence": "high"
+    },
+    {
+      "id": "emergency-childcare",
+      "claim": "Emergency law s.2(b)(1): no dismissal for staying home to watch a child while the education institution is closed",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_הגנה_על_עובדים_בשעת_חירום",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא יפטר מעסיק עובד בשל היעדרותו מהעבודה לצורך השגחה על ילדו, הנמצא עמו, עקב סגירת מוסד החינוך",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-unpaid-14",
+      "claim": "Unpaid leave up to 14 days per work year counts for the severance amount",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/חופשה_ללא_תשלום",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "חופשה ללא תשלום שאורכה עד 14 ימים בשנת עבודה נכללת בוותק של העובד לצורך חישוב סכום הפיצויים.",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-unpaid-beyond-14",
+      "claim": "Beyond 14 days per work year unpaid leave is excluded from the severance amount",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/חופשה_ללא_תשלום",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בחל\"ת ארוכה יותר, התקופה שמעבר ל-14 ימים בשנת עבודה לא תיחשב כוותק במקום העבודה לצורך חישוב סכום פיצויי הפיטורים.",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-unpaid-eligibility",
+      "claim": "Unpaid leave with consent is included for the one-year eligibility test (s.2(5))",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/חופשה_ללא_תשלום",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "חופשה ללא תשלום נכללת בתקופת ההעסקה של העובד לצורך בדיקת זכאותו לפיצויי פיטורים.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-unpaid",
+      "claim": "Unpaid leave earns no havraa and no havraa seniority",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/חופשה_ללא_תשלום",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לא מובאת בחשבון התקופה בה שהה העובד בחופשה ללא תשלום, והעובד לא זכאי לתשלום דמי הבראה עבור התקופה בה שהה בחל\"ת.",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-topup-3350",
+      "claim": "Havraa year 2026 paid at 418 needs a top-up of 33.50 per day",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם דמי ההבראה בשנת 2026 שולמו לפי התעריף של 418 ₪, העובד זכאי להשלמה של 33.50 ₪ עבור כל יום הבראה",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-hourly-182",
+      "claim": "Hourly with varying hours: average monthly hours of the last 12 months / 182 as scope",
+      "claim_type": "rate",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "חישוב דמי ההבראה יעשה בהתאם למספר השעות החודשיות הממוצע של העובדים ב-12 החודשים האחרונים חלקי היקף השעות החודשי התקני (182 במגזר הפרטי",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-order-2023",
+      "claim": "Extension order 2023: havraa day rate 418 from 1.7.2023",
+      "claim_type": "rate",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/11651/he/workers-rights_work-relations_11651.pdf",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "החל מיום 1.7.2023 על 418 שקלים חדשים",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-order-2026",
+      "claim": "Extension order 2026: havraa day rate 451.50 for havraa year 2026",
+      "claim_type": "rate",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/order14863/he/workers-rights_order14863.pdf",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עובדיו עבור שנת ההבראה 2026 לכל יום הבראה",
+      "confidence": "high"
+    },
+    {
+      "id": "havraa-order-2026-rate",
+      "claim": "Extension order 2026: rate set at 451.50",
+      "claim_type": "rate",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/order14863/he/workers-rights_order14863.pdf",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מחיר יום הבראה) יעמוד על 451.50 שקלים חדשים",
+      "confidence": "high"
+    },
+    {
+      "id": "pension-retro-claim",
+      "claim": "An employee can claim missing employer pension deposits retroactively",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "הוא יכול לתבוע, רטרואקטיבית, את חלקו של המעסיק בסכומים שהיה עליו להעביר לגוף המוסדי",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-part-b",
+      "claim": "Form 161: the employee fills Part B and returns it to the employer",
+      "claim_type": "form",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לאחר שהמעסיק מילא את חלק א' בטופס 161, על העובד למלא את חלק ב' של הטופס ולהחזירו למעסיק.",
+      "confidence": "high"
+    },
+    {
+      "id": "form161-part-c2",
+      "claim": "Form 161: if the employer filled Part C2 the employee gives the form to the assessing officer",
+      "claim_type": "form",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אם המעסיק מילא את חלק ג2 - על העובד למסור לפקיד השומה של מס הכנסה את הטופס",
+      "confidence": "high"
+    },
+    {
+      "id": "btl-form100",
+      "claim": "National Insurance unemployment claim: the employer transmits wage data on Form 100 (טופס 100), otherwise an employer confirmation of employment period and wage",
+      "claim_type": "form",
+      "source_url": "https://www.btl.gov.il/benefits/Unemployment/Pages/submit.aspx",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עליך לוודא שהמעסיק שידר לנו טופס 100 (נתוני השכר שלך), אם לא יש לצרף אישור מהמעסיק על תקופת העסקה ועל השכר",
+      "confidence": "high"
+    },
+    {
+      "id": "btl-reason-confirmation",
+      "claim": "Employer confirmation of the reason and the date the work stopped, signed and stamped",
+      "claim_type": "form",
+      "source_url": "https://www.btl.gov.il/benefits/Unemployment/Pages/submit.aspx",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "אישור מהמעסיק המציין את סיבת הפסקת העבודה ותאריך הפסקת העבודה, עם חתימה וחותמת של המעסיק.",
+      "confidence": "high"
+    },
+    {
+      "id": "waiver-no-condition",
+      "claim": "Payments may not be made conditional on signing a waiver",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_על_התניית_חתימה_על_כתב_ויתור_לצורך_קבלת_פיצויים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "למעסיק אסור להתנות את התשלומים המגיעים לעובד מכוח החוק, צו הרחבה או הסכם קיבוצי בחתימה של העובד על כתב ויתור",
+      "confidence": "high"
+    },
+    {
+      "id": "waiver-awareness",
+      "claim": "A waiver carries weight only where the employee was fully aware of their rights and their breakdown",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_על_התניית_חתימה_על_כתב_ויתור_לצורך_קבלת_פיצויים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "מודע לחלוטין לזכויותיו ולפירוטן והחליט לוותר עליהן",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-base-included",
+      "claim": "Severance base: basic salary, seniority, cost of living, family, department and profession allowances",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/רכיבי_השכר_הבאים_בחשבון_לצורך_חישוב_פיצויי_פיטורים_והפרשות_לפנסיה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "שכר יסוד, תוספת ותק, תוספת יוקר המחיה, תוספת משפחה, תוספת מחלקתית ותוספת מקצועית",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-base-expenses",
+      "claim": "Expense reimbursements (car, phone, travel) are not in the severance base",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/רכיבי_השכר_הבאים_בחשבון_לצורך_חישוב_פיצויי_פיטורים_והפרשות_לפנסיה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "החזר הוצאות, לרבות תשלומים בגין אחזקת רכב, אחזקת טלפון והחזר נסיעות אינם נחשבים כחלק משכר היסוד",
+      "confidence": "high"
+    },
+    {
+      "id": "sev-base-overtime",
+      "claim": "Genuine overtime is not in the severance base",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/רכיבי_השכר_הבאים_בחשבון_לצורך_חישוב_פיצויי_פיטורים_והפרשות_לפנסיה",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בתנאי שהעובד עבד באמת שעות נוספות ולא מדובר בפיקציה הוא תוספת שאינה נכללת בשכר הקובע",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-in-lieu-immediate",
+      "claim": "Pay in lieu: the employer may waive the work and end the relationship immediately",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "המעסיק רשאי לוותר על עבודת העובד בתקופת ההודעה המוקדמת ולנתק את יחסי העובד-מעסיק עימו באופן מיידי",
+      "confidence": "high"
+    },
+    {
+      "id": "notice-in-lieu-stops-accrual",
+      "claim": "With pay in lieu, rights stop accruing at once",
+      "claim_type": "legal",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "בתשלום חלף הודעה מוקדמת יש ניתוק מיידי של יחסי עובד-מעסיק, העובד מפסיק לצבור זכויות סוציאליות",
+      "confidence": "high"
+    },
+    {
+      "id": "prot-fertility-two-births",
+      "claim": "Fertility protection (Employment of Women Law s.9(e)(1)) applies to treatment toward at most two births while employed by the same employer, plus two births with the current spouse where earlier children are from previous spouses",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_עבודת_נשים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "לקראת שתי לידות לכל היותר, בתקופת העסקתם אצל אותו מעסיק או באותו מקום עבודה, ואם עברו טיפולים כאמור לקראת הולדת ילדים מבני זוג קודמים - גם לקראת שתי לידות עם בן הזוג הנוכחי",
+      "confidence": "high"
+    },
+    {
+      "id": "reserve-30-tail-over-2-days",
+      "claim": "Discharged Soldiers Law s.41A(b): the 30 days after service apply only to service of more than two consecutive days; s.41A(c) excludes the (b) periods from the notice count, so the notice pauses for the service days and, above two consecutive days, for 30 days after",
+      "claim_type": "legal",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החיילים_המשוחררים_(החזרה_לעבודה)",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "ולענין שירות מילואים העולה על יומיים רצופים, לא יפטרו ולא יפגע בהיקף המשרה או בהכנסה שלו בלא היתר כאמור גם בתקופה של שלושים ימים לאחר תום שירות המילואים",
+      "confidence": "high"
+    },
+    {
+      "id": "vacation-12-days-5day-week",
+      "claim": "On a 5-day week, seniority years 1 to 4 (and 5) earn 12 net vacation days a year (16 gross) from 1.1.2017",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/חישוב_מספר_ימי_החופשה_השנתית_לעובדים_במקומות_עבודה_שבהם_מונהג_שבוע_עבודה_בן_5_ימים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "16 ימים ברוטו כולל ימי המנוחה השבועית (או 12 ימים נטו, לפי ימי העבודה בפועל) החל מה-01.01.2017",
+      "confidence": "high"
+    },
+    {
+      "id": "vacation-full-year-200-days",
+      "claim": "An employee employed the whole calendar year with at least 200 days worked earns the full annual entitlement",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/חישוב_מספר_ימי_החופשה_השנתית_לעובדים_במקומות_עבודה_שבהם_מונהג_שבוע_עבודה_בן_5_ימים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "עובדים שעבדו בפועל אצל המעסיק לאורך כל השנה, לפחות 200 ימים ( כולל ימי מחלה בתשלום ) זכאים לצבור במהלך שנת עבודה את מספר ימי החופשה המפורטים בטבלאות הבאות",
+      "confidence": "high"
+    },
+    {
+      "id": "vacation-work-year-calendar",
+      "claim": "The Annual Leave Law work year is the calendar year starting 1 January",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/חישוב_מספר_ימי_החופשה_השנתית_לעובדים_במקומות_עבודה_שבהם_מונהג_שבוע_עבודה_בן_5_ימים",
+      "source_fetched_at": "2026-12-08",
+      "raw_snippet": "סעיף 1 לחוק חופשה שנתית מגדיר \"שנת עבודה\" כפרק זמן של 12 חודשים, שתחילתו אחד בינואר של כל שנה",
+      "confidence": "high"
+    }
+  ]
+}
