@@ -1,0 +1,1413 @@
+{
+ "skill_slug": "israeli-insurance-claim-denial-challenger",
+ "schemaVersion": "1.0",
+ "generated_at": "2026-12-08",
+ "claims": [
+  {
+   "id": "icl-s3-prominence",
+   "claim": "Insurance Contract Law 5741-1981, Section 3 (סעיף 3): a condition or exclusion must be set out next to the topic it concerns or be specially highlighted, otherwise the insurer cannot rely on it",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "תנאי או סייג לחבות המבטח או להיקפה יפורטו בפוליסה בסמוך לנושא שהם נוגעים לו, או יצויינו בה בהבלטה מיוחדת; תנאי או סייג שלא נתקיימה בהם הוראה זו, אין המבטח זכאי להסתמך עליהם.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s4-answers-attached",
+   "claim": "Section 4 (סעיף 4): a written answer the insured gave to the insurer's question must be attached to the policy, otherwise the insurer cannot rely on it",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "נזכרה בחוזה תשובה שהשיב המבוטח בכתב לשאלה שהציג לו המבטח, יצורף לפוליסה העתק מהתשובה; תשובה שהעתקה לא צורף לפוליסה, אין המבטח זכאי להסתמך עליה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s5-copies",
+   "claim": "Section 5 (סעיף 5): the insurer must give the insured copies of the policy and its attachments on request",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "המבטח חייב למסור למבוטח ולמוטב, לפי דרישתו של המבוטח ועל חשבונו, העתקים מן הפוליסה ומן המצורפות אליה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s6-disclosure",
+   "claim": "Section 6 (סעיף 6): the duty of disclosure covers written questions the insurer asked before the contract; a sweeping catch-all question does not bind unless it was reasonable",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "(ב)  שאלה גורפת הכורכת ענינים שונים, ללא אבחנה ביניהם, אינה מחייבת תשובה כאמור אלא אם היתה סבירה בעת כריתת החוזה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s6-question",
+   "claim": "Section 6(a): the insured must answer fully and honestly a written question on a material matter the insurer presented before the contract",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "הציג המבטח למבוטח לפני כריתת החוזה, אם בטופס של הצעת ביטוח ואם בדרך אחרת שבכתב, שאלה בענין שיש בו כדי להשפיע על נכונותו של מבטח סביר לכרות את החוזה",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s7c-proportional",
+   "claim": "Section 7(c) (סעיף 7): after an insured event, non-disclosure only reduces benefits proportionally (premium paid vs premium that would have been charged); full release only for fraud or if a reasonable insurer would not have insured at all",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "קרה מקרה הביטוח לפני שנתבטל החוזה מכוח סעיף זה, אין המבטח חייב אלא בתגמולי ביטוח מופחתים בשיעור יחסי, שהוא כיחס שבין דמי הביטוח שהיו משתלמים כמקובל אצלו לפי המצב לאמיתו לבין דמי הביטוח המוסכמים, והוא פטור כליל בכל אחת מאלה:",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s8-no-remedy",
+   "claim": "Section 8 (סעיף 8): no non-disclosure remedy if the insurer knew or should have known, or if the undisclosed fact did not affect the event, the liability or its extent (unless fraud)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "העובדה שעליה ניתנה תשובה שלא היתה מלאה וכנה חדלה להתקיים לפני שקרה מקרה הביטוח, או שלא השפיעה על מקרהו, על חבות המבטח או על היקפה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s8-knew",
+   "claim": "Section 8(1): the insurer knew or should have known the true situation when the contract was made, or caused the incomplete answer",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "הוא ידע או היה עליו לדעת את המצב לאמיתו בשעת כריתת החוזה או שהוא גרם לכך שהתשובה לא היתה מלאה וכנה;",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s22-notice",
+   "claim": "Section 22 (סעיף 22): the insured must notify the insurer of the insured event immediately after learning of it",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "קרה מקרה הביטוח, על המבוטח להודיע על כך למבטח מיד לאחר שנודע לו",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s23-investigate",
+   "claim": "Section 23 (סעיף 23): once notice and a written claim are given, the insurer must immediately do what is needed to clarify its liability; the insured must supply information and documents within a reasonable time after being asked",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "משנמסרו למבטח הודעה על קרות מקרה הביטוח ותביעה בכתב לתשלום תגמולי הביטוח, על המבטח לעשות מיד את הדרוש לבירור חבותו.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s24-late-notice",
+   "claim": "Section 24 (סעיף 24): late notice reduces the benefit only to what the insurer would have paid had notice been given, and not at all where the delay had justified reasons or did not prevent or burden the investigation",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "לא קויימה חובה לפי סעיף 22 או לפי סעיף 23(ב) במועדה, וקיומה היה מאפשר למבטח להקטין חבותו, אין הוא חייב בתגמולי הביטוח אלא במידה שהיה חייב בהם אילו קויימה החובה; הוראה זו לא תחול בכל אחת מאלה: (1)  החובה לא קויימה או קויימה באיחור מסיבות מוצדקות; (2)  אי קיומה או איחורה לא מנע מן המבטח את בירור חבותו ולא הכביד על הבירור.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s25-fraud",
+   "claim": "Section 25 (סעיף 25): fraud in the claim releases the insurer entirely",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "והדבר נעשה בכוונת מרמה - פטור המבטח מחבותו.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s27-payment",
+   "claim": "Section 27 (סעיף 27): benefits are paid within 30 days from when the insurer had the information and documents; undisputed amounts within 30 days of the written claim and can be claimed separately",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "תגמולי הביטוח ישולמו תוך 30 ימים מהיום שהיו בידי המבטח המידע והמסמכים הדרושים לבירור חבותו, אולם תגמולי ביטוח שאינם שנויים במחלוקת בתום לב ישולמו תוך 30 ימים מהיום שנמסרה למבטח תביעה לפי סעיף 23(א), והם ניתנים לתביעה בנפרד מיתר התגמולים.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s28-interest",
+   "claim": "Section 28 (סעיף 28): linkage from the event date and linked interest from the end of 30 days after the claim was delivered",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "על תגמולי הביטוח יתווספו הפרשי הצמדה, מיום קרות מקרה הביטוח, וריבית צמודה, מתום 30 ימים מיום מסירת התביעה",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s28a-special-interest",
+   "claim": "Section 28A (סעיף 28א): special interest up to twenty times the linked interest on undisputed benefits not paid on time; mandatory for personal insurances, which include life, personal accident, illness and hospitalisation, and home and contents",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "בתשלום ריבית מיוחדת בשיעור שלא יעלה על פי עשרים מן הריבית הצמודה",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s28a-personal",
+   "claim": "Section 28A defines personal insurances: life, personal accident, illness and hospitalisation, motor, home and contents",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "”ביטוחים אישיים“ - ביטוח חיים, ביטוח תאונות אישיות, ביטוח מפני מחלות ואשפוז, ביטוח לפי דרישות פקודת ביטוח רכב מנועי [נוסח חדש], התש״ל-1970, ביטוח רכב (רכוש), ביטוח דירות ותכולתן, ולמעט ביטוח אחריות.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s31-old",
+   "claim": "Section 31 (סעיף 31), text for policies made before 25.11.2020: limitation is three years after the insured event; for disability caused by illness or accident it runs from when the policy terms gave a right to claim",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "תקופת ההתיישנות של תביעה לתגמולי ביטוח היא שלוש שנים לאחר שקרה מקרה הביטוח; היתה עילת התביעה נכות שנגרמה למבוטח ממחלה או מתאונה, תימנה תקופת ההתיישנות מיום שקמה למבוטח זכות לתבוע תגמולי ביטוח לפי תנאי חוזה הביטוח.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s31-new",
+   "claim": "Section 31 as amended, for policies made or renewed from 25.11.2020: three years, but five years for life insurance (death), illness and hospitalisation insurance and nursing insurance",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "(חל על חוזי ביטוח שנכרתו או חודשו החל מיום 25.11.2020): תקופת ההתיישנות של תביעה לתגמולי ביטוח היא שלוש שנים לאחר שקרה מקרה הביטוח ולעניין ביטוח חיים, ביטוח מפני מחלות ואשפוז וביטוח סיעודי - חמש שנים לאחר שקרה מקרה הביטוח",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s31a-not-stopped",
+   "claim": "Section 31A (סעיף 31א), policies made or renewed from 25.11.2020: the insurer must state the limitation period and that submitting the claim to the insurer does not stop it, and warn in writing 12 months and again 3 months before it ends",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "(2)  שמניין תקופת ההתיישנות אינו נעצר בעקבות מסירת התביעה למבטח. (ב)  הודיע מבוטח או מוטב כאמור בסעיף קטן (א), יתריע המבטח בפני המבוטח או המוטב בכתב, 12 חודשים לפני סיום תקופת ההתיישנות לפי סעיף 31 ובהודעה נוספת שלושה חודשים לפני סיום התקופה האמורה",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s43-life-3y",
+   "claim": "Section 43 (סעיף 43): in life insurance the insurer loses the non-disclosure remedies three years after the contract was made, unless there was fraud",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "המבטח אינו זכאי לתרופות האמורות בסעיף 7 לאחר שעברו שלוש שנים מכריתת החוזה, זולת אם המבוטח או האדם שחייו בוטחו פעל בכוונת מרמה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s60-underinsurance",
+   "claim": "Section 60 (סעיף 60): underinsurance; if the sum insured was below the property's value when the contract was made, liability shrinks proportionally",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "היה בשעת כריתת החוזה סכום הביטוח פחות משוויו של הנכס המבוטח, תפחת חבות המבטח בשיעור יחסי שהוא כיחס שבין סכום הביטוח לבין שווי הנכס בשעת כריתת החוזה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s32-agent",
+   "claim": "Section 32 (סעיף 32): an insurance agent is defined as one who brokers insurance between insureds and insurers",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "”סוכן ביטוח“ - מי שעוסק בתיווך ביטוחים בין מבוטחים לבין מבטחים.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-title",
+   "claim": "CMA institutional-bodies circular 2016-9-9, issued under section 2(b) of the Insurance Supervision Law",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "בתוקף סמכותי לפי סעיף (2ב) לחוק הפיקוח על שירותים פיננסיים (ביטוח)",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-title2",
+   "claim": "Circular 2016-9-9 title: בירור ויישוב תביעות וטיפול בפניות ציבור",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "בירור ויישוב תביעות וטיפול בפניות ציבור",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-replaces-2011",
+   "claim": "Circular 2016-9-9 cancelled the earlier circular 2011-9-5 from its start date",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "החל מיום התחילה חוזר 2011-9-5 בעניין \"בירור ויישוב תביעות וטיפול בפניות ציבור\" - בטל.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-version-by-filing",
+   "claim": "Section 13(ט) (סעיף 13) of circular 2016-9-9 as amended by circular 2022-9-2 (Section 13(ח) in the 2016 original): a claim is examined under the rules in force on the date it was filed",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "תביעה תתברר לפי מערכת הכללים אשר תהיה תקפה במועד שבו הוגשה התביעה.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-publish-rules",
+   "claim": "Section 6: each insurer publishes its rules and deadline table on its website, and copies of previous rule versions with the period each was in force",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "גוף מוסדי יציג באתר האינטרנט שלו העתקים ממערכות כללים קודמות ויציין לצד כל העתק את התקופה שבה מערכת הכללים הייתה בתוקף.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-scope",
+   "claim": "Section 13(ב): the circular covers personal accident, illness and hospitalisation, comprehensive home insurance, and travel luggage, accident, illness and hospitalisation insurance (life only for disability and death risk)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "ביטוח מקיף לדירות; ביטוח מטען, תאונות, מחלות ואשפוז בנסיעות לחוץ לארץ.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8a-documents",
+   "claim": "Section 8(א)(1): on a claim inquiry the insurer must give the rules, the claim process, the list of documents required and a notice of the limitation period",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "פירוט המידע והמסמכים הנדרשים מתובע לשם בירור ויישוב תביעה",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8a5-unobtainable",
+   "claim": "Section 8(א)(5): the insurer may not demand documents a reasonable claimant cannot obtain",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "גוף מוסדי לא ידרוש מתובע מידע או מסמכים שתובע סביר אינו יכול להשיגם או אינו רשאי לקבלם",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8a6-14bd",
+   "claim": "Section 8(א)(6): additional documents must be requested no later than fourteen business days after the need became clear",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "ידרוש מסמכים אלו לא יאוחר מארבעה עשר ימי עסקים מהיום שהתברר לו הצורך בהם.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8b-30d",
+   "claim": "Section 8(ב): within thirty days of having all requested information and documents the insurer must send a payment, partial payment, denial, settlement or continuing-investigation notice",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "על גוף מוסדי למסור לתובע ,בתוך שלושים ימים מהיום שהיו בידיו כל המידע והמסמכים שהוא דרש מהתובע לשם בירור התביעה",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8c2-partial",
+   "claim": "Section 8(ג)(2): a partial payment notice has two parts, and the rejected part must carry reasons under the denial rules",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "בחלק זה יפורטו הנימוקים העומדים בבסיס החלטתו של הגוף המוסדי לדחות חלק מהתביעה",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8e-reasons",
+   "claim": "Section 8(ה): the denial reasons must include the policy terms, condition or exclusion, or the legal provisions relied on",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "נימוקי הדחייה יכללו גם את תנאי הפוליסה או התקנון ,התניה או הסייג שנקבעו במועד ההצטרפות או במועד חידוש הכיסוי הביטוחי ,או הוראות הדין ,אשר בשלם נדחית התביעה",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8f-90d",
+   "claim": "Section 8(ו)(3): a continuing-investigation notice must be sent at least every ninety days",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "הודעת המשך בירור תימסר לתובע לפחות כל תשעים ימים",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8g-limitation",
+   "claim": "Section 8(ז)(1): payment, partial payment, denial and first continuing-investigation notices must state the limitation period prominently and that, as a rule, filing the claim with the insurer does not stop it and only a court claim does",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "עוצרת את מרוץ ההתיישנות וכי רק הגשת תביעה לבית משפט עוצרת את מרוץ ההתיישנות",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8g3-missing",
+   "claim": "Section 8(ז)(3)-(4): if the limitation paragraph was omitted, the insurer is treated as agreeing that the gap until a compliant notice is not counted in the limitation period (first breach only)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "יראוהו כמי שהסכים שתקופת הזמן שבין המועד הראשון שבו היה עליו לתת הודעה ובה פסקת התיישנות לבין המועד שבו ניתנה בפועל הודעה ובה פסקת התיישנות ,לא תובא במניין תקופת ההתיישנות.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8h-ombudsman",
+   "claim": "Section 8(ח): payment and denial notices must state the right to object, to bring the objection to the insurer's public-inquiries officer, and to go to a court or the Capital Market Commissioner",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "להביא את השגתו בפני הממונה על פניות הציבור של הגוף המוסדי",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8h-own-expert",
+   "claim": "Section 8(ח)(1): the right to object includes the right to submit an expert opinion of the claimant's own",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "לרבות זכותו להגיש חוות דעת של מומחה מטעמו",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8j-appraiser",
+   "claim": "Section 8(י)(2): an expert such as an appraiser who meets the claimant or inspects the property may not reject a claim or offer a compromise except on the extent of the damage",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "לא ידחה תביעה במלואה או בחלקה ולא יציע פשרה אלא בעניין היקף הנזק.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8k-opinion-copy",
+   "claim": "Section 8(יא)(3): an expert opinion the insurer relies on must be given to the claimant with the relevant notice",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "ימסור הגוף המוסדי את חוות הדעת לתובע במועד מסירת ההודעה הרלוונטית",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8n-30d",
+   "claim": "Section 8(יד): the insurer answers any written inquiry in writing, whether to the public-inquiries officer or anyone else, within thirty days at the latest",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "ובכל מקרה לא יאוחר משלושים ימים ממועד קבלת הפניה.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8o-copies",
+   "claim": "Section 8(טו): a copy of the policy within fourteen business days, copies of documents the claimant signed or gave within twenty-one business days",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "העתק מן הפוליסה או מהתקנון ,בתוך ארבעה עשר ימי עסקים ממועד קבלת הבקשה.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-8o3-copies",
+   "claim": "Section 8(טו)(3): copies of documents the claimant signed or gave within twenty-one business days",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "בתוך עשרים ואחד ימי עסקים ממועד קבלת הבקשה.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-12-special-interest",
+   "claim": "Section 12(ב): the circular does not detract from the right to special interest under section 28A",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "זכותו לתבוע ריבית מיוחדת לפי סעיף 28א לחוק חוזה הביטוח",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-appB-3a-expert",
+   "claim": "Appendix B s.3(א): a denial must address the claimant's own expert opinion and explain in detail why it was not accepted",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "הודעת דחיה תכלול התייחסות לחוות דעת מומחה שהוגשה מטעם התובע",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-appB-3b-facts",
+   "claim": "Appendix B s.3(ב): denial reasons must detail the facts considered and refer to the documents relied on, which the claimant may obtain on request",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "נימוקי דחיה יכללו פירוט בדבר העובדות שנלקחו בחשבון במסגרת ההחלטה לדחות את התביעה",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-appB-3d-other-insurer",
+   "claim": "Appendix B s.3(ד): an insurer may not reject a claim only because another insurer rejected it",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "גוף מוסדי לא ידחה תביעה רק מהטעם שגוף מוסדי אחר דחה תביעה הנובעת מאותן נסיבות",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-appB-3e-nondisclosure",
+   "claim": "Appendix B s.3(ה)(2): no non-disclosure denial about a medical condition where the insured did not answer the question about it fully or partly, including leaving it blank (fraud excepted). See c2022-appB-3e1..3e4 for the other limbs",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "אודות מצב רפואי מסוים ,אם מבוטח לא השיב לשאלה שנשאל ביחס לאותו מצב רפואי באופן מלא או חלקי ,לרבות אי מילוי תשובה בשאלון.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-appB-3f-fraud",
+   "claim": "Appendix B s.3(ו): a denial for fraudulent non-disclosure must say so expressly, with its consequences",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "יציין בהודעת הדחיה במפורש כי התביעה נדחית עקב אי גילוי בכוונת מרמה",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-appB-6-investigation",
+   "claim": "Appendix B s.6 covers denials based on investigation reports",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "דחיית תביעה המבוססת על דוחות חקירה",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-circular",
+   "claim": "Circular 2020-1-22 'יישוב תביעות אובדן כושר עבודה' (6 December 2020) regulates loss-of-work-capacity claims separately; it applies to such claims first received after its start date of 2.5.2021",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "הוראות חוזר זה יחולו על תביעות אובדן כושר עבודה שהתקבלו לראשונה בחברות הביטוח לאחר מועד התחילה.",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-start",
+   "claim": "Circular 2020-1-22 start date 2.5.2021",
+   "claim_type": "date",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "תחילתו של חוזר זה ביום .2.5.2021",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-general-amended",
+   "claim": "The general claims circular was amended so it does not apply to loss-of-work-capacity claims",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "חוזר יישוב תביעות תוקן כך שהוא לא יחול על תביעות אובדן כושר",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-appeal-90bd",
+   "claim": "Circular 2020-1-22 s.10 (סעיף 10): a medical denial of a disability claim can be appealed to a medical committee within 90 business days of the decision",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "יהא רשאי להגיש ערעור על כך לוועדה הרפואית ,בתוך 90 ימי עסקים ממועד הכרעת החברה בתביעה.",
+   "confidence": "high"
+  },
+  {
+   "id": "senior-21d",
+   "claim": "Senior-citizen reply time: 21 days from receipt. Source of the rule is CMA circular 2022-9-2 (see c2022-8n-senior); this insurer table restates it",
+   "claim_type": "law",
+   "source_url": "https://media.harel-group.co.il/media/gndefglh/%D7%98%D7%91%D7%9C%D7%AA-%D7%94%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D-%D7%95%D7%94%D7%AA%D7%A7%D7%95%D7%A4%D7%95%D7%AA-%D7%94%D7%A7%D7%91%D7%95%D7%A2%D7%95%D7%AA-%D7%91%D7%97%D7%95%D7%96%D7%A8-%D7%99%D7%99%D7%A9%D7%95%D7%91-%D7%AA%D7%91%D7%99%D7%A2%D7%95%D7%AA-%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%A4.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "אזרח ותיק לא יאוחר מ 21 ימים ממועד קבלת הפניה.",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-def",
+   "claim": "Supervision of Insurance Business (Terms in Insurance Contracts) (Pre-existing Medical Condition) Regulations 5764-2004, Reg. 1 (תקנה 1, definitions): a pre-existing condition is one diagnosed before joining, including a documented diagnostic process in the six months before joining",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "”מצב רפואי קודם“ - מערכת נסיבות רפואיות שאובחנו במבוטח לפני מועד הצטרפותו לביטוח, לרבות בשל מחלה או תאונה; לענין זה, ”אובחנו במבוטח“ - בדרך של אבחנה רפואית מתועדת, או בתהליך של אבחון רפואי מתועד שהתקיים בששת החודשים שקדמו למועד ההצטרפות לביטוח;",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-reg2",
+   "claim": "Regulation 2 (תקנה 2): a general pre-existing-condition exclusion is valid for at most one year from the start of the insurance if the insured was under 65, and at most half a year if 65 or older",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "(1)  פחות מ־65 שנים - יהיה תקף לתקופה שלא תעלה על שנה אחת מתחילת תקופת הביטוח; (2)  65 שנים או יותר - יהיה תקף לתקופה שלא תעלה על חצי שנה מתחילת תקופת הביטוח.",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-reg3",
+   "claim": "Regulation 3 (תקנה 3): an exclusion for a specific condition listed in the policy details page for that insured lasts for the period stated there",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "סייג לחבות המבטח או להיקף הכיסוי בשל מצב רפואי מסוים שפורט בדף פרטי הביטוח לגבי מבוטח מסוים, יהיה תקף לתקופה שצוינה בדף פרטי הביטוח לצד אותו מצב רפואי מסוים.",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-reg4",
+   "claim": "Regulation 4 (תקנה 4): the general exclusion does not apply if the insured told the insurer about the condition and the insurer did not expressly exclude it in the policy details page",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "סייג בשל מצב רפואי קודם לא יהיה תקף אם המבוטח הודיע למבטח על מצב בריאותו הקודם, והמבטח לא סייג במפורש בדף פרטי הביטוח את המצב הרפואי המסוים הנזכר בהודעת המבוטח.",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-reg8",
+   "claim": "Regulation 8 (תקנה 8): these regulations do not apply to travel insurance or foreign-worker insurance; they apply to contracts made from 1 July 2004",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "תקנות אלה לא יחולו על חוזים לביטוח נוסעים לחו״ל ועל חוזים לביטוח עובדים זרים.",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-prex",
+   "claim": "Consolidated circular, health part 3.1.8: before a travel policy is made the insurer must tell the applicant the first tier does not cover a pre-existing condition and offer an extension; if it did not, the insured may buy the extension retroactively even after the event",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/guide/information-entities-codex/he/Gate6_Part3_InsuranceContract.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "הביטוחי הראשון אינו מכסה הוצאות רפואיות בחו\"ל שנובעות ממצב רפואי קודם",
+   "confidence": "high"
+  },
+  {
+   "id": "travel-prex-retro",
+   "claim": "If those duties were not met, the insured may buy the extension retroactively",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/guide/information-entities-codex/he/Gate6_Part3_InsuranceContract.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "זכאי המבוטח לרכוש את ההרחבה למפרע",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-30d",
+   "claim": "CMA public inquiries: a complaint is forwarded to the insurer, which must answer within 30 days, directly to the complainant with a copy to the unit",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "התלונה מועברת לגוף המפוקח (חברת ביטוח, קרן פנסיה, קופת גמל, סוכן ביטוח, מסלקה פנסיונית או יועץ פנסיוני) על מנת שישיב, בתוך 30 ימים, על הטענות שהעלה הפונה.",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-reapply",
+   "claim": "A complainant not satisfied with the insurer's answer must apply again to the unit, otherwise handling ends",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "פונה, שסבור כי הגוף המפוקח לא טיפל בעניינו כנדרש, מתבקש לפנות בשנית אל היחידה לפניות הציבור ולפרט את הסוגיות שדורשות בירור על ידי היחידה.",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-details",
+   "claim": "A complaint needs the complainant's details, ID, policy and claim numbers, the body complained about, a short description and copies of the documents; anonymous complaints are not handled",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "פרטים מזהים נוספים בקשר לפנייה כגון: מספר פוליסה, מספר תביעה, פרטי חשבון קופת גמל, לפי העניין.",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-form",
+   "claim": "Online complaint form without registration at https://pe.cma.gov.il/sp/sp; also fax, post, and the online inquiries system; status line *3002",
+   "claim_type": "url",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "באמצעות טופס מקוון ללא צורך ברישום: https://pe.cma.gov.il/sp/sp",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-phone",
+   "claim": "CMA status line *3002, Sunday to Thursday 9:00-16:00",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "באמצעות מוקד טלפוני שמספרו 3002* או בטלפון שמספרו 0779208567, בימים א'- ה', בין השעות 9:00 - 16:00.",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-not-binding",
+   "claim": "The supervisor's decisions do not bind the complainant, who may still go to court; the supervisor generally does not intervene where court proceedings are pending",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "החלטות המפקח על הביטוח אינן מחייבות את הפונה, והוא זכאי למצות את זכויותיו בערכאות שיפוטיות",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-no-legal-advice",
+   "claim": "The CMA does not give legal advice",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "רשות שוק ההון אינה נותנת ייעוץ משפטי או חוות דעת משפטיות כלליות.",
+   "confidence": "high"
+  },
+  {
+   "id": "cma-copy-not-enough",
+   "claim": "A copy of a letter sent to the insurer is investigated by the unit only if the complainant asks",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "תלונה שפונה שלח ישירות לגוף המפוקח ובמקביל העביר עותק ממכתבו לידיעת היחידה לפניות הציבור, מתבררת ביחידה רק אם תוגש בקשה מתאימה מהפונה.",
+   "confidence": "high"
+  },
+  {
+   "id": "kz-complaint",
+   "claim": "Kol Zchut: the unit will not handle a complaint from someone who already went to court, except in unusual cases",
+   "claim_type": "law",
+   "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%92%D7%A9%D7%AA_%D7%AA%D7%9C%D7%95%D7%A0%D7%94_%D7%90%D7%95_%D7%A4%D7%A0%D7%99%D7%99%D7%94_%D7%9C%D7%99%D7%97%D7%99%D7%93%D7%94_%D7%9C%D7%A4%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_%D7%91%D7%A8%D7%A9%D7%95%D7%AA_%D7%A9%D7%95%D7%A7_%D7%94%D7%94%D7%95%D7%9F_%D7%91%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%2C_%D7%92%D7%9E%D7%9C_%D7%95%D7%A4%D7%A0%D7%A1%D7%99%D7%94",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "היחידה לפניות הציבור לא תטפל בתלונה של אדם שפנה למיצוי זכויותיו בערכאות משפטיות, למעט במקרים חריגים.",
+   "confidence": "high",
+   "verified_via": "browser",
+   "verified_at": "2026-12-08"
+  },
+  {
+   "id": "moh-shaban",
+   "claim": "Complaints about kupat cholim supplementary services (shaban) go to the National Health Insurance Law complaints commissioner at the Ministry of Health, free of charge, by online form",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/service/national-health-insurance-law-complaint-submission",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "כמו כן ניתן להגיש פניות העוסקות בשב\"ן (שירותי בריאות נוספים) המוצעות על-ידי קופות החולים.",
+   "confidence": "high"
+  },
+  {
+   "id": "moh-labor-court",
+   "claim": "The commissioner's position can support a claim in the regional labour court, which hears claims on the health fund's duty to provide services",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/service/national-health-insurance-law-complaint-submission",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "מסייעת עמדת הנציבות בעת הגשת תביעה לבית הדין האזורי לעבודה",
+   "confidence": "high"
+  },
+  {
+   "id": "sc-ceiling",
+   "claim": "Courts Law section 60(a)(1): small claims court hears an individual's claim up to NIS 39,900 in 2026 (30,000 base, August 2008 index)",
+   "claim_type": "currency",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "(1)  לתשלום סכום שאינו עולה על 30,000 שקלים חדשים (מתואם לאוגוסט 2008;בשנת 2026, 39,900 ש״ח);",
+   "confidence": "high"
+  },
+  {
+   "id": "sc-govil",
+   "claim": "Judicial Authority: a small claim may be up to 39,900 ₪ as of 1.1.2026; any private person may file; a limited company may not file but may be sued",
+   "claim_type": "currency",
+   "source_url": "https://www.gov.il/he/service/filing_a_small_claim",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "סכום תביעה קטנה יכול להיות עד 39,900 ₪ (נכון ל-1.1.2026).",
+   "confidence": "high"
+  },
+  {
+   "id": "sc-company-defendant",
+   "claim": "A private person can sue a company in small claims",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/he/service/filing_a_small_claim",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "אפשר לתבוע אדם פרטי, חברה, תאגיד, עמותה, שותפות רשומה או גוף ציבורי.",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-4-no-deviation",
+   "claim": "Section 4(א)(3)-(4): an insurer's own rules may not deviate unreasonably from Section 8, and its deadlines may not exceed those in Section 8",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "כלל שייקבע לא יסטה באופן בלתי סביר מהכלל הקבוע בסעיף 8",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-4-deadlines",
+   "claim": "Section 4(א)(4): deadlines set by the insurer may not exceed those in Section 8",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "ייקבעו לכל סוג התביעה ולא יעלו על אלו הקבועים בסעיף",
+   "confidence": "high"
+  },
+  {
+   "id": "circ-4b-default",
+   "claim": "Section 4(ב): where the insurer set no rule on a Section 8 topic, the Section 8 rule applies",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T11:00:00Z",
+   "raw_snippet": "לא קבע גוף מוסדי כלל בנושא המצוין בכותרות המשנה שבסעיף 8",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-15a-freeze",
+   "claim": "Prescription Law 5718-1958 s.15A(a) (חוק ההתיישנות סעיף 15א, Iron Swords amendment): in a non-land claim whose limitation period had not ended on the eve of amendment no. 8 (25.1.2024), the period from 7.10.2023 to 6.4.2024 is not counted",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "שערב תחילתו של חוק ההתיישנות (תיקון מס׳ 8 - חרבות ברזל), התשפ״ד-2024 (ביום 25.1.2024) (בסעיף זה - תיקון מס׳ 8) לא הסתיימה - לא תבוא במניין התקופה שמיום כ״ב בתשרי התשפ״ד (7 באוקטובר 2023) עד יום כ״ז באדר ב׳ התשפ״ד (6 באפריל 2024)",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-15a-revive",
+   "claim": "Prescription Law s.15A(c): a period that ended between 7.10.2023 and the eve of amendment no. 8 is treated as not yet ended, with the same period excluded",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "יראו את תקופת ההתיישנות כאילו טרם הסתיימה, ולא תבוא במניין התקופה שמיום כ״ב בתשרי התשפ״ד (7 באוקטובר 2023) עד יום כ״ז באדר ב׳ התשפ״ד (6 באפריל 2024)",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-15a-court",
+   "claim": "Prescription Law s.15A(d): the court may, for special reasons, decide that s.15A(c) does not apply to a claim that had already expired",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "בית המשפט רשאי לקבוע כי הוראות אותו סעיף קטן לא יחולו על תביעה שהתיישנה ערב תחילתו של תיקון מס׳ 8, מטעמים מיוחדים שיירשמו",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-15a-other-laws",
+   "claim": "Prescription Law s.15A(e): s.15A also applies to limitation periods set in another enactment, except a closed list (air carriage, sea carriage, oil pollution, State liability, seamen, international sale, customs); the Insurance Contract Law is not on that list",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הוראות סעיף זה יחולו גם לעניין תקופת התיישנות בתביעה שנקבעה בחיקוק אחר, למעט בהוראה מהוראות אלה",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-s8-unknown",
+   "claim": "Prescription Law s.8: where the facts of the cause of action were hidden from the claimant for reasons outside their control, limitation starts on the day the claimant learned them",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "נעלמו מן התובע העובדות המהוות את עילת התובענה, מסיבות שלא היו תלויות בו ושאף בזהירות סבירה לא יכול היה למנוע אותן, תתחיל תקופת ההתיישנות ביום שבו נודעו לתובע עובדות אלה.",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-s9-ack",
+   "claim": "Prescription Law s.9 (סעיף 9): a written acknowledgement by the defendant of the claimant's right restarts the period, and part-performance of the right counts as an acknowledgement",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הודה הנתבע, בכתב או בפני בית משפט, בין בתוך תקופת ההתיישנות ובין לאחריה, בקיום זכות התובע, תתחיל תקופת ההתיישנות מיום ההודאה; ומעשה שיש בו משום ביצוע מקצת הזכות, דינו כהודאה לענין סעיף זה.",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-s10-minor",
+   "claim": "Prescription Law s.10: time while the claimant is under 18 is not counted",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "בחישוב תקופת ההתיישנות לא יבוא במנין הזמן שבו עדיין לא מלאו לתובע שמונה עשרה שנה.",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-s11-incapacity",
+   "claim": "Prescription Law s.11: time while the claimant could not manage their affairs due to a mental or intellectual impairment and had no guardian is not counted",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "בחישוב תקופת ההתיישנות לא יבוא במנין הזמן שבו התובע לא היה מסוגל לדאוג לעניניו מחמת ליקוי נפשי או שכלי, זמני או קבוע, ולא היה עליו אפוטרופוס",
+   "confidence": "high"
+  },
+  {
+   "id": "presc-s15-filed",
+   "claim": "Prescription Law s.15: a claim filed in court and dismissed in a way that allows refiling: the time between filing and dismissal is not counted (the statutory basis for 'filing in court is what stops the clock')",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הוגשה תובענה לפני בית משפט, לרבות בית דין דתי, והתובענה נדחתה באופן שלא נבצר מן התובע להגיש תובענה חדשה בשל אותה עילה, לא יבוא במנין תקופת ההתיישנות הזמן שבין הגשת התובענה ובין דחייתה.",
+   "confidence": "high"
+  },
+  {
+   "id": "interp-s10c",
+   "claim": "Interpretation Law 5741-1981 s.10(c): rest days, holidays and statutory days off count within a period unless they are its last days",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%A9%D7%A0%D7%95%D7%AA",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "במנין ימי תקופה יבואו גם ימי מנוחה, פגרה או שבתון שעל פי חיקוק, זולת אם הם הימים האחרונים שבתקופה.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-reg1-standard",
+   "claim": "Supervision of Insurance Business (Terms of Contract for Insurance of Homes and Contents) Regulations 5746-1986 (standard home policy), Reg. 1 (תקנה 1): a home or contents policy shall follow the terms and wording in the Schedule (the standard policy)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הפוליסה בחוזה לביטוח דירה ותכולה תהיה לפי התנאים והנוסח המפורטים בתוספת (להלן - הפוליסה התקנית)",
+   "confidence": "high"
+  },
+  {
+   "id": "home-reg3a-water",
+   "claim": "Standard home policy regulations Reg. 3(a): where a water and other liquids extension was added, it must include loss or damage first discovered during the period, caused to the home or contents by escape or leakage of water from the plumbing and heating of the home or of another property in the shared building, including bursting, blockage or overflow of boilers and pipes; it may exclude only the cost of the water and wear, corrosion and rust caused to the boilers, pipes and plumbing themselves; for a source in another property in the building the insurer may cap the number of events at no fewer than one per period",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "תכלול ההרחבה אבדן או נזק שהתגלו לראשונה במהלך תקופת הביטוח ושנגרמו לדירה או לתכולה, לפי העניין, כתוצאה מהימלטות או מדליפה של מים או כל נוזל אחר מתוך התקני האינסטלציה וההסקה של הדירה או של נכס אחר בבית המשותף, לרבות התבקעות, סתימה או עלייה על גדותיהם של דוודים וצנרת אך לא עלות המים, ולא התבלות, קורוזיה וחלודה שנגרמו לדוודים, לצנרת ולמיתקני האינסטלציה עצמם; לעניין נזק שמקורו בנכס אחר בבית המשותף, רשאי המבטח להגביל את היקף הכיסוי למספר מקרים שלא יפחתו ממקרה אחד בתקופת הביטוח.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-reg3a-extension",
+   "claim": "Reg. 3(a): the water extension is added at the insured's request with the insurer's consent (so check that the schedule includes it)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "נוספה לפוליסה התקנית, על פי בקשת המבוטח ובהסכמת המבטח, הרחבה לעניין סיכוני מים ונוזלים אחרים",
+   "confidence": "high"
+  },
+  {
+   "id": "home-reg3b-vacant",
+   "claim": "Reg. 3(b): water risk is not covered while the home is unoccupied, meaning vacant, or not regularly lived in, for more than 60 consecutive days",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "ביטוח סיכון מים ונוזלים אחרים לא יכוסה על ידי הפוליסה כאשר הדירה אינה תפוסה; לעניין זה, ”דירה שאינה תפוסה“ - דירה הפנויה למעלה מ־60 ימים רצופים או שבפועל לא התגוררו בה באופן סדיר למעלה מ־60 ימים רצופים.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-def-dira",
+   "claim": "Standard policy definition of 'דירה' (the building chapter): includes plumbing, piping and all fixed parts of the home or parts permanently attached to it, and in a shared building the owner's share of common property (so flooring and fitted kitchen cabinets are building, not contents)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "וכל החלקים הקבועים של הדירה או המחוברים אליה חיבור של קבע; ואם הדירה מצויה בבית משותף - גם לרבות חלקו של המבוטח ברכוש המשותף של הבית המשותף",
+   "confidence": "high"
+  },
+  {
+   "id": "home-3b-no-underinsurance",
+   "claim": "Standard policy chapter A s.3ב: Insurance Contract Law s.60 (underinsurance) does not apply to the building chapter",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "סעיף 60 לחוק חוזה הביטוח, התשמ״א-1981 (להלן - חוק חוזה הביטוח), לא יחול על פרק זה.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-8b-contents-underinsurance",
+   "claim": "Standard policy chapter B s.8ב: for contents, a proportional cut for underinsurance applies only if the contents sum insured was at least 15% below the contents value when the contract was made, and never to liability limits or where the insurer or its representative set the contents sum",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "היה בשעת כריתת חוזה הביטוח, סכום ביטוח התכולה נמוך משווי התכולה ב־15% לפחות, תפחת חבות המבטח בשיעור יחסי שהוא כיחס שבין סכום הביטוח לבין שווי התכולה בעת כריתת החוזה; כל פריט שנקבע לו במפרט סכום ביטוח נפרד, כפוף לתנאי זה בנפרד; הוראות סעיף זה לא יחולו על גבולות האחריות שנקבעו בפוליסה או במקרה שבו סכום ביטוח התכולה נקבע בידי המבטח או מי מטעמו.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-13a-reinstatement",
+   "claim": "Standard policy clause 13(a): benefits for the home or contents are paid at reinstatement (replacement) value unless the insured waived this and it is stated in the schedule",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "בקרות מקרה ביטוח לדירה או לתכולה יהיו תגמולי הביטוח, לפי ערך הכינון של הדירה או התכולה, אלא אם כן המבוטח ויתר על כיסוי זה והדבר תועד בידי המבטח וצוין במפרט הפוליסה",
+   "confidence": "high"
+  },
+  {
+   "id": "home-13b-indemnity",
+   "claim": "Standard policy clause 13(b): reinstatement value depends on actually rebuilding, repairing or replacing; if not done, payment is at indemnity value",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "לא הוקם מחדש, תוקן או הוחלף הרכוש שאבד או ניזוק, יהיו תגמולי הביטוח בעדו לפי ערך שיפוי.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-13g-windows",
+   "claim": "Standard policy clause 13(g): reinstatement must be completed within 12 months of the event for the home and within 90 days for contents, extendable by coordination when delay is not the insured's fault",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "ובכל מקרה יש להשלימו לגבי הדירה תוך 12 חדשים מתאריך קרות מקרה הביטוח ולגבי התכולה - תוך 90 ימים מתאריך קרות מקרה הביטוח; באין אפשרות להשלים את הכינון תוך התקופות האמורות מסיבות שאינן תלויות במבוטח, תוארך תקופת ביצוע הכינון תוך תיאום בין המבוטח למבטח.",
+   "confidence": "high"
+  },
+  {
+   "id": "home-8d-third-party",
+   "claim": "Standard policy chapter B1 s.8ד: under the third-party liability chapter the insurer may, and on a third party's demand must, pay the third party, after notifying the insured in writing within 7 business days of the demand",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "יודיע המבטח למבוטח בכתב בתוך 7 ימי עסקים מיום הדרישה על הדרישה כאמור וכי אם לא יודיע לו המבוטח על התנגדותו לתשלום הפיצוי בתוך 30 ימים",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s21-measures",
+   "claim": "Insurance Contract Law s.21: where the insured was required to take a measure that materially reduces the insurer's risk and did not, ss.18-19 (proportional reduction, no remedy where it did not affect the event) apply",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הותנה שעל המבוטח או על המוטב לנקוט אמצעי להקלת סיכונו של המבטח הקלה מהותית ואותו אמצעי לא ננקט תוך הזמן שנקבע לכך, יחולו הוראות סעיפים 18 ו־19, בשינויים המחוייבים.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s29-relief",
+   "claim": "Insurance Contract Law s.29: where liability depended on an act or omission of the insured that had no real effect on the insurer's risk, the court may order payment even though the condition was breached",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "שלא השפיעו השפעה של ממש על סיכון המבטח, רשאי בית המשפט, אם נראה לו צודק לעשות כן בנסיבות הענין, לחייב את המבטח בתגמולי הביטוח, כולם או מקצתם, אף אם התנאי לא קויים או הופר.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s61a-mitigation",
+   "claim": "Insurance Contract Law s.61(a) (סעיף 61(א)): the insurer is not liable for damage the insured could have prevented or reduced by reasonable measures",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "אין המבטח חייב בתגמולי ביטוח בעד נזק שהמבוטח יכול היה למנוע או להקטין, בקרות מקרה הביטוח או לאחר מכן, בנקיטת אמצעים סבירים או אמצעים שהמבטח הורה לו לנקוט.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s61b-costs",
+   "claim": "Insurance Contract Law s.61(b): the insurer must reimburse reasonable costs of preventing or reducing the damage, whether or not they worked, even above the sum insured",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הוציא המבוטח או המוטב, בקרות מקרה הביטוח או לאחר מכן, הוצאות סבירות למניעת הנזק או להקטנתו, או שהתחייב לשם כך בהתחייבויות סבירות, חייב המבטח לשפותם, בין אם נמנע הנזק או הוקטן ובין אם לאו",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s64-mandatory",
+   "claim": "Insurance Contract Law s.64: ss.56, 57, 59(a)-(c), 61 and 62 cannot be contracted out of except in the insured's favour",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "אין להתנות עליהן אלא לטובת המבוטח או המוטב.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s68-third-party",
+   "claim": "Insurance Contract Law s.68: in liability insurance the insurer may, and on the third party's demand must, pay the third party, after 30 days' written notice to the insured",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "בביטוח אחריות רשאי המבטח - ולפי דרישת הצד השלישי חייב הוא - לשלם לצד השלישי את תגמולי הביטוח שהמבטח חייב למבוטח",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s28a-nursing",
+   "claim": "Insurance Contract Law s.28A: in nursing (long-term care) insurance the court must award special interest of at least ten times the linked interest unless it records special reasons; special interest is computed on the benefits plus their s.28 linkage, from the s.27 due dates",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "ולעניין מבטח בביטוח סיעודי - יחייבו כאמור בשיעור שלא יפחת מפי עשרה מאותה ריבית, אלא אם כן החליט בית המשפט לקבוע שיעור נמוך יותר, מטעמים מיוחדים שיירשמו; הריבית המיוחדת תחושב על תגמולי הביטוח האמורים ועל תוספת הפרשי ההצמדה על תגמולים אלה לפי סעיף 28",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s28b-valuation",
+   "claim": "Insurance Contract Law s.28(b): where benefits were computed as of a date after the event, linkage runs only from that date",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "חושבו תגמולי הביטוח, או חלקם, כערכם בתאריך שלאחר קרות מקרה הביטוח, יתווספו עליהם או על חלקם, לפי הענין, הפרשי הצמדה מאותו תאריך בלבד.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s28d-foreign",
+   "claim": "Insurance Contract Law s.28(d): s.28(a) does not apply to benefits paid in or linked to foreign currency; interest under the Supervision Law applies from 30 days after the demand",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הוראות סעיף קטן (א) לא יחולו על תגמולי ביטוח המשולמים במטבע חוץ או במטבע ישראלי המחושב לפי ערכו של מטבע חוץ",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s31-life-def",
+   "claim": "Insurance Contract Law s.31 (amended text): for limitation, 'life insurance' means insurance whose insured event is the death of the insured or another person; disability caused by illness or accident runs from the date the policy gave a right to claim",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "לעניין זה, ”ביטוח חיים“ - ביטוח שמקרה הביטוח הוא מותו של המבוטח או של זולתו.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s31-disability-start",
+   "claim": "Insurance Contract Law s.31: where the cause of claim is disability from illness or accident, limitation runs from the day the insured gained a right to claim under the policy",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "היתה עילת התביעה נכות שנגרמה למבוטח ממחלה או מתאונה, תימנה תקופת ההתיישנות מיום שקמה למבוטח זכות לתבוע תגמולי ביטוח לפי תנאי חוזה הביטוח",
+   "confidence": "high"
+  },
+  {
+   "id": "contracts-s25b1",
+   "claim": "Contracts (General Part) Law 5733-1973 s.25(b1): a contract open to different readings is read against the party that had the upper hand in drafting it",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_%28%D7%97%D7%9C%D7%A7_%D7%9B%D7%9C%D7%9C%D7%99%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "חוזה הניתן לפירושים שונים והיתה לאחד הצדדים לחוזה עדיפות בעיצוב תנאיו, פירוש נגדו עדיף על פירוש לטובתו.",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-id",
+   "claim": "CMA institutional bodies circular 2022-9-2, dated 2 January 2022, amends circular 2016-9-9 'בירור ויישוב תביעות וטיפול בפניות ציבור'",
+   "claim_type": "date",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "חוזר גופים מוסדיים 2022-9-2",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-date",
+   "claim": "Circular 2022-9-2 is dated 2 January 2022",
+   "claim_type": "date",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "2 בינואר 2022",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-start",
+   "claim": "Circular 2022-9-2 takes effect six months after publication (so from 2.7.2022)",
+   "claim_type": "date",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "תחילתן של הוראות חוזר זה שישה חודשים מיום פרסומו.",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-senior-def",
+   "claim": "Circular 2016-9-9 as amended by 2022-9-2: a senior citizen is a person aged 67 or over",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "\"אזרח ותיק\" - מי שמלאו לו 67 שנים.",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-8n-senior",
+   "claim": "Circular 2016-9-9 s.8(יד)(1) as amended by 2022-9-2: a written inquiry is answered within 30 days of receipt at the latest, and for a senior citizen within 21 days of receipt",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "ובכל מקרה לא יאוחר משלושים ימים ממועד קבלת הפניה. לעניין אזרח ותיק - לא יאוחר מ 21 - ימים ממועד קבלת הפניה.",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-8b-progress",
+   "claim": "Circular 2016-9-9 s.8(ב) (amended text): within 30 days of having all requested documents the insurer sends a continuing-investigation notice under 8(ו), if it has not yet sent one, or a payment, partial-payment or denial notice",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "הודעה לפי סעיף קטן (ו) ,אם טרם מסר הודעה כאמור ,הודעה לפי סעיפים קטנים (ג)( ,ד) או (ה)",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-8b-claimform",
+   "claim": "Circular 2016-9-9 s.8(ב) (amended text): where the insurer required the claim on its claim form, the 30 days start no earlier than its receipt of the form",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "דרש גוף מוסדי כי תביעה תוגש בכתב ,באמצעות טופס הגשת תביעה כאמור בסעיף קטן (א)(()1ה) ,תחל להימנות התקופה כאמור בסעיף קטן זה לא לפני שנתקבל הטופס בידי הגוף המוסדי",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-8g-as-a-rule",
+   "claim": "Circular 2016-9-9 s.8(ז)(1) (amended text): the limitation paragraph says that, as a rule, submitting the claim to the insurer does not stop limitation and only a court claim does",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "כי ככלל ,הגשת התביעה לגוף מוסדי ,אינה עוצרת את מרוץ ההתיישנות וכי רק הגשת תביעה לבית",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-appB-3e1",
+   "claim": "Appendix B s.3(ה)(1) (amended text): no non-disclosure denial about a condition never asked about expressly where the insured was asked about a related class of conditions and answered in the affirmative or gave related information",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "והוא השיב בחיוב לשאלה או סיפק מידע שנוגע למחלות או למצבים רפואיים שקשורים לאותם",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-appB-3e2",
+   "claim": "Appendix B s.3(ה)(2): no non-disclosure denial where the insured did not answer the question fully or partly, including leaving it blank",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "אם מבוטח לא השיב לשאלה שנשאל ביחס לאותו מצב רפואי באופן מלא או חלקי ,לרבות אי מילוי תשובה בשאלון",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-appB-3e3",
+   "claim": "Appendix B s.3(ה)(3): in a nursing claim, no non-disclosure denial about cognitive state where the insurer had indications at joining that should have led it to examine cognitive state",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "אודות מצבו הקוגניטיבי של מבוטח ,בעת יישוב תביעת סיעוד",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-appB-3e4",
+   "claim": "Appendix B s.3(ה)(4): no non-disclosure denial where the medical information at joining was not given by the insured personally, except information given by the insured's own expert, or by a parent or guardian of an insured who joined as a minor or legally incompetent person; fraud is never excluded",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "למעט מידע שנמסר על ידי מומחה מטעם המבוטח ,או על ידי הורה או אפוטרופוס של מבוטח שצורף לביטוח כשהיה קטין או פסול דין",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-541-tracks",
+   "claim": "CMA consolidated circular, general-insurance contract part, s.5.4.1: at the event the insured chooses, subject to the policy bought, an arrangement plumber or any plumber",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "א) בחירת שרברב שבהסדר;",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542d-responsible",
+   "claim": "Consolidated circular s.5.4.2(ד): the insurer is responsible for the quality of the arrangement plumber's repair and service, including availability and finishing in reasonable time",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "חברת ביטוח אחראית על איכות התיקון והשירות שיינתנו למבוטח על ידי השרברב שבהסדר",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542e1-2days",
+   "claim": "Consolidated circular s.5.4.2(ה)(1): on the arrangement-plumber track, repair starts within two work days of the insured's call unless the insured agreed otherwise",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "יחל תיקון הנזק לא יאוחר משני ימי עבודה ממועד פניית",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542e2-four",
+   "claim": "Consolidated circular s.5.4.2(ה)(2): if at least four arrangement plumbers could not start within two work days and the insured told the insurer, and the insurer did not arrange one within two work days, the insured may use any plumber at the arrangement deductible",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "פנה מבוטח לארבעה שרברבים שבהסדר לפחות",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542e2-deductible",
+   "claim": "Consolidated circular s.5.4.2(ה)(2): in that case the insured pays the deductible as if an arrangement plumber had done the repair",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "והמבוטח ישלם את דמי ההשתתפות העצמית כאילו בוצע התיקון",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542e3-2hours",
+   "claim": "Consolidated circular s.5.4.2(ה)(3): the wait for an arrangement plumber may not exceed two hours past the set visit time",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "לא יעלה זמן ההמתנה לשרברב שבהסדר על שעתיים מעבר למועד הביקור",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542f-summary",
+   "claim": "Consolidated circular s.5.4.2(ו): at the end of the arrangement plumber's service the insurer gives the insured a summary document that includes the plumber's findings on the source of the damage (this entry: the summary-document duty; the findings item is codex-542f-findings)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "תמסור חברת ביטוח למבוטח מסמך מסכם הכולל",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-8h-20bd",
+   "claim": "Circular 2020-1-22 s.8(ח): within 20 business days of the notice confirming receipt of documents, the insurer tells the insured in writing whether the claim is approved or denied, or that a medical examination by its doctors is needed",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "לא יאוחר מ 20 - ימי עסקים ממועד הודעת קבלת המסמכים ,תודיע חברת הביטוח למבוטח בכתב",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-28-copies",
+   "claim": "Circular 2020-1-22 s.28(a): a copy of the policy within three business days of the request",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "חברת ביטוח תמסור למבוטח ,לפי בקשתו ,העתק מן הפוליסה ,בתוך שלושה ימי עסקים ממועד",
+   "confidence": "high"
+  },
+  {
+   "id": "codex-542f-findings",
+   "claim": "Consolidated circular s.5.4.2(ו): the summary document includes the plumber's findings on the source of the damage",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "ממצאי השרברב לגבי מקור הנזק",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-28b-copies",
+   "claim": "Circular 2020-1-22 s.28(b): copies of documents the insured signed or gave within seven business days of the request",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "בתוך שבעה ימי עסקים ממועד קבלת הבקשה",
+   "confidence": "high"
+  },
+  {
+   "id": "home-reg6-favour",
+   "claim": "Standard home policy regulations Reg. 6 (תקנה 6): an insurer may change a term of the standard policy only if the change is in the insured's favour",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T12:30:00Z",
+   "raw_snippet": "מבטח רשאי לשנות תנאי מתנאי הפוליסה התקנית אם השינוי הוא לטובת המבוטח",
+   "confidence": "high"
+  },
+  {
+   "id": "c2022-13h-renumbered",
+   "claim": "In the amended text (circular 2022-9-2), s.13(ח) is a different rule (policy start dates for s.8(ט)(6)), which is why the filing-date version rule is now s.13(ט)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "יחולו על פוליסות שתחילת תקופת הביטוח הקבועה בהן היא החל ממועד פרסום",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s18c2-release",
+   "claim": "Insurance Contract Law s.18(c)(2) (applied by s.21): the insurer is fully released where a reasonable insurer would not have made that contract at all, even at a higher premium, had it known the changed situation",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "מבטח סביר לא היה מתקשר באותו חוזה, אף בדמי ביטוח מרובים יותר, אילו ידע שהמצב הוא כפי שהוא לאחר השינוי",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s19-1-no-effect",
+   "claim": "Insurance Contract Law s.19(1) (applied by s.21): no s.18 remedy where the change ended before the event or did not affect its occurrence or the insurer's liability or its extent",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T15:00:00Z",
+   "raw_snippet": "השינוי חדל להתקיים לפני שקרה מקרה הביטוח או שלא השפיע על קרותו או על חבות המבטח או היקפה",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s54a-fixed",
+   "claim": "Insurance Contract Law s.54(a) (סעיף 54, Section 54): accident, illness and disability insurance in which the insurer pays benefits at a pre-agreed rate, regardless of the extent of the loss, is governed by Chapter B (life insurance, which contains s.43), mutatis mutandis",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "על ביטוח תאונה, מחלה ונכות שבו חייב המבטח לשלם תגמולי ביטוח לפי שיעור מוסכם מראש, ללא תלות בשיעור הנזק שנגרם, יחולו הוראות פרק ב׳ , בשינויים המחוייבים.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s54b-indemnity",
+   "claim": "Insurance Contract Law s.54(b): accident, illness and disability insurance that pays according to the extent of the loss (indemnity) is governed only by ss.42, 49, 52, 56, 61, 62 and 64, so s.43 does not apply to it",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "על ביטוח תאונה, מחלה ונכות שבו חייב המבטח לשלם תגמולי ביטוח לפי שיעור הנזק שנגרם, יחולו הוראות סעיפים 42 , 49 , 52 , 56 , 61 , 62 ו־64 , בשינויים המחוייבים.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s43-text",
+   "claim": "Insurance Contract Law s.43 (סעיף 43, Section 43), in Chapter B: the insurer is not entitled to the s.7 non-disclosure remedies once three years have passed since the contract was made, unless the insured acted fraudulently",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "המבטח אינו זכאי לתרופות האמורות בסעיף 7 לאחר שעברו שלוש שנים מכריתת החוזה, זולת אם המבוטח או האדם שחייו בוטחו פעל בכוונת מרמה.",
+   "confidence": "high"
+  },
+  {
+   "id": "icl-s68-condition",
+   "claim": "Insurance Contract Law s.68: direct payment to the third party is conditional on 30 days' prior written notice to the insured and no objection by the insured in that period; the insurer keeps its defences against the third party",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "ובלבד שהודיע על כך בכתב למבוטח 30 ימים מראש והמבוטח לא התנגד תוך תקופה זו",
+   "confidence": "high"
+  },
+  {
+   "id": "home-12a-index",
+   "claim": "Standard home policy clause 12(a) (סעיף 12): benefits are linked to the CPI from the index before the event to the index before payment, except building-chapter (Chapter A) benefits, which follow the construction-inputs index (מדד תשומות הבנייה)",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "למעט תגמולי ביטוח לפי פרק א׳ שישתנו בהתאם לשינויים במדד תשומות הבנייה, שפורסם לאחרונה לפני קרות מקרה הביטוח לבין מדד תשומות הבנייה שפורסם לאחרונה לפני התשלום למבוטח",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-reg9-nursing",
+   "claim": "Pre-existing Condition Regulations 2004, Reg. 9 (תקנה 9): the regulations apply to contracts with a pre-existing-condition exclusion, including contracts with nursing (long-term care) cover made from 1 March 2004",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "על חוזי ביטוח כאמור הכוללים כיסוי לביטוח סיעודי אשר ייכרתו החל ביום ח׳ באדר התשס״ד (1 במרס 2004)",
+   "confidence": "high"
+  },
+  {
+   "id": "prex-reg6-switch",
+   "claim": "Pre-existing Condition Regulations 2004, Reg. 6 (תקנה 6): a general pre-existing-condition exclusion is not extended or renewed when a contract is replaced by a similar one, for an individual at the same insurer, and for a group at the same or another insurer",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%91%D7%97%D7%95%D7%96%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97%29_%28%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9C%D7%A2%D7%A0%D7%99%D7%9F_%D7%9E%D7%A6%D7%91_%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%A7%D7%95%D7%93%D7%9D%29",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "בחוזה ביטוח שנעשה לקבוצת מבוטחים - בעת החלפת החוזה אצל אותו מבטח או אצל מבטח אחר.",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-def-committee",
+   "claim": "Circular 2020-1-22 s.2: the medical committee is two doctors chosen at random by the insurer from a list, excluding the doctor whose opinion is appealed; if the insured asks to appoint a doctor of their own, the committee has three doctors, one appointed by the insured",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "המבוטח למנות רופא מטעמו ,ועדה שתמנה שלושה רופאים שאחד מהם ימונה מטעם המבוטח;",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-10c-own-doctor",
+   "claim": "Circular 2020-1-22 s.10(c): within 3 business days of the appeal the insured is told the committee date and the right to appear and to appoint a doctor of their own, whose cost the insurer bears (at least the minimum in s.10(h))",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "התכנסות הוועדה הרפואית ועל זכאותו להתייצב בפניה ולמנות רופא מטעמו ,שחברת הביטוח תישא",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-11a-appeals",
+   "claim": "Circular 2020-1-22 s.11(a) (סעיף 11): an insured who disagrees with the medical committee may appeal to the medical appeals committee within 90 business days of the insurer's notice of the committee's decision",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "חלק המבוטח על קביעת הוועדה הרפואית ,יהא רשאי להגיש ערעור על קביעתה לוועדה הרפואית",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-11a-90bd",
+   "claim": "Circular 2020-1-22 s.11(a): the appeals-committee window is 90 business days from the insurer's notice of the medical committee's decision",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "לערעורים ,בתוך 90 ימי עסקים ממועד הודעת חברת הביטוח על החלטת הוועדה הרפואית.",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-23a-limitation",
+   "claim": "Circular 2020-1-22 s.23(a) (סעיף 23): the limitation paragraph in loss-of-work-capacity notices says that, as a rule, submitting the claim to the insurer does not stop limitation and only a court claim does",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "לחברת הביטוח ,אינה עוצרת את מרוץ ההתיישנות וכי רק הגשת תביעה לבית משפט עוצרת את",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-23c-missing",
+   "claim": "Circular 2020-1-22 s.23(c)-(d): if the insurer omitted the limitation paragraph, it is treated as agreeing that the period until a compliant notice is not counted (first breach only)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "לא כללה חברת הביטוח פסקת התיישנות בהודעה לפי סעיף קטן (א) שנשלחה למבוטח שלא במהלך",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-24c-court",
+   "claim": "Circular 2020-1-22 s.24(c) (סעיף 24): payment and denial notices must state the insured's right to object at any stage before other bodies, including a court or the Commissioner of the Capital Market (so committee appeals do not close the court route)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "להגיש השגה בכל שלב על החלטת חברת הביטוח בתביעה בפני גורמים נוספים ,ובכלל זה בפני",
+   "confidence": "high"
+  },
+  {
+   "id": "home-12b-interest",
+   "claim": "Standard home policy clause 12(b): interest is added to the benefits from 30 days after the claim for payment was filed",
+   "claim_type": "law",
+   "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "מתום 30 ימים מיום מסירת תביעה לתשלום תגמולי ביטוח לפי פוליסה זו",
+   "confidence": "high"
+  },
+  {
+   "id": "ltd-10h-minimum",
+   "claim": "Circular 2020-1-22 s.10(h): the insurer bears the cost of the insured's own doctor in an amount it sets, not less than the lower of the ceiling paid to a committee doctor and the actual cost of the insured's doctor (a minimum, not a cap)",
+   "claim_type": "law",
+   "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+   "source_fetched_at": "2026-12-08T17:00:00Z",
+   "raw_snippet": "חברת הביטוח תישא בעלויות העסקת הרופא מטעם המבוטח בסכום שיקבע על ידה ושלא יפחת",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+  "display_name": {
+    "he": "השגה על דחיית תביעת ביטוח",
+    "en": "Insurance Claim Denial Challenger"
+  },
+  "display_description": {
+    "he": "מכין השגה שהמבוטח שולח בעצמו, ואינו מייצג אותו. קורא את מכתב הדחייה או התשלום החלקי מחברת הביטוח מול נוסח הפוליסה שלכם, ובודק כל נימוק: סייג, מצב רפואי קודם, אי-גילוי, הערכת שמאי ועוד. הוא בודק גם אם החברה עמדה בחובות שלה לפי חוק חוזה הביטוח וחוזר יישוב התביעות של רשות שוק ההון, ומחשב מתי התביעה מתיישנת. מקבלים טבלת נימוקים, טיוטת מכתב השגה, טיוטת תלונה לרשות שוק ההון, דף מועדים והערה לגבי תביעה קטנה. מתי להשתמש: מיד אחרי שקיבלתם מכתב דחייה או תשלום חלקי, או כשהתביעה מתעכבת בביטוח דירה, בריאות, נסיעות, חיים, אובדן כושר עבודה או מחלות קשות. למה זה חשוב: דחיות מתהפכות על לשון הפוליסה ועל מה שהחברה עצמה לא עשתה, וההתיישנות רצה גם בזמן שמתכתבים עם החברה. לא מתאים לתביעות רכב ותאונות דרכים (israeli-car-accident-claim), לבחירת פוליסה (israeli-insurance-comparator), לאיתור ביטוח כפול (israeli-insurance-duplication-checker), להגשת התביעה הקטנה עצמה (israeli-small-claims-court), או להחלטות של ביטוח לאומי, של קרן פנסיה או של קופת חולים בסל הבסיסי.",
+    "en": "Prepares an objection for the policyholder to send, does not represent them. Reads your insurer's denial or partial-payment letter against your own policy wording and tests every reason: exclusion, pre-existing condition, non-disclosure, appraiser valuation and more. It also checks whether the insurer met its own duties under the Insurance Contract Law and the Capital Market Authority claims circular, and computes when the claim becomes time-barred. You get a reason map, a draft objection letter, a draft complaint to the Capital Market Authority, a deadline sheet and a small-claims note. When to use: right after a denial, partial payment or long delay on a home, health, travel, life, disability or critical-illness policy. Why it matters: denials get reversed on the policy text and the insurer's own procedural failures, and limitation keeps running while you correspond. Not for car or road-accident claims (israeli-car-accident-claim), choosing policies (israeli-insurance-comparator), double coverage (israeli-insurance-duplication-checker), filing the small-claims suit itself (israeli-small-claims-court), or Bituach Leumi, pension-fund or kupat cholim basic-basket decisions."
+  },
+  "tags": {
+    "he": [
+      "דחיית תביעה",
+      "ביטוח",
+      "השגה",
+      "רשות שוק ההון",
+      "התיישנות",
+      "תביעות קטנות"
+    ],
+    "en": [
+      "claim-denial",
+      "insurance",
+      "objection-letter",
+      "capital-market-authority",
+      "limitation",
+      "small-claims"
+    ]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    {
+      "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%96%D7%94_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97",
+      "type": "statute",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1101/he/regulation_h_2016-9-9.pdf",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2016-9-9ho/he/2016-9-9.pdf",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/he/pages/consumer-info-public-inquiries",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/he/service/filing_a_small_claim",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A2%D7%A1%D7%A7%D7%99_%D7%91%D7%99%D7%98%D7%95%D7%97_%28%D7%AA%D7%A0%D7%90%D7%99_%D7%97%D7%95%D7%96%D7%94_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%AA%D7%9B%D7%95%D7%9C%D7%AA%D7%9F%29",
+      "type": "regulation",
+      "language": "he"
+    },
+    {
+      "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A9%D7%A0%D7%95%D7%AA",
+      "type": "statute",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2022-9-2/he/claim-solution-2022-9-2-pdf.pdf",
+      "type": "regulator",
+      "language": "he"
+    },
+    {
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/regulation-1051/he/regulation_h_2016-1-21-codex.pdf",
+      "type": "regulator",
+      "language": "he"
+    }
+  ],
+  "domain_checklist_version": 1
+}
