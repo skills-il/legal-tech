@@ -28,10 +28,14 @@ import sys
 
 DISCLAIMER = (
     "This is a general statement of published thresholds, not legal advice, and not a "
-    "finding about any person. Reaching a threshold does not by itself bind a dissenting "
+    "finding about any person. For the work this script covers (pinui-binui, a new apartment, "
+    "or demolition and rebuild) reaching a threshold does not by itself bind a dissenting "
     "owner: it is what lets the consenting owners bring the matter to the court "
-    "(pinui-binui) or the mefake'ach (strengthening track), which then decides. Check the "
-    "statute and consult your own advocate."
+    "(pinui-binui) or the mefake'ach (strengthening track), which then decides. NOT covered: "
+    "strengthening work that only changes the common property or enlarges an apartment. "
+    "There the owners' decision can be enough, and an owner who objects to common-property "
+    "work may have only 30 days to file a claim. Check the statute and consult your own "
+    "advocate at once."
 )
 
 TIKKUN_8_DATE = "1.7.2023"

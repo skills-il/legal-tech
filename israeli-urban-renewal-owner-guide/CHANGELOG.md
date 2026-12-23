@@ -2,6 +2,25 @@
 
 All notable changes to this skill.
 
+## [1.1.3] - 2026-12-23
+
+### Fixed
+
+- **What a majority does.** On the strengthening track, work that only changes the common property
+  (s.3) or enlarges an apartment (s.4) needs only the owners' decision, on conditions
+  (written, advocate-certified consent, a building permit, and work with or after the strengthening:
+  ss.7, 2(a), 9 of the 2008 law). The skill previously said that
+  a majority always leads to the court or the mefake'ach. An owner who objects to a s.3 decision and
+  claims material harm may file a claim, and the time limit is 30 days (s.6 of the 2008 law, applying s.71c(b) of the Land Law).
+- **Start of the lapse clocks.** It depends first on the building's first transaction with the
+  developer. Where that was before 3.7.2017, the date this owner signed matters too.
+- **The 30 percent counting rule.** It applies in pinui-binui and in demolition and rebuild, not in
+  every kind of strengthening work.
+- **Grounds 6 and 7 for older owners.** The developer chooses among three alternatives, and one of them
+  is the older owner's own choice. In buildings where signing began before 29.10.2018 both grounds, as
+  worded in 2018, are limited (s.17(f) of the 2018 amending law).
+- **Where older wording is found.** In the amending laws, not on the nevo pages of the 2006 and 2008 laws.
+
 ## [1.1.2] - 2026-12-23
 
 ### Fixed

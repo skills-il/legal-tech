@@ -19,6 +19,14 @@
         "Read the transition sections of every amending law, not only the consolidated text. The start date of the lapse clocks for older deals and the scope of the old four-fifths rule appear only there.",
         "Check that every item a changelog claims was added is present in the text. The 40 percent cancellation right was listed in 1.1.0 but missing."
       ]
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-12-23",
+      "note": "Description unchanged this cycle, so no holdout run.",
+      "lessons": [
+        "A sentence that is true for the common work types can be wrong for the rest of the statute. State the type of work with every rule about what a majority does."
+      ]
     }
   ]
 }

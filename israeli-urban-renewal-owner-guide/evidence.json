@@ -488,6 +488,111 @@
       "source_fetched_at": "2026-12-23T01:10:00Z",
       "raw_snippet": "שלא קדמה לה עסקת פינוי ובינוי בין אותו יזם ובין בעל דירה אחר באותו בית משותף",
       "confidence": "high"
+    },
+    {
+      "id": "chizuk-s3-common-property-majority",
+      "claim": "Section 3 of the 2008 law: common-property work that is not an apartment enlargement or a new apartment needs an advance decision of a majority of the apartment owners.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_901.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "טעון החלטה מראש של רוב בעלי הדירות בבית המשותף",
+      "confidence": "high"
+    },
+    {
+      "id": "chizuk-s6-objector-files",
+      "claim": "Section 6 of the 2008 law: an owner who objects to a Section 3 decision and claims material harm to their rights may file a claim with the mefake'ach, under Section 71c(b) to (e) of the Land Law.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_901.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "בעל דירה המתנגד להחלטה שהתקבלה בהתאם להוראות סעיף 3 וטוען לפגיעה מהותית בזכויותיו, רשאי לפנות למפקח בתביעה, ויחולו לעניין זה הוראות סעיף 71ג(ב) עד (ה) לחוק המקרקעין",
+      "confidence": "high"
+    },
+    {
+      "id": "land-law-s71c-30-days",
+      "claim": "Section 71c(b) of the Land Law, 1969: the claim is filed within 30 days of the decision, or of its delivery if the owner was not present; the mefake'ach may extend for special reasons.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/286_001.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "התביעה תוגש תוך 30 ימים מיום קבלת ההחלטה, ואם בעל הדירה לא היה נוכח בעת קבלת ההחלטה, תוך 30 ימים מיום המצאת ההחלטה; המפקח רשאי להאריך את המועד להגשת התביעה מטעמים מיוחדים שיירשמו",
+      "confidence": "high"
+    },
+    {
+      "id": "land-law-s71c-no-automatic-stay",
+      "claim": "Section 71c(e) of the Land Law, 1969: filing with the mefake'ach does not by itself delay the work.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/286_001.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "אין בפניה למפקח, כשלעצמה, כדי להוות עילה לעיכוב ביצוע ההרחבה, אלא אם כן הורה המפקח אחרת",
+      "confidence": "high"
+    },
+    {
+      "id": "first-deal-2017-2021-start-date",
+      "claim": "Section 43 of the 2021 amending law: where the first transaction in the building was signed between 3.7.2017 and 18.11.2021, Sections 39 and 41, which set the start date at publication, apply to a transaction in that building.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "יחולו על עסקה לפי תכנית החיזוק או עסקת פינוי ובינוי, באותו בית משותף, הוראות סעיף 8 לחוק התחדשות עירונית (הסכמים לארגון עסקאות), כנוסחו ערב יום הפרסום וכן הוראות סעיפים 39 ו־41 לחוק זה",
+      "confidence": "high",
+      "verified_via": "image",
+      "verified_at": "2026-12-23T02:41:20Z"
+    },
+    {
+      "id": "chizuk-s7-consent-in-writing",
+      "claim": "Section 7 of the 2008 law: an owner's consent needed for the decision must be in writing and certified by an advocate, before or after the building permit.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_901.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "תינתן בכתב ותאומת בידי עורך דין בדרך שמאמתים שטר עסקה לפי הוראות חוק המקרקעין",
+      "confidence": "high"
+    },
+    {
+      "id": "chizuk-s2a-permit-condition",
+      "claim": "Section 2(a) of the 2008 law: the law's provisions apply where a building permit was given for work in the common property under the strengthening plan.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_901.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "ניתן היתר בניה לביצוע עבודה ברכוש משותף, על פי תכנית החיזוק",
+      "confidence": "high"
+    },
+    {
+      "id": "chizuk-s9-with-or-after-strengthening",
+      "claim": "Section 9 of the 2008 law: the common-property work is done together with the strengthening or after it.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_901.htm",
+      "source_fetched_at": "2026-12-23T02:41:20Z",
+      "raw_snippet": "ייעשה יחד עם ביצוע חיזוק של הבית המשותף מפני רעידות אדמה על פי תכנית החיזוק",
+      "confidence": "high"
+    },
+    {
+      "id": "ground-6-three-alternatives",
+      "claim": "Section 2(b)(6) of the 2006 law: the developer chooses which of three alternatives to offer, and alternative (a) is letting the kashish choose among sheltered housing, a purchased apartment or a cash sum.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/73988.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "(א) מתן אפשרות לקשיש לבחור באחת מאלה: (1) מעבר לבית הורים, לרבות בתוספת תשלומי איזון, בשווי דומה לשווי מהוון של דירת תמורה",
+      "confidence": "high"
+    },
+    {
+      "id": "grounds-6-7-transition-2018",
+      "claim": "Section 17(f) of the 2018 amending law (Sefer ha-Chukim 2749, p. 959): grounds 6 and 7, and Section 5(b1) of the 2008 law, as worded in that 2018 law, cover an owner who had not signed by 29.10.2018, if at most 15 percent of the owners had signed by then.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/20/law/20_lsr_504284.pdf",
+      "source_fetched_at": "2026-12-23T01:28:37Z",
+      "raw_snippet": "יחולו על בעל דירה בבית המשותף שביום התחילה טרם חתם על עסקת פינוי ובינוי או על עסקה לפי תכנית החיזוק, לפי העניין, אם באותו מועד חתמו לא יותר מ־15% מבעלי הדירות בבית המשותף על עסקה כאמור",
+      "confidence": "high",
+      "verified_via": "image",
+      "verified_at": "2026-12-23T14:00:00Z"
+    },
+    {
+      "id": "ground-7-change-2021",
+      "claim": "The 2021 amending law (Sefer ha-Chukim 2933, p. 202) changed ground 7 of section 2(b): it lowered the age from 80 to 75 and added a terminally ill owner living in the apartment.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf",
+      "source_fetched_at": "2026-12-23T01:15:00Z",
+      "raw_snippet": "בסעיף קטן (ב)(7), במקום \"80 שנים\" יבוא \"75 שנים או שבעל הדירה המסרב המתגורר בדירה הוא חולה הנוטה למות כהגדרתו בחוק החולה הנוטה למות",
+      "confidence": "high",
+      "verified_via": "image",
+      "verified_at": "2026-12-23T17:36:27Z"
     }
   ]
 }

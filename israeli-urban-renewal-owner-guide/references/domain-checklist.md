@@ -42,7 +42,8 @@ signed agreement, does not value their apartment, and does not tell them what th
 
 - [ ] TEMPORAL SPLIT on the demolition-and-rebuild majority. Before tikkun 8 (in force 1.7.2023)
   the threshold was FOUR FIFTHS of apartments and four fifths of the common property. It is now two
-  thirds. Source: amendment note on s.5a at https://www.nevo.co.il/law_html/law01/999_901.htm
+  thirds. Source: the current s.5a at https://www.nevo.co.il/law_html/law01/999_901.htm
+  and, for the old figure and the transition, the 2023 amending law, Sefer ha-Chukim 3046
   Why core: the superseded four-fifths figure is still repeated as current across the web, and
   the old s.5a still governs a building where owners holding four fifths of both had already
   contracted before 1.7.2023 (s.25(a) of the amending law), whatever the date of the claim.
@@ -55,7 +56,7 @@ signed agreement, does not value their apartment, and does not tell them what th
   and Building Law that conditions its realisation on strengthening by demolition and rebuild or to
   the earthquake standard. The last two exclude a plan applying in a pinui-binui complex.
   Source: https://www.nevo.co.il/law_html/law01/999_901.htm s.1, definition of "tochnit ha-chizuk",
-  with the pre-2022 text shown in the amendment note.
+  which shows the current text only. The pre-2022 text is in the older revision cited in evidence.json.
   Why core: this is the single most misreported point in the domain. The owner-protection statute
   did NOT lapse with TAMA 38. The Knesset widened the definition in 2022 so that the majorities, the
   mefake'ach's jurisdiction and the refusal grounds keep applying under the municipal plans that
@@ -70,9 +71,14 @@ signed agreement, does not value their apartment, and does not tell them what th
   circumstances making the agreed terms unreasonable for this owner; (5) disability-specific
   grounds regarding the permanent replacement apartment and its adaptations, or compensation for
   their value; (6) an owner who is a KASHISH living in the apartment who was not offered at least
-  one of the listed alternatives in addition to a replacement apartment; (7) an owner aged 75, a
+  one of three alternatives, the developer choosing which, in addition to a replacement apartment:
+  (a) the KASHISH's own choice among sheltered housing, a purchased apartment or cash, (b) two
+  apartments, (c) a smaller apartment plus balancing payments; (7) an owner aged 75, a
   person defined as terminally ill, or a resident entitled to a nursing benefit under s.224(a)(5) or
-  (6) of the National Insurance Law, who was not offered a s.2(b)(6)(a) alternative.
+  (6) of the National Insurance Law, who was not offered alternative (a), their own choice.
+  Where some owners had signed before 29.10.2018, (6) and (7) as worded in 2018 cover an owner who had
+  not signed by then, and only if at most 15 percent had (s.17(f) of the 2018 amending law). The age of
+  75 and the terminally ill owner were added in 2021, the nursing-benefit limb in 2023.
   Source: https://www.nevo.co.il/law_html/law00/73988.htm s.2(b).
   Why core: this is the owner's actual legal leverage and the direct answer to "can they force me".
 
@@ -138,8 +144,9 @@ signed agreement, does not value their apartment, and does not tell them what th
   of the Authority law). Strengthening, s.5g: half within 18 months; the s.4 rate or the majority
   permitting application to the mefake'ach within 3 years; permit application ACCEPTED within
   3 years 6 months. Both extended by one year where the building is in a pinui-binui complex, or one
-  with preliminary approval, that has at least 120 units. For a transaction signed before 18.11.2021
-  every period counts from 18.11.2021. Where at most 40 percent of the apartments are public housing,
+  with preliminary approval, that has at least 120 units. Where the building's FIRST transaction
+  with the developer was signed before 18.11.2021 every period counts from 18.11.2021, except that a
+  first transaction before 3.7.2017 with a later signer is unsettled and goes to an advocate. Where at most 40 percent of the apartments are public housing,
   the proportions in paragraph (1) count only the non-public apartments.
   Why core: quoting one track's clock on the other misdates an owner's exit by years.
 
@@ -189,6 +196,14 @@ signed agreement, does not value their apartment, and does not tell them what th
 
 - [ ] s.4 of the 2008 law: SIXTY PERCENT for apartment enlargement, completing that statute's
   majority ladder.
+
+- [ ] WHAT A MAJORITY DOES, PER TYPE OF WORK. For s.3 (common property) and s.4 (enlargement) the
+  owners' decision is enough, if each consent counted toward it is in writing and certified by an advocate
+  (s.7), there is a building permit under the strengthening plan (s.2(a)), and the work is done with or
+  after the strengthening (s.9). For s.5, s.5a and pinui-binui a tribunal must rule on an owner who did
+  not agree. Against a s.3 decision the OBJECTOR files, with the mefake'ach, within 30 days of the
+  decision, or of its delivery if absent (s.6, applying s.71c(b) of the Land Law).
+  Why core: an owner told to wait for a claim can miss their own deadline.
 
 - [ ] GUARANTEE VOCABULARY, presented as market instruments and explicitly NOT as a statutory
   checklist. What is statutory is s.2(b)(3) (inadequate betuchot make refusal reasonable), the
@@ -250,7 +265,7 @@ Each of these was found in circulation and is contradicted by the statutory text
 
 | Figure in circulation | Where it appears | What the statute says |
 |---|---|---|
-| Pinui-binui needs "80 percent" of owners | Widely, including law-firm guides | There is no 80 percent rule. It is a three-part composite: two thirds of the makbetz, three fifths per building, more than half the common property. Source: s.1 of the pinui-binui law. |
+| Pinui-binui needs "80 percent" of owners | Widely, including law-firm guides | There is no 80 percent rule today. It is a three-part composite: two thirds of the makbetz, three fifths per building, more than half the common property. Source: s.1 of the pinui-binui law. |
 | Pinui-binui "dropped from 80 percent to 67 percent in 2024" | Secondary guides and news | The composite definition is not a flat 67 percent either, and the two-thirds limb is only one of its three parts. Do not restate either figure bare. |
 | TAMA 38/2 requires 80 percent | Law-firm pages, still published | Four fifths was the pre-tikkun-8 text. Since 1.7.2023 the threshold is two thirds plus two thirds, and for buildings of six or more apartments the computation routes to s.4 of the pinui-binui law. |
 | TAMA 38/1 and 38/2 both need two thirds, flatly | Kol Zchut's TAMA 38 page | Directionally right for the current text but omits the six-or-more-apartments routing rule and the pre-2023 four-fifths regime. |
@@ -280,6 +295,6 @@ Each of these was found in circulation and is contradicted by the statutory text
 
 ## Notes for the next update
 
-The four nevo pages carry inline amendment notes showing superseded text. When re-verifying, read
-the amendment note as well as the operative text, because this domain's changes are prospective and
+The nevo pages for the 2006 and 2008 laws show the current text only. When re-verifying, read the
+amending laws in Sefer ha-Chukim as well as the operative text, because this domain's changes are prospective and
 the superseded rule frequently still governs projects already in flight.

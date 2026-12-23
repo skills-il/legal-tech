@@ -1,8 +1,9 @@
 # The two tracks, their majorities, and their forums
 
 Read this before answering anything about thresholds, percentages, or who decides.
-Every figure here is taken from the statutory text. Where a threshold changed, both the current
-and the superseded value are given, with the condition on which the superseded one still governs.
+Every figure here is taken from the statutory text. The figures are the current ones. An older value
+is given only for demolition and rebuild on the strengthening track, with the condition on which it still
+governs. Other thresholds also changed over the years, and their older values are not listed here.
 
 ## The tracks at a glance
 
@@ -11,7 +12,7 @@ and the superseded value are given, with the condition on which the superseded o
 | Statute | Chok pinui u-vinui (idud mizmei pinui u-vinui), 2006 | Chok ha-mekarkein (chizuk batim meshutafim mipnei re'idot adama), 2008 |
 | Typical shape | A whole complex is cleared and rebuilt, usually several buildings | Works on one existing building, either strengthening with additions or demolition and rebuild of that building |
 | Unit of measurement | The makbetz (the complex), AND each beit meshutaf inside it | The single beit meshutaf |
-| Who decides on a refusing owner | The court | The mefake'ach al ha-batim ha-meshutafim |
+| Who decides on a refusing owner | The court | The mefake'ach al ha-batim ha-meshutafim, for a new apartment or demolition and rebuild. Other work: see "What reaching the threshold does" below |
 | Remedies against a refusing owner | Damages in tort to the consenting owners, or approval of the transaction plus appointment of an advocate or accountant to sign for them | The mefake'ach approves the work, and may appoint an advocate or accountant to contract on the owners' behalf |
 
 Sending an owner to the wrong forum costs months. Establish the track before quoting anything.
@@ -69,6 +70,9 @@ one apartment, and it is a DISCOUNT rule, not a threshold. In a beit meshutaf of
 more, an owner holding more than thirty percent of the apartments is counted as holding thirty
 percent, plus one third of the excess. The statute defines the excess ("shiur ha-hefresh") as that
 owner's share of the apartments minus thirty percent.
+
+Section 4 belongs to the pinui-binui law, so it applies to that track's special majority directly. On
+the strengthening track it is imported for demolition and rebuild only.
 
 So for a building of six or more apartments the threshold stays two thirds plus two thirds. What
 changes is the arithmetic: a single owner who has bought up a large block of the building cannot
@@ -142,12 +146,28 @@ owner aged 70 to 74 on that route to raise the point with their advocate.
 
 ## What reaching the threshold does and does not do
 
-Reaching the majority does not by itself bind a dissenting owner and does not make anyone a
-"dayar sarvan". It is what allows the consenting owners to bring the matter to the court, in
-pinui-binui, or to the mefake'ach, in the strengthening track. That forum then decides, on
-evidence, whether a particular refusal is unreasonable, and the statutory grounds in
-`owner-protections.md` are what it decides against. Say this explicitly whenever you quote a
-threshold, because owners are routinely told that hitting the number ends the argument.
+The answer depends on the track and the work. Establish both before answering.
+
+| Track and work | What the majority does | Whose move it is, and where |
+|---|---|---|
+| Pinui-binui | Does not by itself bind an owner who did not agree. The court decides whether the refusal is unreasonable (s.2(a) of the 2006 law) | The consenting side, in court |
+| Strengthening, new apartment (s.5) or demolition and rebuild (s.5a) | The starting rule is a decision of ALL the owners. Without it, the mefake'ach may approve the work on a claim by the owners who reached the threshold, after hearing every owner | The consenting owners, with the mefake'ach |
+| Strengthening, change to the common property only (s.3) | **The decision of a majority of the owners is enough**, on the conditions below the table. No tribunal has to approve it first | **The objecting owner**, with the mefake'ach, if they claim material harm to their rights (s.6) |
+| Strengthening, enlarging an apartment (s.4) | **The decision of owners of 60 percent of the apartments is enough**, on the conditions below the table. No tribunal has to approve it first | Section 6 covers only a s.3 decision. Send the owner to an advocate at once to ask what route and deadline apply |
+| Declared war-damage area | Has its own majority, below. The court may order an owner to enter a rehabilitation deal or an exit agreement (s.48(c)) | The approved developer, in the District Court (s.48) |
+
+**Conditions for a s.3 or s.4 decision:** each consent counted toward the decision must be in writing and certified
+by an advocate (s.7), there must be a building permit under the strengthening plan (s.2(a)), and the work
+must be done together with the strengthening or after it (s.9). All are sections of the 2008 law.
+
+**The objector's deadline on a s.3 decision is 30 days**, counted from the day of the decision, or from
+the day the decision was delivered to an owner who was not present when it was made. The mefake'ach may
+extend it for special reasons, and filing does not by itself stop the work. Source: s.6 of the 2008 law,
+applying s.71c(b) to (e) of the Land Law, 1969. Never tell such an owner to wait to be sued.
+
+Reaching a majority does not make anyone a "dayar sarvan". Where the court or the mefake'ach decides on
+a refusal, it does so on evidence and against the statutory grounds in `owner-protections.md`. Owners
+are routinely told that hitting the number ends the argument, so say which row applies.
 
 ## A third track: war-damaged buildings
 

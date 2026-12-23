@@ -26,15 +26,16 @@ ha-shear, be-echad me-eleh", so the list is expressly non-exhaustive. The seven 
    includes a permanent replacement apartment that lacks the adaptations that existed in the
    apartment being transferred or that its characteristics require, or the transaction includes no
    permanent replacement apartment and no consideration for the value of those adaptations.
-6. **A kashish living in the apartment** who was not offered at least one of the alternatives the
-   section lists, at the developer's choice, in addition to the option of a replacement apartment.
-   The listed alternatives include a move to sheltered housing of similar capitalised value, the
-   purchase of an alternative apartment of similar capitalised value located near their current
-   apartment where they asked for that, a cash sum at the capitalised value of a replacement
-   apartment, two apartments of similar combined value, or a smaller replacement apartment plus
-   balancing payments to similar value.
-7. **An owner living in the apartment who is one of three**, and who was not offered an alternative
-   under ground 6(a) in addition to the option of a replacement apartment: (a) a kashish who was
+6. **A kashish living in the apartment** who was not offered at least one of three alternatives, in
+   addition to the option of a replacement apartment. The developer chooses which of the three to offer:
+   **(a) letting the KASHISH choose** one of: a move to sheltered housing, the purchase of another
+   apartment (as near as possible to the current one if they asked for that), or a cash sum to buy
+   another apartment, each measured against the capitalised value of a replacement apartment;
+   (b) two apartments of similar combined value; (c) a smaller replacement apartment plus balancing
+   payments, of similar value. Offering only one of the items inside (a) is not alternative (a),
+   because there the choice belongs to the kashish.
+7. **An owner living in the apartment who is one of three**, and who was not offered alternative (a)
+   of ground 6, the owner's own choice among its three items, in addition to the option of a replacement apartment: (a) a kashish who was
    **75** at the date the first pinui-binui transaction was signed; (b) a **terminally ill person**
    as defined in the Dying Patient Law; (c) a person who at that date lived in the apartment and was
    entitled to a **nursing benefit** (gimlat siud) under s.224(a)(5) or (6) of the National Insurance
@@ -42,17 +43,31 @@ ha-shear, be-echad me-eleh", so the list is expressly non-exhaustive. The seven 
    owner who had not signed by 1.6.2023, and only if at most 30 percent of the owners had signed by
    then.
 
+**Older buildings, grounds 6 and 7.** Ground 6, and ground 7 as first worded (a kashish aged 80), were
+added in 2018. Where some owners had signed before 29.10.2018, those 2018 provisions cover an owner who
+had not signed by that date, and only if at most 15 percent of the owners had signed by then. The 2018
+wording of the s.5(b1) protection on the strengthening track had the same condition. Later changes are
+separate: the age of 75 and limb (b) of ground 7 date from 2021, and limb (c) and the current s.5(b1)
+have the 2023 conditions given in this file. Do not rule a ground out on this paragraph alone: send an
+owner in such a building to an advocate, who can say which condition applies.
+
 Source: section 2(b) of the 2006 law; for the 2023 condition, s.23(b) of the amending law, Sefer
-ha-Chukim 3046, p. 205.
+ha-Chukim 3046, p. 205; for the 2018 condition, s.17(f) of the amending law, Sefer ha-Chukim 2749, p. 959;
+for the 2021 change to ground 7, s.38(3)(b) of the amending law, Sefer ha-Chukim 2933, p. 202.
 
 **Which of the seven actually apply depends on the track. This is a named-subset import and it is
 easy to get wrong.**
 
 | Track | Grounds available | Source |
 |---|---|---|
-| Pinui-binui | All seven, and the list is open ("bein ha-shear") | s.2(b) of the 2006 law |
+| Pinui-binui | All seven, and the list is open ("bein ha-shear"). In buildings where signing began before 29.10.2018 or 1.6.2023, grounds 6 and 7 may be limited, as above | s.2(b) of the 2006 law |
 | Strengthening, demolition and rebuild (s.5a) | All seven, grounds (1) to (7) imported, except in the pre-1.7.2023 group described under "The temporal split" in `tracks-and-majorities.md`. In every case the mefake'ach must hear each owner and weigh the special circumstances of demolishing the objector's home (s.5a(a)) | s.5a(a2) of the 2008 law |
 | Strengthening, building a new apartment (s.5) | **Only grounds (1), (3) and (4)**, that is: not economically viable, no adequate securities, and special personal circumstances | s.5(b1)(2) of the 2008 law |
+
+None of the seven is imported for a decision on common-property work (s.3) or an enlargement (s.4).
+There the owners' decision is enough, if each consent counted toward it is in writing and certified by an
+advocate and the other conditions are met. An objector to a s.3 decision has a short deadline to file.
+See "What reaching the threshold does and does not do" in `tracks-and-majorities.md`.
 
 On the new-apartment track the disability grounds, the kashish alternatives menu and the 75-plus
 ground are NOT imported through s.5(b1)(2). That track has its own separate protection instead, at
@@ -263,12 +278,20 @@ breached. Source: s.1c of the 2006 law; s.5b(e) of the 2008 law for the strength
 Both tracks let the owners walk away from a project that has gone nowhere. **The clocks are
 different on each track, and mixing them up gives an owner the wrong date by years.**
 
-**Ask when the transaction was signed before computing any date.** These clocks came into force on
-18.11.2021. For a transaction signed **before 18.11.2021**, every period below is counted **from
-18.11.2021**, not from the first signature. **"First transaction" means the first one in the building with the same
+**Ask when the building's FIRST transaction with this developer was signed before computing any date.**
+These clocks came into force on 18.11.2021. The start date depends on that first transaction:
+
+| First transaction in the building | Periods count from |
+|---|---|
+| On or after 18.11.2021 | That first transaction |
+| From 3.7.2017 and before 18.11.2021 | 18.11.2021, for the deals in that building. For an owner who signed on or after 18.11.2021 this is the later and safer date; confirm it with an advocate |
+| Before 3.7.2017, and this owner also signed before 18.11.2021 | 18.11.2021 |
+| Before 3.7.2017, and this owner signed on or after 18.11.2021 | Not settled expressly in the law. Do not compute; send the owner to an advocate or the Memuneh |
+
+**"First transaction" means the first one in the building with the same
 developer**: a transaction an earlier developer signed does not start this developer's clock (s.1 of
-each law). Source: s.39(b) (pinui-binui) and s.41(b)
-(strengthening) of the amending law, Sefer ha-Chukim 2933, pp. 203-204. Where the building's FIRST
+each law). Source: s.39(b) (pinui-binui), s.41(b)
+(strengthening) and s.43 of the amending law, Sefer ha-Chukim 2933, pp. 203-204. Where the building's FIRST
 transaction was signed between 3.7.2017 and 18.11.2021, an older cancellation route also remains
 available (s.43 of that law, preserving the repealed s.8 of the 2017 organizers law). Do not compute
 that one: send the owner to their advocate or the Memuneh to check it.
