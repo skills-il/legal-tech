@@ -35,6 +35,17 @@
           "E1"
         ]
       }
+    },
+    {
+      "version": "1.4.1",
+      "date": "2026-12-23",
+      "lessons": [
+        "Resolved: the state rule on defective bids is reg 20(ד); arithmetic errors are correctable under reg 20(ג) and municipal reg 18(ג). The earlier 'no equivalent rule' and 'one-shekel mismatch' statements were wrong or unsourced.",
+        "Resolved: the s.2ב three-year look-back covers only security, cleaning and catering; the default is one year. Read the definition behind a defined term before generalising it.",
+        "Deferred, now sourced: state reg 22 (quality/price weighting), municipal reg 20(ב) (unreasonable prices), law s.2א schedule limits on threshold conditions, municipal two-copy rule (reg 13(ב)), contractor registration for works, own-experience and joint-bid checks.",
+        "Deferred: Ministry of Defense national-priority-area preference regulations 1998 (5% and 15%) are not covered.",
+        "Re-check each cycle: Gaza-envelope preference ends 1.9.2028; textile rule ends 15.7.2030."
+      ]
     }
   ]
 }

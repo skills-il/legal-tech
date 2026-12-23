@@ -1,21 +1,21 @@
 # Mandatory Declarations Reference
 
-Every Israeli public tender requires a standardized block of declarations (תצהירים). This reference lists the declarations that appear in nearly every tender, the legal basis, and what to watch for.
+Public tenders require a block of declarations (תצהירים). This reference lists the declarations that appear in nearly every tender, the legal basis, and what to watch for.
 
 ## Core declarations (every tender)
 
 ### 1. Proper bookkeeping certificate - אישור ניהול ספרים
 
 - **Legal basis:** Chok Asakot Gufim Tziburiim (Public Bodies Transactions Law)
-- **Issued by:** Israel Tax Authority
-- **Proves:** The bidder is registered with the tax authority, files returns properly, and has no outstanding issues
-- **Validity window:** Usually 12 months from issuance. Check the tender's specific requirement.
+- **Issued by:** An authorised tax official, a CPA, or a tax adviser (section 2)
+- **Proves:** The bidder keeps the books it must keep (or is exempt) and reports its income and VAT transactions. It does not certify that there are no tax debts
+- **Validity window:** Until the date printed on it, which is no later than 31 March of the year after it was issued. Check that it covers the submission deadline and renew it if the committee's work will cross that date
 - **Where to obtain:** Through the tax authority's online services or via an accountant
 
 ### 2. Fair employment declaration - תצהיר לפי חוק עסקאות גופים ציבוריים
 
 - **Legal basis:** Chok Asakot Gufim Tziburiim
-- **Content:** Declares that the bidder (and related parties) has not been convicted of violations of the Minimum Wage Law or the Foreign Workers Law within the lookback period the law defines
+- **Content:** Declares that the bidder (and related parties) has not been convicted of violations of the Minimum Wage Law or the Foreign Workers Law beyond what section 2ב allows (for security, cleaning and catering, a wider labor-law list). Details and the separate reg 6א check: SKILL.md Step 5
 - **Signatories:** An authorized officer of the bidding entity, plus verification by a lawyer
 - **Template:** Must match the template in the tender document exactly
 
@@ -36,7 +36,7 @@ Every Israeli public tender requires a standardized block of declarations (תצ�
 - **Legal basis:** Takana 6(a)(4) of Takanot Chovat HaMichrazim
 - **When required:** For labor intensive contracts (for example cleaning, security, catering, manpower services)
 - **Content:** The bidder and related parties declare compliance with the bidder's obligations regarding workers' rights
-- **Related parties:** The declaration extends to בעלי זיקה, meaning controlling shareholders and related companies
+- **Related parties:** The declaration extends to בעלי זיקה, as defined in section 2ב: controlling shareholders, controlled and sister companies, and whoever is responsible for paying wages
 
 ### 4. Conflict of interest declaration - תצהיר העדר ניגוד עניינים
 
@@ -63,7 +63,7 @@ Depending on the tender, additional declarations may be required:
 |-------------|-----------------|
 | Confidentiality undertaking | IT, consulting, or anything touching sensitive data |
 | Data protection compliance | Handling personal data subject to Israel's Privacy Protection Law |
-| Israeli preference declaration | Under the Buy Israeli regulations, for goods and services that qualify |
+| Israeli preference declaration | Under the Buy Israeli regulations, for goods that qualify |
 | Subcontractor disclosure | If the tender permits subcontracting, the bidder may need to identify all subcontractors |
 | Insurance commitment | An undertaking that the bidder will arrange required insurance if awarded |
 
