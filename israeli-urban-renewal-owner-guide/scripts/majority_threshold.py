@@ -47,6 +47,12 @@ def pinui_binui(apartments_in_building, apartments_in_complex=None):
     lines.append("Track: pinui-binui. Statute: Chok pinui u-vinui (idud mizmei pinui")
     lines.append("u-vinui), 2006, s.1, definition of 'rov meyuchas mibein baalei ha-dirot'.")
     lines.append("")
+    n = apartments_in_building
+    if n < 4:
+        lines.append("  This building has %d apartments. The 2006 law defines a 'beit meshutaf' as" % n)
+        lines.append("  having at least four apartments, so no threshold is computed for this size.")
+        lines.append("  Ask an advocate which rules apply to it.")
+        return lines, None
     lines.append("The special majority is a COMPOSITE. All three limbs must hold at once:")
     lines.append("")
     if apartments_in_complex:
@@ -59,7 +65,6 @@ def pinui_binui(apartments_in_building, apartments_in_complex=None):
         lines.append("  1. At least two thirds of all apartments in the makbetz (complex).")
         lines.append("     Pass --complex-apartments to compute this limb.")
 
-    n = apartments_in_building
     if n in (4, 5):
         lines.append(
             "  2. This building has %d apartments, so the special rule applies: at least "
@@ -79,6 +84,7 @@ def pinui_binui(apartments_in_building, apartments_in_complex=None):
     lines.append("  3. More than half of the common property in this beit meshutaf attached")
     lines.append("     to their apartments. This is a property share, not an apartment count,")
     lines.append("     and is read off the beit meshutaf register, not inferred from limb 2.")
+    lines.append("  Limbs 2 and 3 must hold in EVERY beit meshutaf in the makbetz, not only this one.")
     return lines, limb2
 
 
@@ -106,6 +112,7 @@ def chizuk(work, apartments):
         lines.append("  This building has %d apartments." % apartments)
         lines.append("  The s.5a(a) route requires a building of at least four apartments and")
         lines.append("  more than two owners, so that route is not available at this size.")
+        lines.append("  The starting rule, an advance decision of ALL the owners, remains.")
         return lines, None
     need = ceil_fraction(apartments, 2, 3)
     lines.append(
@@ -120,8 +127,8 @@ def chizuk(work, apartments):
         "  FOUR FIFTHS (%d of %d) plus four fifths of the common property. The older figure"
         % (ceil_fraction(apartments, 4, 5), apartments)
     )
-    lines.append("  still governs matters measured under the old regime, and it is the source")
-    lines.append("  of the '80 percent' figure still published as though it were current.")
+    lines.append("  still governs only a building where owners holding four fifths of both had")
+    lines.append("  already contracted before %s. The claim's filing date is not the test." % TIKKUN_8_DATE)
     if apartments >= 6:
         lines.append("")
         lines.append("  SIX OR MORE APARTMENTS: s.5a(a1) applies s.4 of the pinui-binui law to the")
@@ -181,6 +188,14 @@ def main(argv=None):
         p.error("--apartments must be at least 1")
     if args.track == "chizuk" and not args.work:
         p.error("--work is required for the strengthening track")
+    if args.signed is not None and not 0 <= args.signed <= args.apartments:
+        p.error("--signed must be between 0 and --apartments")
+    if args.largest_owner_apartments is not None and not (
+        1 <= args.largest_owner_apartments <= args.apartments
+    ):
+        p.error("--largest-owner-apartments must be between 1 and --apartments")
+    if args.complex_apartments is not None and args.complex_apartments < args.apartments:
+        p.error("--complex-apartments cannot be smaller than --apartments")
 
     if args.track == "pinui-binui":
         lines, threshold = pinui_binui(args.apartments, args.complex_apartments)
@@ -189,7 +204,13 @@ def main(argv=None):
 
     print("\n".join(lines))
 
-    if args.largest_owner_apartments is not None:
+    s4_route = args.track == "pinui-binui" or args.work == "demolition"
+
+    if args.largest_owner_apartments is not None and threshold is not None and not s4_route:
+        print("")
+        print("  s.4 discount does not apply: the 2008 law imports it for demolition and")
+        print("  rebuild only, not for building a new apartment.")
+    elif args.largest_owner_apartments is not None and threshold is not None:
         d = section4_discount(args.apartments, args.largest_owner_apartments)
         print("")
         if d is None:
@@ -208,24 +229,26 @@ def main(argv=None):
 
     if args.signed is not None:
         print("")
-        if args.signed > args.apartments:
-            print(
-                "  You gave --signed %d for a building of %d apartments. Check the numbers."
-                % (args.signed, args.apartments)
-            )
-        elif threshold is None:
-            print(
-                "  Arithmetic is not shown here because the threshold for this case routes to"
-            )
-            print("  another statute. See the note above.")
+        if threshold is None:
+            print("  No arithmetic is shown because no threshold applies here. See the note above.")
         else:
             gap = threshold - args.signed
-            print("  Signed: %d. Limb threshold shown above: %d." % (args.signed, threshold))
-            if gap > 0:
-                print("  That limb is %d apartment(s) short." % gap)
+            if args.track == "pinui-binui":
+                print("  Signed: %d. Limb 2 ONLY, this building: %d. Limb 1 is not compared here and" %
+                      (args.signed, threshold))
+                print("  can require more signatures, even where the makbetz is this one building.")
             else:
-                print("  That limb is met on the apartment count.")
-            print("  Other limbs, including every common-property limb, are NOT checked here.")
+                print("  Signed: %d. Apartments needed in this building: %d." % (args.signed, threshold))
+            if gap > 0:
+                print("  On a raw count, at least %d more apartment(s) are needed for that number." % gap)
+            else:
+                print("  The raw count of apartments reaches that number.")
+            if s4_route and args.apartments >= 6:
+                print("  This is a RAW count. s.4 counts each owner holding more than 30 percent of")
+                print("  the apartments at less, so if one has signed or will sign, more signatures")
+                print("  than this may be needed.")
+            print("  NOT checked here: every common-property limb, any other limb or building, and")
+            print("  the condition, where stated above, that there are more than two owners.")
 
     print("")
     print("NOTE: " + DISCLAIMER)

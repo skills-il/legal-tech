@@ -10,6 +10,15 @@
         "Deferred: indexation mechanics of the 2025 cancellation-payment schedule (the regulations define a maddad but the uplift computation was not worked through). Figures are given as the published schedule and routed to the owner's advocate.",
         "Carry: the Independent Judge and Expert Review had never run against this skill through v1.0.2 because the subagent channel failed repeatedly. If they did not return this cycle either, that is now a two-session pattern and the gate should be treated as structurally unavailable rather than transiently flaky."
       ]
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-23",
+      "note": "Description unchanged this cycle, so no holdout run.",
+      "lessons": [
+        "Read the transition sections of every amending law, not only the consolidated text. The start date of the lapse clocks for older deals and the scope of the old four-fifths rule appear only there.",
+        "Check that every item a changelog claims was added is present in the text. The 40 percent cancellation right was listed in 1.1.0 but missing."
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "skill_slug": "israeli-urban-renewal-owner-guide",
   "schemaVersion": "1.0",
-  "generated_at": "2026-08-31",
+  "generated_at": "2026-12-23",
   "claims": [
     {
       "id": "rov-meyuchas-pinui-binui",
@@ -224,7 +224,7 @@
     },
     {
       "id": "pinui-s1b-notice-and-documents",
-      "claim": "Section 1b of the 2006 law requires, once the first pinui-binui transaction has been signed, notice of that signature and delivery of the transaction documents to the apartment owners. Source: Section 1b of the 2006 law (סעיף 1ב).",
+      "claim": "Section 1b of the 2006 law: once the first pinui-binui transaction is signed, the developer must give notice of it to all the apartment owners in the building; the transaction documents, or a certified copy, go to the owner with whom that transaction was signed.",
       "claim_type": "law",
       "source_url": "https://www.nevo.co.il/law_html/law00/73988.htm",
       "source_fetched_at": "2026-08-31T00:00:00Z",
@@ -337,6 +337,156 @@
       "source_url": "https://www.nevo.co.il/law_html/law00/73988.htm",
       "source_fetched_at": "2026-08-31T00:00:00Z",
       "raw_snippet": "התניה לטובת בעל דירה 6א. התניה על ההוראות לפי חוק זה שאינה לטובת בעל דירה –בטלה. ביצוע ותקנות 7. (א) שר המשפטים ממונה על ביצועו של חוק זה, והוא רשאי, בהסכמת שר הבינוי והשיכון, ובאישור ועדת הפנים והגנת",
+      "confidence": "high"
+    },
+    {
+      "id": "pinui-s1d-transition-18-11-2021",
+      "claim": "Section 39(b) of the 2021 amending law (Sefer ha-Chukim 2933, p. 203): the pinui-binui lapse clocks also apply to a transaction signed before publication on 18.11.2021, but for it the periods run from publication instead of from the first transaction.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf",
+      "source_fetched_at": "2026-12-23T01:15:00Z",
+      "raw_snippet": "על אף האמור בסעיף קטן (א), תחילתו של סעיף 1ד לחוק פינוי ובינוי כנוסחו בחוק זה ביום פרסומו של חוק זה (בסעיף זה – יום הפרסום), והוא יחול גם על עסקת פינוי ובינוי שנחתמה לפני יום פרסומו של חוק זה, אולם לגבי עסקה כאמור בסעיף 1ד(א) האמור בכל מקום, במקום \"מיום שנחתמה עסקת פינוי ובינוי ראשונה\" יקראו \"מיום פרסומו של חוק התכנית הכלכלית",
+      "confidence": "high",
+      "verified_via": "image",
+      "verified_at": "2026-12-23T01:15:00Z"
+    },
+    {
+      "id": "chizuk-s5g-transition-18-11-2021",
+      "claim": "Section 41(b) of the 2021 amending law (Sefer ha-Chukim 2933, p. 204): the same start date of 18.11.2021 applies to strengthening-plan transactions signed before publication.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf",
+      "source_fetched_at": "2026-12-23T01:15:00Z",
+      "raw_snippet": "יחול גם על עסקה לפי תכנית החיזוק שנחתמה לפני יום הפרסום",
+      "confidence": "high"
+    },
+    {
+      "id": "older-cancellation-route-2017-2021",
+      "claim": "Section 43 of the 2021 amending law: where the first transaction in the building was signed between 3.7.2017 and 18.11.2021, repealed section 8 of the 2017 organizers law continues to apply alongside the new clocks.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf",
+      "source_fetched_at": "2026-12-23T01:15:00Z",
+      "raw_snippet": "ערב יום הפרסום וכן הוראות סעיפים",
+      "confidence": "high"
+    },
+    {
+      "id": "chizuk-s5a-transition-four-fifths",
+      "claim": "Section 25(a) of the 2023 amending law (Sefer ha-Chukim 3046, p. 207): the current section 5a took effect on 1.7.2023, and the previous version still applies to a building where owners holding four fifths of the apartments and of the common property had contracted before that date.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_2620741.pdf",
+      "source_fetched_at": "2026-12-23T01:15:00Z",
+      "raw_snippet": "הסעיף האמור לא יחולו על בית משותף שבעלי הדירות שבבעלותם ארבע חמישיות",
+      "confidence": "high"
+    },
+    {
+      "id": "ground-7c-transition",
+      "claim": "Section 23(b) of the 2023 amending law (Sefer ha-Chukim 3046, p. 205): limb (c) applies to an owner who had not signed by 1.6.2023, if at most 30 percent of the owners had signed by then. Section 25(b) (p. 208) sets the same condition for the current section 5 of the 2008 law, where kashish was previously 80.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_2620741.pdf",
+      "source_fetched_at": "2026-12-23T01:15:00Z",
+      "raw_snippet": "טרם חתם על עסקת פינוי ובינוי",
+      "confidence": "high"
+    },
+    {
+      "id": "ground-7c-nursing-benefit",
+      "claim": "Section 2(b)(7)(c) of the 2006 law: a person who at the date the first transaction was signed lived in the apartment and was entitled to a nursing benefit under Section 224(a)(5) or (6) of the National Insurance Law.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/73988.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "(ג) אדם שבמועד חתימת עסקת פינוי ובינוי ראשונה התגורר בדירה והיה זכאי לגמלת סיעוד לפי סעיף 224(א)(5) או (6) לחוק הביטוח הלאומי [נוסח משו",
+      "confidence": "high"
+    },
+    {
+      "id": "warlaw-s3-declaration",
+      "claim": "Section 3 of the 2026 war-damage statute: the government, or an authorised ministerial committee, may by order declare a rehabilitation and renewal area on the advisory team's recommendation, for land with a destroyed building, or without one on further conditions.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/241401.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "רשאית להכריז, בצו, לפי המלצת הצוות המייעץ, על שטח שבו נמצא בניין הרוס, לבד או יחד עם בניינים הרוסים אחרים, כעל אזור לשיקום והתחדשות",
+      "confidence": "high"
+    },
+    {
+      "id": "cancellation-schedule-conditions",
+      "claim": "2025 regulations 2 to 5: the lowest amount applies where several causes exist; half the amounts in a complex declared under Section 14(a)(1) before the first transaction in the building; payment subject to deletion of the developer's caveat; VAT is added; amounts are linked to the consumer price index.",
+      "claim_type": "amount",
+      "source_url": "https://www.nevo.co.il/law_html/law00/233662.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "בוטלה עסקה כאמור לפי יותר מסיבת ביטול אחת כאמור בתוספת, תהיה הזכאות לתשלום לפי הסכום הנמוך שבהם. (ב) על אף האמור בתקנת משנה (א), בוטלה עסקת פינוי ובינוי במתחם במסלול רשויות, שהוכרז לפני שנחתמה עסקה ראשונה בבית המשותף במתחם האמור, יהיה היזם זכאי לתשלום בגובה מחצית הסכומים הנקובים בתוספת. מחיקת הערת אזהרה כתנאי לתשלום 3. נרשמה הערת אזהרה לפי סעיף 126 לחוק המקרקעין, התשכ\"ט-1969, לטובת יזם, על זכויותיו של בעל דירה בשל עסקת התחדשות עירונית, יהיה היזם זכאי לתשלום לפי תקנות אלה בשל ביטול העסקה בכפוף למחיקת הערת האזהרה לפי סעיף 132 לחוק האמור. מס ערך מוסף 4. לסכומים שבתוספת ייווסף מס ערך מוסף לפי חוק מס ערך מוסף, התשל\"ו-1965. הצמדה למדד 5. הסכומים שבתוספת יהיו צמודים למדד הידוע ביום הקובע עד מועד התשלום בפועל ויעוגלו לשקל הקרוב",
+      "confidence": "high"
+    },
+    {
+      "id": "chizuk-s5e-disclosure",
+      "claim": "Section 5e of the 2008 law sets the parallel disclosure duties and right to withdraw consent for the strengthening track.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_901.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "כל אחד מהמנויים להלן יציין באופן ברור בפנייה הראשונה לבעלי הדירות, לפני חתימה על עסקה לפי תוכנית החיזוק וכן בנוסח הסכם ההתקשרות בעסקה לפי תוכנית החיזוק, אם הוא אחד מאלה: (1) מי שפועל מטעמו",
+      "confidence": "high"
+    },
+    {
+      "id": "warlaw-s6-declaration-deadline",
+      "claim": "Section 6 of the 2026 war-damage statute: a declaration must be made within 60 working days of the damage; extensions cannot exceed 45 working days together; for damage from 13.6.2025 until commencement the count starts at commencement.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/241401.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "הכרזה על אזור לשיקום והתחדשות לפי סעיף 3 תיעשה לא יאוחר מ-60 ימי עבודה ממועד קרות נזק המלחמה לבניין או לבניינים האמורים באותו סעיף. (ב) יושב ראש הצוות המייעץ רשאי להאריך את התקופה האמורה בסעיף קטן (א) בתקופה או בתקופות נוספות שלא יעלו יחד על 10 ימי עבודה. (ג) שר האוצר רשאי, בצו, להאריך את התקופה האמורה בסעיף קטן (א) בתקופה או בתקופות נוספות שלא יעלו יחד על 45 ימי עבודה, בשל נסיבות מיוחדות, לרבות בשל מצב מיוחד בעורף כמשמעותו בסעיף 9ג לחוק ההתגוננות האזרחית, התשי\"א-1951; האריך יושב ראש הצוות המייעץ את התקופה כאמור בסעיף קטן (ב), בתקופה או בתקופות נוספות, תבוא ההארכה כאמור במניין הימים האמורים בסעיף קטן זה. (ד) על אף האמור בסעיף קטן (א), אירע נזק מלחמה כאמור באותו סעיף קטן בתקופה שמיום י\"ז בסיוון התשפ\"ה (13 ביוני 2025) עד ערב תחילתו של חוק זה, יחל מניין התקופה שבאותו סעיף קטן ביום תחילתו של חוק זה",
+      "confidence": "high"
+    },
+    {
+      "id": "warlaw-s34-appraisal-objection",
+      "claim": "Section 34: an objection to the appraisal is due within 75 working days of the declaration.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/241401.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "ההשגה תוגש לוועדת ההשגות בתוך 75 ימי עבודה ממועד ההכרזה",
+      "confidence": "high"
+    },
+    {
+      "id": "warlaw-s38-enhanced-exit",
+      "claim": "Section 38: an exit agreement signed within 95 working days of the declaration is an enhanced exit agreement, priced at the appraisal.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/241401.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "הסכם יציאה שנחתם בתוך 95 ימי עבודה ממועד ההכרזה הוא הסכם יציאה מוגדל, ויחולו לגביו הוראות אלה: (1) התמורה בעד רכישת הזכויות במקרקעין תהיה בגובה השומה שנקבעה לפי סעיף 33(ג)",
+      "confidence": "high"
+    },
+    {
+      "id": "warlaw-s48-district-court",
+      "claim": "Section 48: the court for a claim against an owner who did not agree is the District Court.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/241401.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "\"בית המשפט\" – בית המשפט המחוזי",
+      "confidence": "high"
+    },
+    {
+      "id": "presignature-duties-start-2018",
+      "claim": "Section 17(a), (d), (e) of the 2018 amending law (Sefer ha-Chukim 2749, 29.7.2018, p. 959): in force three months after publication, 29.10.2018. Sections 1a to 1c of the 2006 law and Section 5b of the 2008 law apply to transactions signed from then, with special rules where some owners had signed earlier and an exclusion where 40 percent had.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/20/law/20_lsr_504284.pdf",
+      "source_fetched_at": "2026-12-23T01:28:37Z",
+      "raw_snippet": "הוראות סעיפים 1א עד 1ג לחוק העיקרי וסעיף 5ב לחוק חיזוק בתים משותפים, יחולו על עסקאות פינוי ובינוי שנחתמו מיום התחילה ואילך",
+      "confidence": "high",
+      "verified_via": "image",
+      "verified_at": "2026-12-23T01:28:37Z"
+    },
+    {
+      "id": "disclosure-5e-start-2023",
+      "claim": "Section 60 of the 2023 amending law (Sefer ha-Chukim 3046, p. 393) sets its general commencement at 1.6.2023 unless it provides otherwise; Section 24(7) of it added Section 5e, the disclosure duty on the strengthening track.",
+      "claim_type": "regulatory",
+      "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_2620741.pdf",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "תחילתו של חוק זה ביום י\"ב בסיוון התשפ\"ג (1 ביוני 2023), אלא אם כן נקבע בו אחרת",
+      "confidence": "high",
+      "verified_via": "image",
+      "verified_at": "2026-12-23T02:18:43Z"
+    },
+    {
+      "id": "first-transaction-same-developer",
+      "claim": "Section 1 of the 2006 law defines the first pinui-binui transaction as one not preceded by a transaction between the same developer and another owner in the building; Section 1 of the 2008 law has the parallel definition.",
+      "claim_type": "regulatory",
+      "source_url": "https://www.nevo.co.il/law_html/law00/73988.htm",
+      "source_fetched_at": "2026-12-23T01:10:00Z",
+      "raw_snippet": "שלא קדמה לה עסקת פינוי ובינוי בין אותו יזם ובין בעל דירה אחר באותו בית משותף",
       "confidence": "high"
     }
   ]

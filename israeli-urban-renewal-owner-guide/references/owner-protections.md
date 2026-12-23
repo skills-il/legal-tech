@@ -33,12 +33,17 @@ ha-shear, be-echad me-eleh", so the list is expressly non-exhaustive. The seven 
    apartment where they asked for that, a cash sum at the capitalised value of a replacement
    apartment, two apartments of similar combined value, or a smaller replacement apartment plus
    balancing payments to similar value.
-7. **An owner living in the apartment who is either 75 years old** at the date the first
-   pinui-binui transaction was signed, **or a terminally ill person** as defined in the Dying
-   Patient Law, who was not offered an alternative under ground 6(a) in addition to the option of
-   a replacement apartment.
+7. **An owner living in the apartment who is one of three**, and who was not offered an alternative
+   under ground 6(a) in addition to the option of a replacement apartment: (a) a kashish who was
+   **75** at the date the first pinui-binui transaction was signed; (b) a **terminally ill person**
+   as defined in the Dying Patient Law; (c) a person who at that date lived in the apartment and was
+   entitled to a **nursing benefit** (gimlat siud) under s.224(a)(5) or (6) of the National Insurance
+   Law. Limb (c) was added in 2023. In a building where signing had already begun, it applies to an
+   owner who had not signed by 1.6.2023, and only if at most 30 percent of the owners had signed by
+   then.
 
-Source: section 2(b) of the 2006 law.
+Source: section 2(b) of the 2006 law; for the 2023 condition, s.23(b) of the amending law, Sefer
+ha-Chukim 3046, p. 205.
 
 **Which of the seven actually apply depends on the track. This is a named-subset import and it is
 easy to get wrong.**
@@ -46,7 +51,7 @@ easy to get wrong.**
 | Track | Grounds available | Source |
 |---|---|---|
 | Pinui-binui | All seven, and the list is open ("bein ha-shear") | s.2(b) of the 2006 law |
-| Strengthening, demolition and rebuild (s.5a) | All seven, grounds (1) to (7) imported | s.5a(a2) of the 2008 law |
+| Strengthening, demolition and rebuild (s.5a) | All seven, grounds (1) to (7) imported, except in the pre-1.7.2023 group described under "The temporal split" in `tracks-and-majorities.md`. In every case the mefake'ach must hear each owner and weigh the special circumstances of demolishing the objector's home (s.5a(a)) | s.5a(a2) of the 2008 law |
 | Strengthening, building a new apartment (s.5) | **Only grounds (1), (3) and (4)**, that is: not economically viable, no adequate securities, and special personal circumstances | s.5(b1)(2) of the 2008 law |
 
 On the new-apartment track the disability grounds, the kashish alternatives menu and the 75-plus
@@ -54,7 +59,10 @@ ground are NOT imported through s.5(b1)(2). That track has its own separate prot
 s.5(b1)(1): the mefake'ach may not approve the work at all where one of the owners is a kashish, at
 75 there, or a person permanently confined to their home, unless alternative housing for the works
 period was offered, with the required adaptations. That is a flat prohibition rather than a factor
-to weigh, so it is stronger in kind but narrower in reach.
+to weigh, so it is stronger in kind but narrower in reach. Where signing in the building began before
+1.6.2023, this section in its current form covers an owner who had not signed by that date, and only
+if at most 30 percent of the owners had signed by then (s.25(b) of the amending law, Sefer ha-Chukim
+3046, p. 208). Before that amendment kashish was 80 here.
 
 Never carry the full list of seven across to the new-apartment track, and never tell an owner on
 that track that the kashish menu is available to them under s.2(b)(6).
@@ -72,15 +80,16 @@ useful:
 
 1. **The principles for determining the temura** each apartment owner will receive under the
    contract.
-2. **The maximum dates** for approving a detailed plan, for obtaining a building permit, and for
-   delivering the new apartment to the owner, or for completing the works.
+2. **The maximum dates.** On both tracks, for obtaining a building permit and for delivering the new
+   apartment to the owner; the strengthening track also allows a date for completing the works. In
+   pinui-binui only, also for approving a detailed plan.
 3. **Details of the party that will carry out the building works**, or the conditions for choosing
    that party, including as to its experience in the field.
 4. **An undertaking by the yazam to provide guarantees** in the owner's favour, to secure the
    yazam's obligations under the contract.
 
-Source: section 1 of the 2017 organizers law, definition of "iskah lefi tochnit ha-chizuk", with
-parallel wording in the pinui-binui law.
+Source: section 1 of the 2017 organizers law, definition of "iskah lefi tochnit ha-chizuk"
+(strengthening); section 1 of the 2006 law, definition of "iskat pinui u-vinui".
 
 Note what this list is and is not. It tells the owner which items must be addressed at all. It
 does not tell them whether the temura principles are generous, whether the dates are realistic, or
@@ -131,8 +140,8 @@ ironit:
 - **What a finding is worth.** Where the Memuneh determines the enquiry is justified because of a
   breach of any law, that determination is **prima facie evidence** of what it states **in any
   legal proceeding**. Decisions are published on the Authority's website.
-- **Related powers.** Under section 7a, a determination that a transaction is void or has expired
-  can, 45 days after it is served on the parties, satisfy the Registrar that the ground for the
+- **Related powers.** Under section 7a, a determination that a transaction is void for its form or for
+  predatory signing, or that an organizing agreement has expired, can, 45 days after it is served on the parties, satisfy the Registrar that the ground for the
   he'arat azhara recorded for that transaction has lapsed. Under section 16(c) of the 2017 law,
   the Memuneh may certify to an owner that an organizing agreement expired for failure to meet the
   milestones in sections 5 or 6.
@@ -207,14 +216,20 @@ regulated area and because those figures move on their own cycle. Send the owner
 Authority or to a tax professional, and tell them that is why.
 
 **Timing and a stalled project.** Ask what the contractual long-stop dates are, what happens when
-they pass, and what the owner's exit is. The minimum-content rule means maximum dates for plan
-approval, permit and delivery must be addressed in the transaction at all, so an owner can at least
-check they are present. Where the stall is at the organizing stage rather than the transaction
+they pass, and what the owner's exit is. The minimum-content rule above says which maximum
+dates must be addressed in the transaction on each track, so an owner can at least check they are
+present. Where the stall is at the organizing stage rather than the transaction
 stage, the expiry route and the Memuneh certificate described above may apply.
 
 ## Before the first signature: the kinus and the mismach ikarei hatzaa
 
-Section 1a of the 2006 law puts two duties on the developer before ANY owner in the building signs:
+Section 1a of the 2006 law puts two duties on the developer before ANY owner in the building signs.
+Section 5b(b) of the 2008 law applies the same duties before the first transaction on the
+strengthening track. These duties, and the early way out below, apply to transactions signed **from
+29.10.2018**. Where some owners in the building signed earlier, "first transaction" means the first
+one signed after that date, and where 40 percent had already signed by then with that developer they
+do not apply to the other owners. Source: s.17(a), (d), (e) of the 2018 amending law, Sefer
+ha-Chukim 2749, p. 959.
 
 1. **A gathering.** Before the first pinui-binui transaction is signed, the developer must hold, or
    take part in, a kinus of the apartment owners, at which the owners get to meet him together and
@@ -228,22 +243,42 @@ Section 1a of the 2006 law puts two duties on the developer before ANY owner in 
 This is the most actionable pre-signature right in the whole domain, and it is the one owners most
 often do not know they have. Two practical consequences worth telling an owner directly:
 
-- If nobody has held a kinus, or nobody handed you an offer document a fortnight before the first
-  neighbour signed, the process has not followed the statute. That is a fact the owner can check
-  against their own calendar without anyone's professional opinion.
+- The owner can check against their own calendar whether a kinus was held, and whether an offer
+  document arrived a fortnight before the first neighbour signed. Whether the statute was breached,
+  and what follows, is for their advocate or the Memuneh.
 - The offer document must name the securities. An owner who has been told "we will sort out the
   guarantees later" can point at s.1a and ask for the document.
 
-Section 1b then requires notice of the first signature and delivery of the transaction documents.
+Section 1b then requires notice of the first signature to **every** owner in the building, and delivery
+of the transaction documents to the owner who signed that transaction.
+
+**An early way out if this was skipped.** Where a transaction was signed before the gathering was
+held, or before the offer document was delivered, a majority of the apartment owners in the building
+may resolve to cancel, **as long as fewer than 40 percent of the owners in the building have signed**.
+Written notice goes to the developer, and the owners who contracted are not treated as having
+breached. Source: s.1c of the 2006 law; s.5b(e) of the 2008 law for the strengthening track.
 
 ## The lapse clocks: when a stalled project releases the owners
 
 Both tracks let the owners walk away from a project that has gone nowhere. **The clocks are
 different on each track, and mixing them up gives an owner the wrong date by years.**
 
+**Ask when the transaction was signed before computing any date.** These clocks came into force on
+18.11.2021. For a transaction signed **before 18.11.2021**, every period below is counted **from
+18.11.2021**, not from the first signature. **"First transaction" means the first one in the building with the same
+developer**: a transaction an earlier developer signed does not start this developer's clock (s.1 of
+each law). Source: s.39(b) (pinui-binui) and s.41(b)
+(strengthening) of the amending law, Sefer ha-Chukim 2933, pp. 203-204. Where the building's FIRST
+transaction was signed between 3.7.2017 and 18.11.2021, an older cancellation route also remains
+available (s.43 of that law, preserving the repealed s.8 of the 2017 organizers law). Do not compute
+that one: send the owner to their advocate or the Memuneh to check it.
+
+A date worked out from this section is arithmetic only. Whether a period has run and cancellation is
+open should be confirmed with an advocate or the Memuneh before any notice is sent.
+
 ### Pinui-binui, s.1d(a) of the 2006 law
 
-| Trigger | Period, from the FIRST pinui-binui transaction |
+| Trigger | Period, from the FIRST pinui-binui transaction (or from 18.11.2021, as above) |
 |---|---|
 | Developer has not contracted with at least **half** the owners in the building | 2 years |
 | Developer has not contracted with at least **three fifths** of the owners | 4 years |
@@ -256,7 +291,7 @@ law.
 
 Section 5g applies s.1d but **replaces paragraphs (1) and (2)**, so the periods are shorter:
 
-| Trigger | Period, from the FIRST transaction under the strengthening plan |
+| Trigger | Period, from the FIRST transaction under the strengthening plan (or from 18.11.2021, as above) |
 |---|---|
 | Developer has not contracted with at least **half** the owners | 18 months |
 | Developer has not contracted with the rate required under s.4 of the 2008 law, or with the majority permitting an application to the mefake'ach under s.5 or s.5a | 3 years |
@@ -271,7 +306,7 @@ Note the second limb is about acceptance of the application, not merely filing i
   every period above is **extended by one year**. Large schemes get longer.
 - **The public-housing count.** Where at most **40 percent** of the apartments in the building are
   public housing (dirot tzibduriot as defined in s.9 of the 2017 organizers law), the proportions in
-  the first limb are counted **from the non-public apartments only**.
+  the first two rows of the table are counted **from the non-public apartments only**.
 
 ### What actually happens when a clock runs out
 
@@ -314,8 +349,8 @@ of four circumstances:
 Section 5d of the 2008 law adopts the same definition for the strengthening track.
 
 Limb 4 is the one to surface, because it is the single most common pressure tactic an owner
-reports: being told the neighbours have all signed and only they are holding out. If that
-statement was untrue, it is not merely sharp practice, it is a statutory ground on which the
+reports: being told the neighbours have all signed and only they are holding out. If the
+developer or someone on his behalf said it and it was untrue, it is not merely sharp practice, it is a statutory ground on which the
 Memuneh can declare the transaction void. An owner who was told a number should write down what
 they were told and when.
 
@@ -337,25 +372,31 @@ owner in the complex will receive and what others will.
 have signed a binding engagement agreement.** Section 6a then voids any stipulation under the law
 that is not in the owner's favour, so this cannot be contracted around.
 
+Section 5e of the 2008 law sets the same disclosure duties, with the same right to withdraw consent,
+for the strengthening track, comparing temura between owners in the same building. That section came
+into force on 1.6.2023. An owner on that track who signed earlier should ask their advocate whether
+it covers them before withdrawing.
+
 This is the precise, sourced answer to "whose side is this person on". The law does not forbid
 someone being paid by the developer. It requires them to tell you, up front and in writing, and it
 gives you a way out if they did not.
 
-## Form and content are prescribed, and breach can void the transaction
+## Form and content can be prescribed, and breach can void the transaction
 
 Section 1e of the 2006 law, and Section 5g1 of the 2008 law for the strengthening track, empower
 the Minister of Justice to prescribe the form and content of these transactions, **including
 requirements whose breach means the transaction is treated as void**. The Memuneh may give an
 owner confirmation that a transaction is void on that basis.
 
-Practical consequence to state plainly: "the contract says X" is not the end of the analysis. The
-contract has to comply with prescribed requirements before its terms matter at all.
+These sections give a power to make regulations. This skill has not confirmed that any are in force, so
+do not tell an owner that a contract is void on this basis. Tell them to ask the Memuneh or their
+advocate whether requirements have been prescribed.
 
 ## What cancelling actually costs: the 2025 payment schedule
 
 Section 1d(e) directed the Minister of Justice to set what a developer may claim when a transaction
 is cancelled under the lapse-clock route. Those regulations were made in 2025, and they set a
-schedule of amounts **per apartment whose transaction was cancelled**, index-linked:
+schedule of amounts **per apartment whose transaction was cancelled**:
 
 | Track | Trigger for the cancellation | Payment per apartment |
 |---|---|---|
@@ -363,7 +404,7 @@ schedule of amounts **per apartment whose transaction was cancelled**, index-lin
 | Pinui-binui | Developer had not reached a fifth of the apartments (building of at most 34), or 7 apartments in a larger building | none |
 | Pinui-binui | Developer had not reached at least half | 5,000 NIS |
 | Pinui-binui | Developer had not reached three fifths | 7,000 NIS |
-| Pinui-binui | The two-thirds limb | 7,000 NIS |
+| Pinui-binui | Developer had not reached two thirds (cancellation under the older route, s.43 of the 2021 law) | 7,000 NIS |
 | Pinui-binui | No detailed plan submitted | 10,000 NIS |
 | Strengthening | Only one apartment in a building of three or more | none |
 | Strengthening | Not a third of the apartments (building of at most 20), or 7 in a larger building | none |
@@ -371,18 +412,29 @@ schedule of amounts **per apartment whose transaction was cancelled**, index-lin
 | Strengthening | Not the s.4 rate, or the majority permitting application to the mefake'ach | 700 NIS |
 | Strengthening | Building permit application not accepted | 1,800 NIS |
 
+The table is not the final sum. The regulations add these rules:
+
+- **VAT is added** to the amounts (reg. 4), and they are **linked to the consumer price index** from
+  the day the regulations took effect until payment (reg. 5).
+- Where more than one cause in the table applies, the **lowest** amount governs (reg. 2(a)).
+- For a pinui-binui transaction in a complex declared under s.14(a)(1) of the Authority law before
+  the first transaction in the building was signed, the amounts are **halved** (reg. 2(b)).
+- Where a he'arat azhara was registered for the developer because of the transaction, the payment is
+  subject to its deletion (reg. 3).
+
 The point to make to a frightened owner is the SHAPE of this, not the arithmetic: the exit cost is
-published, bounded, per apartment, and in several cases zero. It is not open-ended damages for
+published, per apartment, and in several cases zero. It is not open-ended damages for
 breach of contract, because s.1d(d) already says a cancelling owner is not treated as having
-breached. Give the figures as the published schedule, and send them to their own advocate to
-confirm which row their situation falls in and whether indexation applies.
+breached. Give the figures as the published schedule before VAT and indexation, and send them to their
+own advocate to confirm which row their situation falls in and the final sum.
 
 ## The guarantee vocabulary, and what is and is not statutory
 
 Owners are handed a list of Hebrew guarantee names and have no way to tell which are legally
 required and which are commercial. Be precise about the line.
 
-**What the statutes here actually say.** Two things, and only two. The absence of adequate
+**What the statutes here actually say.** Three things. The offer document owed before the first
+signature must set out the securities the developer is offering (see above). The absence of adequate
 **betuchot** for performing the transaction makes a refusal reasonable under s.2(b)(3), and where
 the appraiser set conditions for economic viability, so does the absence of adequate **eravuyot**
 that those conditions will be met. Separately, the minimum content of the transaction must include

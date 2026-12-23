@@ -2,7 +2,7 @@
 
 Read this before answering anything about thresholds, percentages, or who decides.
 Every figure here is taken from the statutory text. Where a threshold changed, both the current
-and the superseded value are given, because the superseded one still governs older matters.
+and the superseded value are given, with the condition on which the superseded one still governs.
 
 ## The tracks at a glance
 
@@ -38,8 +38,7 @@ A different and lower composite governs the economic-viability question: owners 
 the common property** in each. Source: section 1, definition of "rov meyuchas mibein baalei
 ha-dirot le-inyan kevi'at kedaiut kalkalit".
 
-This matters because it is a separate right with a lower bar. A minority group that cannot block
-the deal may still be numerous enough to trigger the appraisal route.
+This matters because it is a separate right with a lower bar than the special majority.
 
 ### Discounting an objector's vote
 
@@ -77,18 +76,27 @@ carry the vote on their own weight. Worked example, a building of ten apartments
 holds five: that owner's raw share is 50 percent, the excess over 30 percent is 20 percent, one
 third of that is about 6.67 percent, so they are counted at about 36.67 percent rather than 50.
 
-This is the correct answer to the very common question "my neighbour bought four flats, can he
-force this through". Read section 4 before answering it.
+This bears on the very common question "my neighbour bought four flats, can he force this through".
+The discount needs a building of six apartments or more and a holding above 30 percent, so four flats
+reach it only in a building of 6 to 13 apartments. Read section 4 before answering.
 
 ### The temporal split on demolition and rebuild
 
 Before **tikkun 8, in force 1.7.2023**, the threshold at s.5a(a) was **four fifths of the
 apartments and four fifths of the common property**. It is now two thirds.
 
-Both figures are live knowledge. The current figure is what a project starting today must meet.
-The superseded figure is what a claim brought under the old regime was measured against, and it
-is also the source of the "TAMA 38 needs 80 percent" claim that is still published everywhere as
-though it were current.
+The old version of s.5a still governs one group: a building where owners holding four fifths of the
+apartments **and** four fifths of the common property had already contracted, before 1.7.2023, in a
+strengthening-plan transaction for that work. The test is who had contracted by that date, not when
+the claim is filed. The whole old section applies to that group, so the s.5a(a1) counting rule and the
+s.5a(a2) imported refusal grounds, both added by tikkun 8, do not. What remains for that
+group is s.5a(a) itself: the mefake'ach must hear every owner and weigh the special circumstances of
+demolishing the objector's home. Every other building is measured by
+the current two thirds. Source: s.25(a) of
+the amending law, Sefer ha-Chukim 3046, p. 207.
+
+The superseded figure is also the source of the "TAMA 38 needs 80 percent" claim that is still
+published everywhere as though it were current.
 
 ## "Has TAMA 38 ended?" The accurate answer
 
@@ -116,15 +124,21 @@ apply to projects running under the municipal plans that succeeded TAMA 38, prov
 falls within one of the three limbs. Which limb a particular local plan falls under is a question
 about that plan's text and is not something to assert without reading it.
 
-## Kashish: three thresholds, not one
+## Kashish: the age depends on the route
+
+"First transaction" in this table means the first one in the building with the same developer (s.1 of
+each law).
 
 | Where | Age | Additional condition | Source |
 |---|---|---|---|
 | Pinui-binui law, general definition | 70 | Resident in that apartment for at least two years, both measured at the date the first pinui-binui transaction in the building was signed | s.1 of the 2006 law |
 | Pinui-binui law, s.2(b)(7)(a) ground | 75 | Measured at the date the first pinui-binui transaction was signed | s.2(b)(7)(a) |
-| Strengthening law, protection at s.5(b1) | 75 | Measured at the date the first transaction under the strengthening plan was signed | s.5(b1) of the 2008 law |
+| Strengthening law, building a new apartment, protection at s.5(b1)(1) | 75 | Measured at the date the first transaction under the strengthening plan was signed | s.5(b1)(1) of the 2008 law |
+| Strengthening law, demolition and rebuild | As in the first two rows: 70 plus two years for ground 6, 75 for ground 7(a) | Measured at the date the first transaction under the strengthening plan was signed | s.5a(a2) of the 2008 law, importing s.2(b)(6) and (7) of the 2006 law |
 
-Never carry one age across the two statutes.
+The 2008 law defines kashish as 75 for s.5(b1) only ("in this subsection"). The last row is a
+reading of the text on that basis, and some guides give 75 for demolition projects too, so tell an
+owner aged 70 to 74 on that route to raise the point with their advocate.
 
 ## What reaching the threshold does and does not do
 
@@ -138,15 +152,33 @@ threshold, because owners are routinely told that hitting the number ends the ar
 ## A third track: war-damaged buildings
 
 Since 2026 there is a separate statute, chok shikum nizkei milchama be-derech shel hitchadshut
-ironit, for rehabilitating war-damaged areas through urban renewal. An owner whose building was hit
-is NOT on the pinui-binui or strengthening track by default, and quoting those thresholds to them
-is wrong. Establish this first whenever war damage is mentioned.
+ironit, for rehabilitating war-damaged areas through urban renewal. **What puts a building on this
+track is a declaration, not the damage.** Under s.3 the government, or a ministerial committee it
+authorised, may declare a rehabilitation and renewal area by order, on the recommendation of the
+advisory team. So when war damage is mentioned, first ask whether an area that includes the building
+has been declared. If it has not, do not quote this section's majority; establish which of the
+other two tracks the project is on.
+
+**A declaration has a deadline.** Under s.6 it must be made within 60 working days of the damage,
+with extensions that together cannot exceed 45 working days. For damage between 13.6.2025 and the
+law's commencement, the count started at commencement; the law was published on 5.4.2026. So for
+damage before 5.4.2026 those periods have run out as the law stood in December 2026. Do not tell
+such an owner to wait for a declaration. Declarations are published on the planning administration's
+website (s.7), so tell the owner to check there, and with an advocate, whether their area was declared.
+
+**Inside a declared area short deadlines run from the declaration.** This section gives the majority
+only. Among others, an objection to the appraisal is due within 75 working days (s.34), and an exit
+agreement signed within 95 working days is an enhanced one, priced at the appraisal (s.38). The
+forum for a claim against an owner who did not agree is the District Court (s.48). Send the owner to
+an advocate at once.
 
 Two definitions do the work:
 
 - **A destroyed building (binyan harus)** is one that suffered war damage where **the local
   authority's engineer** determined, for the purposes of that law, that it was destroyed or must be
-  demolished. That determination is the gate, not the owner's view and not the developer's.
+  demolished. That determination makes the land eligible for a declaration under s.3(a). It is not
+  itself a declaration. Under s.3(b) an area with no destroyed building can also be declared, on
+  further conditions.
 - **A rehabilitation and renewal area (ezor le-shikum ve-hitchadshut)** is declared under the
   statute, and a rehabilitation and renewal plan is the local or detailed plan matching its
   boundaries.
@@ -163,11 +195,11 @@ Two definitions do the work:
 A plot with no building on it is counted as a plot containing one apartment.
 
 Note the irony worth stating to a user: four fifths is a real threshold **here**, on the
-war-damage track, and it is exactly the figure wrongly quoted for the other two tracks. Do not let
+war-damage track, and it is exactly the figure wrongly quoted as current for the other two tracks. Do not let
 that coincidence pull you into using it elsewhere.
 
-The transaction with an owner under this statute carries the same minimum-content spine as the
-other tracks: temura principles, maximum dates for plan approval, permit and delivery, details of
+The transaction with an owner under this statute carries minimum content similar to
+pinui-binui: temura principles, maximum dates for plan approval, permit and delivery, details of
 who will build, and an undertaking by the developer to provide guarantees in the owner's favour.
 
 Because this statute is recent and is being applied to live cases, treat its detail as the most

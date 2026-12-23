@@ -2,6 +2,34 @@
 
 All notable changes to this skill.
 
+## [1.1.2] - 2026-12-23
+
+### Fixed
+
+Each correction was read from the statute or its amending law.
+
+- **Lapse clocks for older deals.** For a transaction signed before 18.11.2021 the periods count from
+  18.11.2021, not from the first signature. The skill previously gave the first signature for all.
+- **The old four-fifths threshold.** It still governs only demolition and rebuild on the strengthening
+  track, in a building where owners holding four fifths of the apartments and of the common property
+  had contracted for it before 1.7.2023. The skill previously tied it to the claim.
+- **War-damage track.** It applies to an area the government has declared. The engineer's
+  determination that a building is destroyed is not the declaration. The deadline for a declaration
+  and the short deadlines inside a declared area are now stated.
+- **Refusal ground 7** now includes its third limb, an owner entitled to a nursing benefit.
+- **Kashish at 75** in the 2008 law is limited to the new-apartment route.
+- **The 120-unit extension** now carries its condition everywhere it appears.
+- **Cancellation payments** now state VAT, indexation, the lowest-amount rule, the half-amount rule and
+  the caveat-deletion condition.
+- **The cancellation right before 40 percent have signed**, listed under 1.1.0 but missing from the
+  text, is now in `references/owner-protections.md`.
+- **Conditions that were missing**: the 29.10.2018 start of the pre-signature duties, the 1.6.2023
+  start of the disclosure duty on the strengthening track, the detailed-plan date (pinui-binui only),
+  who receives the transaction documents, and who must have given the misleading information.
+- **`majority_threshold.py`** refuses impossible inputs and pinui-binui buildings under four apartments,
+  no longer shows the section 4 discount for new-apartment work, and says that a signature count is a
+  raw count that section 4 can lower.
+
 ## [1.1.0] - 2026-08-31
 
 ### Added
@@ -39,8 +67,8 @@ re-verified at source.
   majority ladder.
 - **The guarantee vocabulary**, deliberately framed as market instruments rather than a statutory
   checklist, because none of the four core statutes names a specific instrument. What is statutory
-  is only that inadequate securities make a refusal reasonable and that the transaction must carry
-  an undertaking to provide guarantees. Adequacy stays out of scope by design.
+  is that inadequate securities make a refusal reasonable, that the transaction must carry an
+  undertaking to provide guarantees, and that the offer document must set out the securities. Adequacy stays out of scope by design.
 
 ## [1.0.2] - 2026-08-31
 

@@ -37,14 +37,15 @@ signed agreement, does not value their apartment, and does not tell them what th
 
 - [ ] Strengthening track, BUILDING-SIZE sub-dimension. For a beit meshutaf with SIX APARTMENTS OR
   MORE, the majority for demolition and rebuild is computed under s.4 of the pinui-binui law,
-  mutatis mutandis, not under the plain two-thirds rule. Source: s.5a(a1), same page.
-  Why core: most real buildings have six or more apartments, so the plain rule is the exception.
+  mutatis mutandis. The threshold stays two thirds; s.4 discounts a large owner's weight. Source: s.5a(a1), same page.
+  Why core: most real buildings have six or more apartments, so the counting rule usually has to be checked.
 
 - [ ] TEMPORAL SPLIT on the demolition-and-rebuild majority. Before tikkun 8 (in force 1.7.2023)
   the threshold was FOUR FIFTHS of apartments and four fifths of the common property. It is now two
   thirds. Source: amendment note on s.5a at https://www.nevo.co.il/law_html/law01/999_901.htm
-  Why core: the superseded four-fifths figure is still repeated as current across the web, and a
-  claim filed under the old regime was measured against the old threshold.
+  Why core: the superseded four-fifths figure is still repeated as current across the web, and
+  the old s.5a still governs a building where owners holding four fifths of both had already
+  contracted before 1.7.2023 (s.25(a) of the amending law), whatever the date of the claim.
 
 - [ ] TEMPORAL SPLIT on what "the strengthening plan" means, and the correct answer to "is TAMA 38
   over". Tikkun 7 (in force 10.7.2022) REPLACED the definition of "tochnit ha-chizuk". It previously
@@ -69,8 +70,9 @@ signed agreement, does not value their apartment, and does not tell them what th
   circumstances making the agreed terms unreasonable for this owner; (5) disability-specific
   grounds regarding the permanent replacement apartment and its adaptations, or compensation for
   their value; (6) an owner who is a KASHISH living in the apartment who was not offered at least
-  one of the listed alternatives in addition to a replacement apartment; (7) an owner aged 75 or a
-  person defined as terminally ill, who was not offered a s.2(b)(6)(a) alternative.
+  one of the listed alternatives in addition to a replacement apartment; (7) an owner aged 75, a
+  person defined as terminally ill, or a resident entitled to a nursing benefit under s.224(a)(5) or
+  (6) of the National Insurance Law, who was not offered a s.2(b)(6)(a) alternative.
   Source: https://www.nevo.co.il/law_html/law00/73988.htm s.2(b).
   Why core: this is the owner's actual legal leverage and the direct answer to "can they force me".
 
@@ -85,7 +87,8 @@ signed agreement, does not value their apartment, and does not tell them what th
 
 - [ ] The statutory MINIMUM CONTENT of the transaction, which is what an owner should check is
   present at all: the principles for determining the temura each owner receives; the maximum dates
-  for approving a detailed plan, obtaining a building permit and delivering the new apartment; the
+  for obtaining a building permit and delivering the new apartment, and in pinui-binui only also for
+  approving a detailed plan; the
   identity of the party that will perform the building work or the conditions for choosing it,
   including its experience; and an undertaking by the yazam to provide guarantees in the owner's
   favour. Source: https://www.nevo.co.il/law_html/law01/501_590.htm s.1, definition of "iskah lefi
@@ -123,8 +126,9 @@ signed agreement, does not value their apartment, and does not tell them what th
 - [ ] PRE-SIGNATURE duties, s.1a of the 2006 law: a kinus of the apartment owners before the first
   transaction is signed, and a mismach ikarei hatzaa delivered to EVERY owner in the building not
   later than two weeks before that first signature, setting out the temura principles, the securities
-  offered and the developer's professional experience. s.1b adds notice of the first signature and
-  delivery of the transaction documents.
+  offered and the developer's professional experience. s.1b adds notice of the first signature to
+  every owner, and delivery of the transaction documents to the owner who signed. For transactions
+  signed from 29.10.2018 (s.17 of the 2018 amending law).
   Why core: the most actionable pre-signature right in the domain, checkable by the owner against
   their own calendar with no professional input.
 
@@ -133,9 +137,10 @@ signed agreement, does not value their apartment, and does not tell them what th
   submitted within 4 years 6 months (that last limb disapplied in a complex declared under s.14(a)(1)
   of the Authority law). Strengthening, s.5g: half within 18 months; the s.4 rate or the majority
   permitting application to the mefake'ach within 3 years; permit application ACCEPTED within
-  3 years 6 months. Both extended by one year where the complex has at least 120 units. Where at most
-  40 percent of the apartments are public housing, the first-limb proportions count only the
-  non-public apartments.
+  3 years 6 months. Both extended by one year where the building is in a pinui-binui complex, or one
+  with preliminary approval, that has at least 120 units. For a transaction signed before 18.11.2021
+  every period counts from 18.11.2021. Where at most 40 percent of the apartments are public housing,
+  the proportions in paragraph (1) count only the non-public apartments.
   Why core: quoting one track's clock on the other misdates an owner's exit by years.
 
 - [ ] WHAT CANCELLATION ACTUALLY DOES, s.1d(a) and (d): a majority of owners in the building,
@@ -150,9 +155,10 @@ signed agreement, does not value their apartment, and does not tell them what th
   hitchadshut ironit, 2026. A destroyed building is one the LOCAL AUTHORITY ENGINEER determined was
   destroyed or must be demolished after war damage. Its special majority is disjunctive: a majority
   of owners holding a majority of apartments in each of most buildings in the declared area, OR at
-  least four fifths of all apartments in the area.
-  Why core: an owner whose building was hit is this skill's user, and answering them from either
-  other track is wrong. Note this is the one track where four fifths is genuinely the figure.
+  least four fifths of all apartments in the area. The track applies to an area the government
+  DECLARED under s.3; the engineer's determination only makes the land eligible.
+  Why core: an owner whose building was hit is this skill's user, and the rules turn on whether an
+  area was declared.
 
 - [ ] PREDATORY SIGNING (hachtama pog'anit), s.5b of the 2006 law and s.5d of the 2008 law: four
   circumstances in which the Memuneh may declare the transaction VOID, including misleading the
@@ -171,21 +177,23 @@ signed agreement, does not value their apartment, and does not tell them what th
   under 40 percent have signed, without being treated as in breach.
   Why core: a live early-window exit that is distinct from the lapse clocks.
 
-- [ ] FORM AND CONTENT ARE PRESCRIBED, s.1e of the 2006 law and s.5g1 of the 2008 law: the Minister
-  of Justice sets requirements whose breach renders the transaction void, and the Memuneh may
+- [ ] FORM AND CONTENT CAN BE PRESCRIBED, s.1e of the 2006 law and s.5g1 of the 2008 law: the Minister
+  of Justice may set requirements whose breach renders the transaction void, and the Memuneh may
   confirm that.
 
 - [ ] COST OF CANCELLING, the 2025 regulations under s.1d(e): a published per-apartment schedule,
   zero in several cases, topping out at 10,000 NIS on the pinui-binui track and 1,800 NIS on the
-  strengthening track.
-  Why core: bounded, published exit cost is the direct answer to the fear of open-ended liability.
+  strengthening track, before VAT and indexation, with the lowest-amount, half-amount and
+  caveat-deletion rules.
+  Why core: a published exit cost is the direct answer to the fear of open-ended liability.
 
 - [ ] s.4 of the 2008 law: SIXTY PERCENT for apartment enlargement, completing that statute's
   majority ladder.
 
 - [ ] GUARANTEE VOCABULARY, presented as market instruments and explicitly NOT as a statutory
-  checklist. What is statutory is only s.2(b)(3) (inadequate betuchot make refusal reasonable) and
-  the minimum-content undertaking to provide guarantees. No statute behind this skill names a
+  checklist. What is statutory is s.2(b)(3) (inadequate betuchot make refusal reasonable), the
+  minimum-content undertaking to provide guarantees, and the duty to set out the securities in the
+  offer document (s.1a(b)). No statute behind this skill names a
   specific instrument.
   Why core: owners cannot ask about what they cannot name, but overstating it invents a legal duty.
 
@@ -247,7 +255,7 @@ Each of these was found in circulation and is contradicted by the statutory text
 | TAMA 38/2 requires 80 percent | Law-firm pages, still published | Four fifths was the pre-tikkun-8 text. Since 1.7.2023 the threshold is two thirds plus two thirds, and for buildings of six or more apartments the computation routes to s.4 of the pinui-binui law. |
 | TAMA 38/1 and 38/2 both need two thirds, flatly | Kol Zchut's TAMA 38 page | Directionally right for the current text but omits the six-or-more-apartments routing rule and the pre-2023 four-fifths regime. |
 | "TAMA 38 has ended, so the protections no longer apply" | Common inference from the 2022 expiry coverage | Tikkun 7 widened "tochnit ha-chizuk" in 2022 to cover the successor municipal plans, precisely so the protections continue. |
-| Kashish means 70 (or means 75), one number for the whole domain | Most guides pick one | It is 70 plus two years' residence in the pinui-binui law, 75 in s.5(b1) of the strengthening law, and 75 again at s.2(b)(7)(a) of the pinui-binui law. Three thresholds, different triggers. |
+| Kashish means 70 (or means 75), one number for the whole domain | Most guides pick one | It is 70 plus two years' residence in the pinui-binui law, 75 in s.5(b1) of the strengthening law (new-apartment route only), and 75 again at s.2(b)(7)(a) of the pinui-binui law. The demolition route imports the pinui-binui grounds. |
 | The six-apartment rule sets a different (higher) majority | Inferred from the bare cross-reference in s.5a(a1); this skill shipped the error in v1.0.0 | s.4 of the pinui-binui law is a discount on a large owner's counted weight, not a threshold. The majority stays two thirds plus two thirds. |
 | All seven refusal grounds apply on every strengthening-track project | Widely assumed | s.5(b1)(2) imports only grounds (1), (3) and (4) on the new-apartment track. Only s.5a(a2), the demolition track, imports all seven. |
 | The pinui-binui tax exemption is perek chamishi 5 of the Land Taxation Law | Common, and it was in this skill's own commissioning brief | Pinui-binui is perek chamishi 4, opening at s.49yod-tet. Perek chamishi 5 (s.49lamed-gimel) is the TAMA 38 building-rights exemption. The skill deliberately states no chapter, but do not introduce the wrong one on a future update. |
