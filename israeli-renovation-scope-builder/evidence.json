@@ -1,8 +1,8 @@
 {
   "skill_slug": "israeli-renovation-scope-builder",
   "schemaVersion": "1.0",
-  "generated_at": "2026-08-26T21:43:38+00:00",
-  "method": "Every Hebrew snippet below was read from the source's own text layer: he.wikisource.org via ?action=raw (curl, not a model-summarised fetch), or pdftotext over the official Reshumot PDF. Snippets are byte-verbatim except where a note says the row is a table or template payload read in document order. En dashes inside snippets are the source's own characters and are preserved deliberately.",
+  "generated_at": "2026-12-23T17:38:11Z",
+  "method": "Each raw_snippet is copied from the page at its source_url: a he.wikisource.org page as displayed or in its wikitext, a PDF from Reshumot, or the Nevo page. Notes say where a quote joins table rows, leaves out a cross-reference or changes how a fraction is written. En dashes inside quotes are the source's own.",
   "claims": [
     {
       "claim_id": "kablanut-s1-definition",
@@ -79,9 +79,9 @@
       "claim": "The customer must accept the work at the agreed date, and absent agreement within a reasonable time after the contractor notified him that the work is finished. While the asset is still with the contractor he is responsible as a bailee for reward. [סעיף 6]",
       "claim_type": "law",
       "source_url": "https://he.wikisource.org/wiki/חוק_חוזה_קבלנות",
-      "raw_snippet": "נעשו המלאכה או השירות בנכס בידי הקבלן, חייב המזמין לקבלו במועד שהוסכם עליו, ובאין הסכם – תוך זמן סביר לאחר שהקבלן הודיע לו שגמר את המלאכה או השירות.",
+      "raw_snippet": "נעשו המלאכה או השירות בנכס בידי הקבלן, חייב המזמין לקבלו במועד שהוסכם עליו, ובאין הסכם – תוך זמן סביר לאחר שהקבלן הודיע לו שגמר את המלאכה או השירות. (ב) אבד או ניזק הנכס בעודו בידי הקבלן – (1) אחראי הקבלן, לענין חוק השומרים, תשכ״ז–1967, כשומר שכר ששמירת הנכס אינה טפלה למטרה העיקרית של החזקתו; (2) פטור המזמין מתשלום השכר, זולת אם אבד או ניזק הנכס אחרי שהמזמין היה חייב לקבלו ומסיבה שהקבלן אינו אחראי לה.",
       "confidence": "high",
-      "fetched_at": "2026-08-10T00:00:00Z",
+      "fetched_at": "2026-12-23T01:29:29Z",
       "notes": "Section 6(a), headed 'קבלת הנכס והעברת הסיכון'. Acceptance is the event that starts the contractual warranty clock."
     },
     {
@@ -112,7 +112,7 @@
       "raw_snippet": "על חוזה להספקת נכס שיש להפיקו או לייצרו והקבלן קיבל עליו לתת את עיקר החמרים הדרושים לכך, יחולו הוראות חוק המכר, תשכ״ח–1968.",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Section 8(b), read from the raw wikitext with the cross-reference template expanded. Note the narrow scope: it targets supplying a produced ASSET, not renovating an existing apartment. A renovation where the contractor buys the tiles stays a chozeh kablanut."
+      "notes": "Section 8(b), with the cross-reference template expanded. Note the narrow scope: it targets supplying a produced ASSET, not renovating an existing apartment. A renovation where the contractor buys the tiles stays a chozeh kablanut."
     },
     {
       "claim_id": "moser-tashlumim-mazmin-definition",
@@ -155,6 +155,86 @@
       "notes": "Section 3(b). Applies to the state-body track in 3(a), not to a business payer."
     },
     {
+      "claim_id": "moser-tashlumim-s3h-budgeted-bodies",
+      "claim": "A budgeted higher-education institution, a budgeted body or another body established by law was to pay not later than 45 days from the end of the month in which the invoice was submitted, unless the contract expressly sets another date with the approval of that body's director general. Section 10(א) applies the 3(א) and 3(ב) dates to these bodies from a year after commencement. [סעיף 3(ה)]",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "מזמין שהוא מוסד להשכלה גבוהה מתוקצב, גוף מתוקצב או גוף אחר שהוקם לפי דין, למעט רשות מדינה, רשות מקומית והמועצה להסדר ההימורים בספורט, שהתקשר עם ספק בחוזה לביצוע עסקה, ישלם לספק את התמורה בעד העסקה לא יאוחר מ־45 ימים מתום החודש שבו הומצא לו החשבון, אלא אם כן קבעו הצדדים באופן מפורש בחוזה, באישור המנהל הכללי של המזמין, מועד אחר לתשלום;",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:05:23Z",
+      "notes": "Section 3(ה)(1). Read together with section 10(א), see moser-tashlumim-s10a-ministry-dates."
+    },
+    {
+      "claim_id": "moser-tashlumim-s3v-local-authority",
+      "claim": "A local authority pays not later than 45 days from the end of the month in which the invoice was submitted, or 80 days for construction engineering works. [סעיף 3(ו)]",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "מזמין שהוא רשות מקומית שהתקשר עם ספק בחוזה לביצוע עסקה, ישלם לספק את התמורה בעד העסקה לא יאוחר מ־45 ימים מתום החודש שבו הומצא לו החשבון, ולגבי עסקה לביצוע עבודות הנדסה בנאיות – לא יאוחר מ־80 ימים מתום החודש שבו הומצא לו החשבון.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:05:23Z",
+      "notes": "Section 3(ו)(1). The deferral for externally funded amounts is in section 3(ו)(2), see moser-tashlumim-s3v2-deferral."
+    },
+    {
+      "claim_id": "moser-tashlumim-s3v2-deferral",
+      "claim": "A local authority may defer the externally funded part until 10 business days after it receives the funding, on written notice given no later than the engagement or, in a tender, its publication. [סעיף 3(ו)(2)]",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "רשאית הרשות המקומית לדחות את מועד תשלום החלק היחסי מהתמורה שממומן באמצעות המימון החיצוני (בפסקה זו – תשלום נדחה), עד תום 10 ימי עסקים מיום קבלת המימון החיצוני",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Section 3(ו)(2). The notice condition is in paragraph (א): לא יאוחר ממועד ההתקשרות, ואם ההתקשרות נעשית במכרז – פרסום המכרז."
+    },
+    {
+      "claim_id": "moser-tashlumim-s3v2-150-days",
+      "claim": "The deferred payment is due not later than 150 days from submission of the invoice, even if the external funding has not arrived. [סעיף 3(ו)(2)(ב)]",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "שהתשלום הנדחה ישולם לא יאוחר מ־150 ימים מהיום שבו הומצא החשבון לרשות המקומית, אף אם היא לא קיבלה את המימון החיצוני.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Section 3(ו)(2)(ב)."
+    },
+    {
+      "claim_id": "moser-tashlumim-local-authority-definition",
+      "claim": "For that law a local authority includes a corporation at least half held by one, and a water and sewage company. [סעיף 2]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "”רשות מקומית“ – לרבות תאגיד שבידי רשות מקומית לפחות מחצית מההון או מחצית מכוח ההצבעה בו וחברה כהגדרתה בחוק תאגידי מים וביוב;",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Definitions section."
+    },
+    {
+      "claim_id": "moser-tashlumim-s10a-ministry-dates",
+      "claim": "The section 3(א) and 3(ב) dates apply to the bodies in section 3(ה) from one year after commencement, unless otherwise provided for them. [סעיף 10(א)]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "הוראות סעיף 3(א) ו־(ב) יחולו על מזמין שהוא אחד מהגופים שהוראות סעיף 3(ה) חלות עליו, לעניין עסקאות בינו ובין ספק, בתום שנה מיום התחילה, אלא אם כן נקבע אחרת לגבי אותם גופים",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Section 10(א). Section 10(ב) allows an extension of up to one more year. Whether other terms were set for a given body was not checked, so the skill tells the user to ask the body."
+    },
+    {
+      "claim_id": "moser-tashlumim-s12d-recovery",
+      "claim": "Section 3(ו) does not apply to a local authority in recovery, unless the ministers provide otherwise. [סעיף 12(ד)]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מוסר_תשלומים_לספקים",
+      "raw_snippet": "הוראות סעיף 3(ו) לא יחולו על רשות מקומית בהבראה",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Section 12(ד). Defined there as an authority with an approved recovery plan or an accompanying accountant in office."
+    },
+    {
+      "claim_id": "rishum-kablanim-law-building-definition",
+      "claim": "The contractor-registration law defines building engineering works to include interior building. The payment law adopts that definition. [סעיף 1]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_רישום_קבלנים_לעבודות_הנדסה_בנאיות",
+      "raw_snippet": "”עבודות הנדסה בנאיות“ – בניה, לרבות בניית פנים",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Section 1, definition of עבודות הנדסה בנאיות."
+    },
+    {
       "claim_id": "tochnit-145a2-permit-and-carveout",
       "claim": "Section 145(a)(2) of the Planning and Building Law requires a permit for erecting a building, demolishing and re-erecting it, adding to an existing building, and any repair to it, expressly excepting an internal change in a dwelling. [סעיף 145]",
       "claim_type": "law",
@@ -162,7 +242,7 @@
       "raw_snippet": "הקמתו של בנין, הריסתו והקמתו שנית, כולו או מקצתו, הוספה לבנין קיים וכל תיקון בו, למעט שינוי פנימי בדירה;",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Read via ?action=raw wikitext. Note the breadth of 'וכל תיקון בו': ANY repair to a building needs a permit unless it falls inside the internal-change carve-out or a separate exemption."
+      "notes": "Note the breadth of 'וכל תיקון בו': ANY repair to a building needs a permit unless it falls inside the internal-change carve-out or a separate exemption."
     },
     {
       "claim_id": "tochnit-145a2-shinui-pnimi-definition",
@@ -202,7 +282,7 @@
       "raw_snippet": "הקמת מצללה פטורה מהיתר, ובלבד שמתקיימים בה תנאים אלה: (1) שטחה אינו עולה על 50 מ״ר או על 1 ⁄ 4 משטח הקרקע הפנוי ממבנים או הגג – הכול לפי הגדול יותר;",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Regulation 12. The fraction is sup/sub markup in the wikitext and is normalised to 1/4 here; that is the only deviation from byte-verbatim. 'הכול לפי הגדול יותר' matters: guides routinely state a flat 50 sqm cap, which UNDERSTATES the exemption."
+      "notes": "Regulation 12. The fraction is sup/sub markup in the wikitext and is written as 1/4 here. 'הכול לפי הגדול יותר' matters: a flat 50 sqm cap understates the exemption."
     },
     {
       "claim_id": "petur-12-matzlela-definition",
@@ -232,16 +312,26 @@
       "raw_snippet": "הודעה על ביצוע עבודה לפי תקנה זו ערוכה לפי הטופס שבתוספת, תימסר לרשות הרישוי בתוך 45 ימים ממועד ביצועה",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Canonical formula, quoted from regulation 12(3). Every regulation containing '45 ימים' was enumerated: regs 8, 9, 11, 12, 14, 17, 21, 22, 22א, 22ב, 22ג, 24, 24א, 28, 29, 30ד, 30לא, 30לב, 30לג, 30לד, 33, 34, 37, 38, 39, 39ו. Homeowner-relevant: 11 (גגון), 12 (מצללה), 17 (סורגים), 24 (פוטו-וולטאי), 29 (מחסן), 39 (הריסה). Regs 18 (דוד שמש) and 19 (מזגן) have NO notice duty."
+      "notes": "Canonical formula, quoted from regulation 12(3). Regulations that carry it: 8, 9, 11, 12, 14, 17, 21, 22, 22א, 22ב, 22ג, 24, 24א, 28, 29, 30ד, 30לא, 30לב, 30לג, 30לד, 33, 34, 37, 38, 39, 39ו. Homeowner-relevant: 11 (גגון or סוכך, only above 20 sq m), 12 (מצללה), 17 (סורגים), 24 (פוטו-וולטאי), 29 (מחסן), 39 (הריסה). Regs 18 (דוד שמש) and 19 (מזגן) have NO notice duty."
+    },
+    {
+      "claim_id": "petur-11d-canopy-notice",
+      "claim": "The 45-day notice for a canopy or awning (גגון, סוכך) applies only where its area exceeds 20 square metres. [תקנה 11(ד)]",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_התכנון_והבנייה_%28עבודות_ומבנים_הפטורים_מהיתר%29",
+      "raw_snippet": "הודעה על הקמת גגון או סוכך ששטחו עולה על 20 מ״ר",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:05:23Z",
+      "notes": "Regulation 11(ד)."
     },
     {
       "claim_id": "rishum-kablanim-original-amounts",
-      "claim": "The registration regulations as enacted set 600,000 shekels per work branch and 300,000 per sub-branch (1984 shekels); the wikisource text annotates the 2025 indexed values as 103,250 and 54,000 NIS respectively.",
+      "claim": "The registration regulations as enacted set 600,000 shekels per work branch and 300,000 per sub-branch (1984 shekels); the wikisource text annotates the 2026 indexed values as 108,500 and 56,750 NIS respectively.",
       "claim_type": "currency",
       "source_url": "https://he.wikisource.org/wiki/תקנות_רישום_קבלנים_לעבודות_הנדסה_בנאיות_%28היקף_כספי_ומהות_מקצועית%29",
-      "raw_snippet": "(1) בכל ענף עבודה – 600,000 שקלים (נכון לשנת 1984; בשנת 2025, 103,250 ש״ח) ; (2) בכל ענף משנה – 300,000 שקלים",
+      "raw_snippet": "(1) בכל ענף עבודה – 600,000 שקלים (נכון לשנת 1984; בשנת 2026, 108,500 ש״ח); (2) בכל ענף משנה – 300,000 שקלים (נכון לשנת 1984; בשנת 2026, 56,750 ש״ח).",
       "confidence": "high",
-      "fetched_at": "2026-08-10T00:00:00Z",
+      "fetched_at": "2026-12-24T08:53:06Z",
       "notes": "Regulation 1 as enacted, in pre-1985 shekels. Recorded ONLY to document that the regulation body's own figures are historical. Never quote these as current."
     },
     {
@@ -252,9 +342,21 @@
       "raw_snippet": "עקב שינוי במדד חודש אוקטובר 2024 לעומת מדד חודש אוקטובר 2023, עודכנו הסכומים הנקובים בתקנה 1 לתקנות והם מיום א' בטבת התשפ\"ה (1 בינואר 2025) כלהלן: (1) בכל ענף עבודה - 103,250 שקלים חדשים; (2) בכל ענף משנה - 54,000 שקלים חדשים.",
       "confidence": "high",
       "verified_via": "pdf",
-      "verified_at": "2026-08-10T00:00:00Z",
-      "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Official Reshumot PDF, Kovetz HaTakanot 11787, read with pdftotext. This is the last figure pair verified against a primary publication."
+      "verified_at": "2026-12-24T09:08:13Z",
+      "fetched_at": "2026-12-24T09:08:13Z",
+      "notes": "Kovetz HaTakanot 11787, p. 1354. The 2025 amounts, replaced from 1 January 2026."
+    },
+    {
+      "claim_id": "rishum-kablanim-2026-notice",
+      "claim": "The Registrar's notice published in Reshumot on 24 May 2026 set the amounts, effective 1 January 2026, at 108,500 NIS per work branch and 56,750 NIS per sub-branch.",
+      "claim_type": "currency",
+      "source_url": "https://olaw.org.il/takanot/takanot-12400.pdf",
+      "raw_snippet": "עקב שינוי במדד חודש אוקטובר 2025 לעומת מדד חודש אוקטובר 2024, עודכנו הסכומים הנקובים בתקנה 1 לתקנות, והם מיום י\"ב בטבת התשפ\"ו (1 בינואר 2026) כלהלן: (1) בכל ענף עבודה - 108,500 שקלים חדשים; (2) בכל ענף משנה - 56,750 שקלים חדשים.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:05:23Z",
+      "notes": "Kovetz HaTakanot 12400, p. 2188.",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-24T09:05:23Z"
     },
     {
       "claim_id": "rishum-kablanim-current-amounts",
@@ -263,10 +365,10 @@
       "source_url": "https://www.nevo.co.il/law_html/law00/74262.htm",
       "raw_snippet": "בכל ענף עבודה – 108,500 שקלים חדשים; (2) בכל ענף משנה – 56,750 שקלים חדשים.",
       "confidence": "high",
-      "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Browser-verified in Playwright on 2026-08-10 (Nevo is JS-rendered and returns a near-empty body to a plain fetch; location.href was asserted to match before trusting the read). The page carries the stamp 'נוסח עדכני נכון ליום: 24-05-2026'. The underlying Reshumot notice for the 1 January 2026 update was NOT located, so the primary-published pair remains the 2025 one (103,250 / 54,000, Kovetz HaTakanot 11787). These figures re-index every 1 January, so the skill states them WITH the as-of date and the update mechanism, never as a bare number.",
+      "fetched_at": "2026-12-24T09:08:13Z",
+      "notes": "The page carries the stamp 'נוסח עדכני נכון ליום: 24-05-2026'. The official notice is Kovetz HaTakanot 12400, see rishum-kablanim-2026-notice. The figures re-index every 1 January, so the skill states them with the as-of date and the update mechanism.",
       "verified_via": "browser",
-      "verified_at": "2026-08-10T00:00:00Z"
+      "verified_at": "2026-12-24T09:08:13Z"
     },
     {
       "claim_id": "rishum-kablanim-sheled-limb",
@@ -309,14 +411,24 @@
       "notes": "Regulation 23. The exclusion is CUMULATIVE ('תוכננו וגם בוצעו'). This is the statutory basis for the practical rule that the electrician who did the job cannot sign off his own inspection. Type 2 (reg 25) extends to 3x250A and repeats the exclusion."
     },
     {
+      "claim_id": "hashmal-bodek-type2-self-inspection-ban",
+      "claim": "A holder of a type 2 inspecting-electrician licence may inspect a low-voltage installation of up to 3x250 amps, excluding electrical works that he himself both designed and executed. [תקנה 25]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_החשמל_%28רשיונות%29",
+      "raw_snippet": "לבצע בדיקות של מיתקן חשמלי בעל עצמת זרם עד 250×3 אמפר במתח נמוך, למעט עבודות חשמל אשר תוכננו וגם בוצעו על ידו.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T15:52:45Z",
+      "notes": "Regulation 25(2)."
+    },
+    {
       "claim_id": "hashmal-no-homeowner-duty",
-      "claim": "The Electricity Law places the licensing duty on the person PERFORMING electrical work, not on the homeowner. No statutory duty was located requiring a private homeowner to obtain an inspection certificate after ordinary apartment electrical work.",
+      "claim": "The Electricity Law places the licensing duty on the person PERFORMING electrical work, not on the homeowner.",
       "claim_type": "law",
       "source_url": "https://he.wikisource.org/wiki/חוק_החשמל",
       "raw_snippet": "לא יעסוק אדם בביצוע עבודת חשמל, אלא אם יש בידו רשיון מאת המנהל למתן רישיונות לעבודות חשמל המתיר לו ביצוע עבודה מסוג זה",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "The snippet proves the positive half (the duty binds the worker). The NEGATIVE half is recorded deliberately so no future pass reintroduces it: a search of he.wikisource's full list of Electricity regulations found NO instrument named 'תקנות החשמל (בדיקת מיתקן חשמלי)', so that commonly cited authority appears to be a phantom citation, and the widely repeated periodic-inspection rule most likely derives from תקנות הבטיחות בעבודה (חשמל), which are workplace-safety instruments that do not reach a private dwelling. THE SKILL MUST NOT STATE THAT THE LAW REQUIRES A HOMEOWNER TO OBTAIN A תעודת בודק. It may require one contractually."
+      "notes": "The quote shows that the duty binds the worker. This skill knows of no duty on a private homeowner to obtain an inspection certificate after ordinary apartment work, and of no instrument named 'תקנות החשמל (בדיקת מיתקן חשמלי)'. The skill must not state that the law requires a homeowner to obtain a תעודת בודק. A contract may require one."
     },
     {
       "claim_id": "noise-reg4-renovation-hours",
@@ -366,7 +478,17 @@
       "raw_snippet": "הודה הנתבע, בכתב או בפני בית משפט, בין בתוך תקופת ההתיישנות ובין לאחריה, בקיום זכות התובע, תתחיל תקופת ההתיישנות מיום ההודאה; ומעשה שיש בו משום ביצוע מקצת הזכות, דינו כהודאה לענין סעיף זה.",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Section 9. Practically important and counter-intuitive: a contractor who comes back and does a partial repair may restart the clock in the homeowner's favour."
+      "notes": "Section 9. Practically important and counter-intuitive: a contractor who comes back and does a partial repair may restart the clock in the homeowner's favour. The section excludes an acknowledgment that came with a limitation plea, see hitiyashnut-s9-plea-exclusion."
+    },
+    {
+      "claim_id": "hitiyashnut-s9-plea-exclusion",
+      "claim": "An acknowledgment that came with a limitation plea does not restart the period. [סעיף 9]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_ההתיישנות",
+      "raw_snippet": "”הודאה“ – למעט הודאה שהיה עמה טיעון התיישנות.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Section 9, closing definition."
     },
     {
       "claim_id": "bitul-iska-no-renovation-right",
@@ -376,7 +498,7 @@
       "raw_snippet": "צרכן רשאי לבטל הסכם בהתאם לפסקאות (1) עד (7) ובלבד שביטול הסכם לרכישת טובין יהיה בתנאי שהצרכן יחזירם לעוסק והטובין לא נפגמו ולא נעשה בהם שימוש בידי הצרכן הרוכש",
       "confidence": "high",
       "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "Regulation 2, every limb of which is keyed to a numbered item in the Schedule. All 23 Schedule items were enumerated and none covers building, renovation, or trade services. The widely asserted '14 days to cancel a renovation contract' is WRONG for this transaction type. Separate routes still exist and must not be conflated: the distance-selling and door-to-door provisions of the Consumer Protection Law itself can bite where the contractor signed the homeowner up remotely or at their door."
+      "notes": "Regulation 2, every limb of which is keyed to a numbered item in the Schedule. The Schedule has 23 items and none covers building, renovation, or trade services. The widely asserted '14 days to cancel a renovation contract' is WRONG for this transaction type. Separate routes still exist and must not be conflated: the distance-selling and door-to-door provisions of the Consumer Protection Law itself can bite where the contractor signed the homeowner up remotely or at their door."
     },
     {
       "claim_id": "bitul-iska-made-to-order-exclusion",
@@ -420,13 +542,13 @@
     },
     {
       "claim_id": "safety-manhal-avoda",
-      "claim": "The mevatze bniya is responsible for ensuring that all building work is carried out under the direct and continuous management of a work manager whom he appointed.",
+      "claim": "The mevatze bniya may not start or continue building works unless he appointed a work manager registered in the work managers register and reported the appointment.",
       "claim_type": "law",
       "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
-      "raw_snippet": "מבצע בניה אחראי לכך כי כל עבודת בניה תתבצע בהנהלתו הישירה והמתמדת של מנהל עבודה שהוא מינהו.",
+      "raw_snippet": "הוא מינה מנהל עבודה שרשום במרשם מנהלי עבודה בהתאם לסיווג התואם את עבודות הבנייה או הבנייה ההנדסית באתר הבנייה ודיווח על המינוי באמצעות טופס כאמור בתקנה 6א",
       "confidence": "high",
-      "fetched_at": "2026-08-10T00:00:00Z",
-      "notes": "The duty attaches to the מבצע בניה, which is why the actionable question for a renovation is who that party is. The threshold at which a private apartment renovation becomes 'עבודות בניה' was NOT located and is not asserted."
+      "fetched_at": "2026-12-23T00:54:51Z",
+      "notes": "Regulation 2(א)(1) as amended by K.T. 12061."
     },
     {
       "claim_id": "safety-avoda-begova-2m",
@@ -456,7 +578,7 @@
       "raw_snippet": "סכסוך בין בעלי דירות בבית משותף בדבר זכויותיהם או חובותיהם לפי התקנון או לפי סעיפים 58 , 59 , או 59א עד 59ג ו־59ה עד 59י , לפי סעיף 1א לחוק המקרקעין (החלפת ספק גז המספק גז באמצעות מערכת גז מרכזית), התשנ״א–1991 , לפי חוק המקרקעין (חיזוק בתים משותפים מפני רעידות אדמה), התשס״ח–2008 או לפי סעיף 6נט עד 6סא , 21ב , 21ד ו־27ג לחוק הבזק, התשמ״ב–1982 , יכריע בו המפקח.",
       "confidence": "high",
       "fetched_at": "2026-08-11T00:00:00Z",
-      "notes": "Section 72(a). Routing a common-property renovation dispute to small claims is a wrong-forum answer that draws dismissal for want of jurisdiction."
+      "notes": "Section 72(a). It covers only disputes about rights or duties under the by-laws or the listed provisions. A neighbour's damage claim goes to court."
     },
     {
       "claim_id": "mekarkein-s72b-trespass-choice",
@@ -470,13 +592,13 @@
     },
     {
       "claim_id": "small-claims-ceiling",
-      "claim": "The small claims court hears a civil claim brought by an INDIVIDUAL for a sum not exceeding 30,000 NIS as enacted and index-linked. The Justice Minister's annual notice under section 2(c) of the 2008 order sets the ceiling at 39,900 NIS from 1 January 2026. The 39,900 figure is NOT statutory text; it comes from the annual notice.",
+      "claim": "The small claims court hears a civil claim brought by an INDIVIDUAL for a sum not exceeding 30,000 NIS as enacted and index-linked. The Director of Courts' annual notice under section 2(c) of the 2008 order sets the ceiling at 39,900 NIS from 1 January 2026. The 39,900 figure is NOT statutory text; it comes from the annual notice.",
       "claim_type": "currency",
       "source_url": "https://he.wikisource.org/wiki/חוק_בתי_המשפט",
       "raw_snippet": "בית משפט לתביעות קטנות ידון בתביעה אזרחית שהגיש יחיד – (1) לתשלום סכום שאינו עולה על 30,000 שקלים חדשים (מתואם לאוגוסט 2008;בשנת 2026, 39,900 ש״ח)",
       "confidence": "high",
       "fetched_at": "2026-08-11T00:00:00Z",
-      "notes": "The wikisource consolidated text carries 39,900 only inside an editorial {{ח:הערה}} annotation, not as statutory text. The operative amount is fixed by the annual notice in Yalkut Hapirsumim; the separate evidence entry small-claims-ceiling-2026-notice carries that primary source."
+      "notes": "The wikisource consolidated text carries 39,900 only inside an editorial annotation, not as statutory text. The operative amount is fixed by the annual notice in Yalkut Hapirsumim, see small-claims-ceiling-2026-notice."
     },
     {
       "claim_id": "cash-law-prohibition",
@@ -509,24 +631,14 @@
       "notes": "The Law defines עבודת גז broadly, covering planning, installation, testing, alteration, repair and dismantling of a gas installation. Relevant because relocating a kitchen gas point is routine in a renovation and the trade checklist must not omit it."
     },
     {
-      "claim_id": "safety-notification-dual-signature",
-      "claim": "The notice appointing a work manager is delivered on a form obtainable from the regional labour inspector's office, is signed by BOTH the mevatze bniya and the appointed work manager, and is sent by registered post to the regional inspector for the area where the work is carried out.",
-      "claim_type": "law",
-      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
-      "raw_snippet": "ההודעה לפי תקנות משנה (ב) או (ג) תימסר על גבי טופס שניתן להשיגו במשרדו של מפקח העבודה האזורי, תיחתם בידי מבצע הבניה ובידי מי שנתמנה מנהל עבודה ותישלח, בדואר רשום, למשרדו של מפקח עבודה אזורי באזור שבו מתבצעת העבודה.",
-      "confidence": "high",
-      "fetched_at": "2026-08-11T00:00:00Z",
-      "notes": "Added after an independent judge flagged the dual-signature detail as unsourced prose. The detail is correct and appears verbatim in the regulation; it simply had no evidence entry."
-    },
-    {
-      "claim_id": "vat-s46-invoice-duty",
-      "claim": "Every osek must issue the buyer a chashbonit iska for each transaction or part of one, even where it is exempt from tax. [סעיף 46]",
+      "claim_id": "vat-s45-invoice-duty",
+      "claim": "Every osek must issue the buyer a chashbonit iska for each transaction or part of one, even where it is exempt from tax. [סעיף 45]",
       "claim_type": "law",
       "source_url": "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף",
       "raw_snippet": "עוסק חייב להוציא לקונה חשבונית עסקה על כל עסקה או חלק מעסקה גם אם הם פטורים ממס.",
       "confidence": "high",
       "fetched_at": "2026-08-11T00:00:00Z",
-      "notes": "Section 46. Re-sourced from Kol Zchut to the statute after Kol Zchut proved unreachable to both curl and a headless browser (Cloudflare), so its snippet could not be re-verified on demand."
+      "notes": "Section 45. Section 46 sets when the invoice is issued."
     },
     {
       "claim_id": "vat-s47a-tax-invoice-right",
@@ -540,25 +652,25 @@
     },
     {
       "claim_id": "small-claims-ceiling-2026-notice",
-      "claim": "The small claims jurisdiction ceiling is 39,900 NIS from 1 January 2026, fixed by the Justice Minister's notice under section 2(c) of the Courts Order (Change of Claim Amount in Small Claims), 5768-2008, published in Yalkut Hapirsumim 5786 p. 3641.",
+      "claim": "The small claims jurisdiction ceiling is 39,900 NIS from 1 January 2026, fixed by the notice of the Director of Courts (מנהל בתי המשפט) under section 2(c) of the Courts Order (Change of Claim Amount in Small Claims), 5768-2008, published in Yalkut Hapirsumim 5786 p. 3641.",
       "claim_type": "amount",
       "source_url": "https://olaw.org.il/yalkut/yalkut-14222.pdf",
       "raw_snippet": "בתוקף סמכותי לפי סעיף 2(ג) לצו בתי המשפט (שינוי סכום התביעה בתביעות קטנות), התשס\"ח-2008, אני מודיע כי עקב שינוי המדד שפורסם בחודש דצמבר 2025 לעומת המדד שפורסם בחודש דצמבר 2024, סמכות בית המשפט לתביעות קטנות תעמוד מיום י\"ב בטבת התשפ\"ו (1 בינואר 2026) על 39,900 שקלים חדשים.",
       "confidence": "high",
-      "fetched_at": "2026-08-26T21:31:15+00:00",
+      "fetched_at": "2026-12-24T09:08:13Z",
       "verified_via": "pdf",
-      "verified_at": "2026-08-26T21:31:15+00:00",
-      "notes": "Retrieved as PDF and read with pdftotext on 2026-08-27. This is the primary source for the 39,900 figure; the consolidated statute text enacts 30,000 index-linked."
+      "verified_at": "2026-12-24T09:08:13Z",
+      "notes": "Yalkut Hapirsumim 14222, p. 3641, signed by מנהל בתי המשפט. The consolidated statute text enacts 30,000 index-linked."
     },
     {
       "claim_id": "cash-law-ten-percent-limb",
-      "claim": "The definition of 'תשלום במזומן' in section 1 of the Prohibition on Cash Use Law excludes the LOWER of (1) 10% of the transaction price and (2) the amount in item (1) or (2) of the First Schedule. So the lawful cash residue is the lower of ten percent of the price and 6,000 NIS, not a flat 6,000.",
+      "claim": "The definition of 'תשלום במזומן' in section 1 of the Prohibition on Cash Use Law excludes the LOWER of (1) 10% of the transaction price and (2) the amount in item (1) or (2) of the First Schedule. So the lawful cash residue is the lower of ten percent of the price and 6,000 NIS, not a flat 6,000. The two limbs meet at a price of 60,000 NIS (6,000 divided by 10%).",
       "claim_type": "legal_rule",
       "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A9%D7%99%D7%9E%D7%95%D7%A9_%D7%91%D7%9E%D7%96%D7%95%D7%9E%D7%9F",
       "raw_snippet": "”תשלום במזומן“ – סכום המשולם או הניתן במזומן, לפי העניין, למעט סכום הנמוך מבין אלה: (1) סכום בשיעור של 10% ממחיר העסקה, מסכום המתנה, מסכום התרומה, מסכום ההלוואה או מסכום השטר, לפי העניין; (2) הסכום הנקוב בפרט (1) או (2) לתוספת הראשונה, לפי העניין;",
       "confidence": "high",
       "fetched_at": "2026-08-26T21:43:38+00:00",
-      "notes": "Read via ?action=raw with a browser User-Agent on 2026-08-27. Closes a wrong 'flat 6,000 cap' statement that was permissive in the dangerous direction."
+      "notes": "Section 1, definition of תשלום במזומן."
     },
     {
       "claim_id": "cash-law-trigger-is-transaction-price",
@@ -568,7 +680,7 @@
       "raw_snippet": "לא ייתן עוסק ולא יקבל תשלום במזומן בעבור עסקה במסגרת עסקו, אם מחיר העסקה עולה על הסכום הנקוב בפרט (1) לתוספת הראשונה.",
       "confidence": "high",
       "fetched_at": "2026-08-26T21:43:38+00:00",
-      "notes": "Section 2(a). Section 2(c) read in the same fetch: לא ייתן אדם שאינו עוסק תשלום במזומן לעוסק בעבור עסקה במסגרת עסקו של העוסק."
+      "notes": "Section 2(a). Section 2(c) applies the same rule to a non-osek paying an osek: לא ייתן אדם שאינו עוסק תשלום במזומן לעוסק בעבור עסקה במסגרת עסקו של העוסק."
     },
     {
       "claim_id": "mekarkein-s72a-enumerated-scope",
@@ -578,7 +690,7 @@
       "raw_snippet": "סכסוך בין בעלי דירות בבית משותף בדבר זכויותיהם או חובותיהם לפי התקנון או לפי סעיפים 58 , 59 , או 59א עד 59ג ו־59ה עד 59י",
       "confidence": "high",
       "fetched_at": "2026-09-14T00:00:00Z",
-      "notes": "Read verbatim 2026-08-27. Section 72(b) reads 'רשאי התובע להביאו, לפי בחירתו' and is therefore an option, not a compulsory forum."
+      "notes": "Section 72(a). Section 72(b) says 'רשאי התובע להביאו, לפי בחירתו' and is therefore an option, not a compulsory forum."
     },
     {
       "claim_id": "hozim-ahidim-definition",
@@ -588,7 +700,7 @@
       "raw_snippet": "”חוזה אחיד“ – נוסח של חוזה שתנאיו, כולם או מקצתם, נקבעו מראש בידי צד אחד כדי שישמשו תנאים לחוזים רבים בינו לבין אנשים בלתי מסויימים במספרם או בזהותם;",
       "confidence": "high",
       "fetched_at": "2026-08-26T21:43:38+00:00",
-      "notes": "Read 2026-08-27."
+      "notes": "Section 2, definition of חוזה אחיד."
     },
     {
       "claim_id": "hozim-ahidim-s4-presumptions",
@@ -598,7 +710,7 @@
       "raw_snippet": "חזקה על התנאים הבאים שהם מקפחים: (1) תנאי הפוטר את הספק, באופן מלא או חלקי, מאחריות שהיתה מוטלת עליו על פי דין אילולא אותו תנאי, או המסייג באופן בלתי סביר את האחריות שהיתה מוטלת עליו מכוח החוזה אילולא אותו תנאי; (2) תנאי המקנה לספק זכות בלתי סבירה לבטל, להשעות או לדחות את ביצוע החוזה",
       "confidence": "high",
       "fetched_at": "2026-08-26T21:43:38+00:00",
-      "notes": "4(6א) read in the same fetch: תנאי המקנה לספק באופן בלתי סביר תרופה שאינה עומדת לו על פי דין ... או תנאי הקובע פיצויים מוסכמים שאינם סבירים לטובת הספק."
+      "notes": "4(6א): תנאי המקנה לספק באופן בלתי סביר תרופה שאינה עומדת לו על פי דין ... או תנאי הקובע פיצויים מוסכמים שאינם סבירים לטובת הספק."
     },
     {
       "claim_id": "hozim-ahidim-s5-void",
@@ -608,7 +720,199 @@
       "raw_snippet": "תנאי בחוזה אחיד השולל או המגביל את זכות הלקוח לפנות לערכאות משפטיות – בטל.",
       "confidence": "high",
       "fetched_at": "2026-08-26T21:43:38+00:00",
-      "notes": "5(b) read in the same fetch: תנאי בחוזה אחיד הפוטר את הספק, באופן מלא או חלקי, מאחריות לנזק גוף או למעשה זדון המוטלת עליו על פי דין – בטל."
+      "notes": "5(b): תנאי בחוזה אחיד הפוטר את הספק, באופן מלא או חלקי, מאחריות לנזק גוף או למעשה זדון המוטלת עליו על פי דין – בטל."
+    },
+    {
+      "claim_id": "trufot-s7-cancel-for-breach",
+      "claim": "The injured party may cancel for a fundamental breach (7(א)), or for another breach after an extension that was not met (7(ב)), with no contract clause needed. Only the second case is limited where cancelling would be unjust in the circumstances. [סעיף 7]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החוזים_%28תרופות_בשל_הפרת_חוזה%29",
+      "raw_snippet": "הנפגע זכאי לבטל את החוזה אם הפרת החוזה היתה יסודית. (ב) היתה הפרת החוזה לא יסודית, זכאי הנפגע לבטל את החוזה לאחר שנתן תחילה למפר ארכה לקיומו והחוזה לא קויים תוך זמן סביר לאחר מתן הארכה, זולת אם בנסיבות הענין היה ביטול החוזה בלתי צודק; לא תישמע טענה שביטול החוזה היה בלתי צודק אלא אם המפר התנגד לביטול תוך זמן סביר לאחר מתן הודעת הביטול",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:05:23Z",
+      "notes": "Section 7(א) and 7(ב)."
+    },
+    {
+      "claim_id": "trufot-s8-notice",
+      "claim": "Cancellation is by notice within a reasonable time after the injured party learned of the breach. [סעיף 8]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החוזים_%28תרופות_בשל_הפרת_חוזה%29",
+      "raw_snippet": "ביטול החוזה יהיה בהודעת הנפגע למפר תוך זמן סביר לאחר שנודע לו על ההפרה",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T01:15:05Z",
+      "notes": "Section 8."
+    },
+    {
+      "claim_id": "klali-s43-deferral",
+      "claim": "A party may defer performance until the other side performs an obligation that was due first, or, where both perform at the same time, while the other side is not ready to perform. [סעיף 43]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החוזים_%28חלק_כללי%29",
+      "raw_snippet": "אם תנאי לקיום הוא שיקויים תחילה חיובו של הנושה – עד שקויים אותו חיוב; (3) אם על הצדדים לקיים חיוביהם בד בבד – כל עוד הנושה אינו מוכן לקיים את החיוב המוטל עליו.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:05:23Z",
+      "notes": "Section 43(א)(2) and (3)."
+    },
+    {
+      "claim_id": "nezikin-s84-contribution",
+      "claim": "A tortfeasor liable for damage may recover contribution from any other tortfeasor liable for the same damage. [סעיף 84]",
+      "source_url": "https://he.wikisource.org/wiki/פקודת_הנזיקין",
+      "raw_snippet": "כל מעוול החב על הנזק רשאי להיפרע דמי השתתפות מכל מעוול אחר החב, או שאילו נתבע היה חב, על אותו נזק",
+      "claim_type": "law",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T15:00:00Z",
+      "notes": "Section 84."
+    },
+    {
+      "claim_id": "trufot-s10-damages",
+      "claim": "A party injured by a breach of contract is entitled to damages for the harm the breach caused him. [סעיף 10]",
+      "source_url": "https://he.wikisource.org/wiki/חוק_החוזים_%28תרופות_בשל_הפרת_חוזה%29",
+      "raw_snippet": "הנפגע זכאי לפיצויים בעד הנזק שנגרם לו עקב ההפרה ותוצאותיה ושהמפר ראה אותו או שהיה עליו לראותו מראש, בעת כריתת החוזה, כתוצאה מסתברת של ההפרה.",
+      "claim_type": "law",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T15:00:00Z",
+      "notes": "Section 10."
+    },
+    {
+      "claim_id": "cash-law-price-includes-vat",
+      "claim": "The transaction price is defined to include VAT and ancillary costs agreed with the supplier.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_לצמצום_השימוש_במזומן",
+      "raw_snippet": "התמורה שהצדדים לעסקה הסכימו עליה בעבור הנכס או השירות, לרבות מס ערך מוסף, מס קנייה ובלו, וכן הוצאות הנלוות לעסקה שסוכמו עם מוכר הנכס או עם נותן השירות",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T00:54:28Z",
+      "notes": "Section 1, definition of מחיר העסקה. Both the 6,000 trigger and the ten percent residue run on this price."
+    },
+    {
+      "claim_id": "vat-osek-excludes-malkar",
+      "claim": "The VAT Law definition of osek excludes a malkar, so an ordinary amuta is not an osek.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף",
+      "raw_snippet": "מי שמוכר נכס או נותן שירות במהלך עסקיו, ובלבד שאינו מלכ״ר או מוסד כספי",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T01:15:05Z",
+      "notes": "Section 1, definition of עוסק."
+    },
+    {
+      "claim_id": "petur-mamad-temporary-order",
+      "claim": "The mamad exemption is a temporary order of three years from 26 October 2023 (26.10.2023), a period that ended in October 2026.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_התכנון_והבנייה_%28עבודות_ומבנים_הפטורים_מהיתר%29",
+      "raw_snippet": "(הוראת שעה בתקופה של שלוש שנים מיום 26.10.2023)",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T01:15:05Z",
+      "notes": "Heading of סימן ו׳1. Any later force depends on an extension, so the skill tells the user to get written confirmation. Applications filed during the period are covered by a transitional rule, see petur-mamad-transition."
+    },
+    {
+      "claim_id": "petur-mamad-transition",
+      "claim": "The mamad chapter continues to apply after its period ends to work-approval applications filed with the competent authority during the period.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_התכנון_והבנייה_%28עבודות_ומבנים_הפטורים_מהיתר%29",
+      "raw_snippet": "תקנות אלה ימשיכו לחול אף לאחר תום התקופה הקובעת בכל הנוגע לבקשות לאישור ביצוע עבודה לפי תקנה 30ג שהוגשו לרשות המוסמכת במהלך התקופה הקובעת.",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Transitional regulation at the end of סימן ו׳1."
+    },
+    {
+      "claim_id": "safety-reg2z-relief",
+      "claim": "For renovation works that need no licensed engineer approval under section 12 of the Engineers and Architects Law, and for permit-exempt works, the mevatze bniya need not appoint a work manager, but the work manager duties apply to him as well until one is appointed.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
+      "raw_snippet": "מבצע הבנייה אינו חייב במינוי מנהל עבודה, ויחולו על מבצע הבנייה גם החובות החלות על מנהל עבודה לפי תקנות אלה כל עוד לא מינה מנהל עבודה כאמור: (1) עבודות שיפוץ שלא נדרש לגביהן אישור מהנדס רשוי לפי סעיף 12 לחוק המהנדסים והאדריכלים; (2) עבודות פטורות מהיתר בנייה לפי חוק התכנון והבנייה;",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T10:35:03Z",
+      "notes": "Regulation 2(ז). Item (2) of the same list: עבודות פטורות מהיתר בנייה לפי חוק התכנון והבנייה."
+    },
+    {
+      "claim_id": "safety-renovation-works-definition",
+      "claim": "Renovation works are building works in an existing building that received a completion certificate (תעודת גמר). [תקנה 1]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
+      "raw_snippet": "”עבודות שיפוץ“ – עבודות בנייה או בנייה הנדסית שמתקיימות במבנה קיים, שקיבל תעודת גמר;",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T10:26:24Z",
+      "notes": "Regulation 1, definition of עבודות שיפוץ."
+    },
+    {
+      "claim_id": "safety-reg6-homeowner-is-mevatze",
+      "claim": "Where the commissioning party gives the building work to more than one main contractor, the commissioning party is treated as the mevatze bniya and carries his duties.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
+      "raw_snippet": "הטיל המזמין את ביצוע פעולת הבניה על יותר מקבלן ראשי אחד, יראו את המזמין כמבצע הבניה לענין תקנות אלה והחובות המוטלות על מבצע הבניה מוטלות עליו",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T00:54:51Z",
+      "notes": "Regulation 6(ג). Regulation 6(א) treats a single main contractor as the mevatze bniya, and 6(ב) covers his subcontractors."
+    },
+    {
+      "claim_id": "safety-reg6d-overall-responsibility",
+      "claim": "The commissioning party is relieved where one of the main contractors took overall responsibility, confirmed it in writing and sent the regional labour inspector the notice under regulation 6א.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
+      "raw_snippet": "הוראת תקנת משנה (ג) לא תחול אם קיבל אחד הקבלנים הראשיים על עצמו את האחריות הכוללת של מבצע בנייה לביצוע הוראות תקנות אלה, אישר זאת בכתב ושלח הודעה על המינוי, כאמור בתקנה 6א, למפקח העבודה האזורי שבאזורו מתבצעת העבודה",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T00:54:51Z",
+      "notes": "Regulation 6(ד)."
+    },
+    {
+      "claim_id": "safety-reg6a-online-notice",
+      "claim": "The mevatze bniya notifies the regional labour inspector immediately on a signed online form.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
+      "raw_snippet": "מבצע הבנייה יודיע למפקח עבודה אזורי, באופן מיידי, על כל אחד מהמפורטים להלן באמצעות טופס מקוון ערוך וחתום",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T00:54:51Z",
+      "notes": "Regulation 6א(א). The amendment removed the earlier registered-post procedure with two signatures."
+    },
+    {
+      "claim_id": "safety-reg195-scope",
+      "claim": "The regulations apply to all building works and engineering construction works. [תקנה 195]",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_הבטיחות_בעבודה_%28עבודות_בניה%29",
+      "raw_snippet": "הוראות תקנות אלה יחולו על כל עבודות בניה ובניה הנדסית.",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T00:54:51Z",
+      "notes": "Regulation 195."
+    },
+    {
+      "claim_id": "safety-amendment-in-force",
+      "claim": "The amending regulations were published on 16 October 2025 and take effect 12 months from publication, so from 16 October 2026.",
+      "claim_type": "law",
+      "source_url": "https://olaw.org.il/takanot/takanot-12061.pdf",
+      "raw_snippet": "תחילתן של תקנות אלה 12 חודשים מיום פרסומן",
+      "confidence": "high",
+      "fetched_at": "2026-12-23T00:57:55Z",
+      "notes": "Kovetz HaTakanot 12061, regulation 59 (תחילה). Masthead date: 16 באוקטובר 2025. The start date is computed from the two.",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-23T00:57:55Z"
+    },
+    {
+      "claim_id": "mecher-dirot-two-years-carpentry",
+      "claim": "The defects period for joinery and metalwork in an apartment bought from a developer is two years. This is the Sale (Apartments) Law, not a renovation rule.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_המכר_%28דירות%29",
+      "raw_snippet": "ליקוי במוצרי מסגרות ונגרות, לרבות אלומיניום ופלסטיק – שנתיים",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:08:13Z",
+      "notes": "Schedule (תוספת) to the Sale (Apartments) Law. It applies to a seller of an apartment, not to a renovation contractor."
+    },
+    {
+      "claim_id": "mecher-dirot-four-years-piping",
+      "claim": "The defects period for piping systems in an apartment bought from a developer is four years.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_המכר_%28דירות%29",
+      "raw_snippet": "כשל במערכות צנרת, לרבות מים, מערכת הסקה ומרזבים, דלוחין וביוב – ארבע שנים",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:08:13Z",
+      "notes": "Schedule (תוספת) to the Sale (Apartments) Law. It applies to a seller of an apartment, not to a renovation contractor."
+    },
+    {
+      "claim_id": "mecher-dirot-seven-years-cladding",
+      "claim": "The defects period for external cladding in an apartment bought from a developer is seven years.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/חוק_המכר_%28דירות%29",
+      "raw_snippet": "התנתקות, התקלפות או התפוררות של חיפויי חוץ – שבע שנים",
+      "confidence": "high",
+      "fetched_at": "2026-12-24T09:08:13Z",
+      "notes": "Schedule (תוספת) to the Sale (Apartments) Law. It applies to a seller of an apartment, not to a renovation contractor."
     }
   ]
 }

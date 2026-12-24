@@ -37,33 +37,3 @@ EDGE	כמה עולה שיפוץ מטבח בתל אביב
 # "how much does a kitchen renovation cost"  -> DO NOT claim. The skill never prices
 #   work; it structures the engagement. Pricing is exactly the invented-number failure
 #   mode. Description must state that it does not estimate or validate prices.
-#
-# --- Negative-query exclusion audit (Phase 2.7 step 5) ---
-# Each NEG must be excluded by a NAMED phrase in the description, not merely absent
-# from it. Fill in after the description is final; a NEG with no nameable exclusion
-# phrase is NOT excluded regardless of what a keyword harness reports.
-
-# --- Negative-query exclusion audit (Phase 2.7 step 5), COMPLETED 2026-08-11 ---
-# Rule: a NEG counts as excluded only if a NAMED phrase in the description excludes it.
-# A substring that merely shares vocabulary does not count.
-#
-# NEG new-apartment defects      -> "defects in a new apartment from a developer (that is
-#                                    israeli-home-defect-report)"                        EXCLUDED
-# NEG employment contract        -> "for freelance or employment contracts"              EXCLUDED
-#     ^ CAUGHT BY THIS AUDIT. The first draft said only "non-construction freelance work",
-#       and the check appeared to pass because the query and the freelance NEG mapped to the
-#       same phrase. An employment contract is not freelance work, so nothing actually
-#       excluded it. The description was widened rather than the harness adjusted.
-# NEG own-land new build         -> "for building on your own land"                      EXCLUDED
-# NEG freelance design agreement -> "for freelance or employment contracts"              EXCLUDED
-#
-# EDGE neighbour noise           -> "to complain about a neighbour's renovation noise"   EXCLUDED
-# EDGE contractor late, sue      -> "to sue a contractor"                                EXCLUDED
-# EDGE what should it cost       -> "to price a quote"                                   EXCLUDED
-#
-# --- Phase 2.8 train/test split (70/30 of 14 queries) ---
-# TRAIN (10): POS 1-7, NEG 1-3
-# HOLDOUT (4): NEG 4, EDGE 1-3
-# The description was refined against TRAIN only (the employment widening came from NEG 2).
-# Re-checked against HOLDOUT afterwards: 4/4 still correctly excluded, no regression.
-# Train pass 10/10, holdout pass 4/4, overall 14/14 = 1.00.

@@ -66,8 +66,10 @@ component with one of identical dimensions (windows, piping, cabling) is its own
 `מידות זהות` is the limit. A like-for-like window swap sits here; enlarging the opening does not, and
 falls back to condition 1 of `שינוי פנימי` (it concerns the exterior of the building). Other
 enumerated categories worth naming when they arise: `גדר וקיר תומך`, `גגון`/`סוכך`, `פרטי עזר` such as
-cameras and lighting, `שלט`, and `ממ"ד` in low-rise housing, which is exempt only with the competent
-authority's approval. Read the current regulation text before relying on any condition.
+cameras and lighting, `שלט`, and `ממ"ד` in low-rise housing, which needs the competent
+authority's approval and rests on a **temporary order** of three years from 26 October 2023. **Those
+three years ended in October 2026**, so for a new application the exemption applies only if it was extended.
+A work-approval application filed with the competent authority during that period stays covered. Do not plan on it until `פיקוד העורף` and the `ועדה מקומית` confirm in writing that it is in force, and until when. Read the current regulation text before relying on any condition.
 
 Two traps in that table:
 
@@ -84,7 +86,8 @@ The 45-day notice attaches to specified regulations only, in the form:
 > הודעה על ביצוע עבודה לפי תקנה זו ערוכה לפי הטופס שבתוספת, תימסר לרשות הרישוי בתוך 45 ימים ממועד ביצועה
 
 Regulations carrying it include 8, 9, 11, 12, 14, 17, 21, 22 and its sub-regulations, 24, 24א, 28,
-29, 30ד, 30לא to 30לד, 33, 34, 37, 38, 39, 39ו. Homeowner-relevant ones are 11 (גגון), 12 (מצללה),
+29, 30ד, 30לא to 30לד, 33, 34, 37, 38, 39, 39ו. Homeowner-relevant ones are 11 (גגון or סוכך, **only
+above 20 sq m**), 12 (מצללה),
 17 (סורגים), 24 (photovoltaic), 29 (מחסן), and 39 (demolition). Regulations 18 (דוד שמש) and 19
 (מזגן) have none. Never state the duty as a blanket rule of the scheme. The notice is filed through the מינהל התכנון online licensing system, so a user told a duty exists can actually discharge it.
 
@@ -98,10 +101,8 @@ Two **independent** limbs, under תקנות רישום קבלנים לעבודו
 Work at a single site above the threshold, per branch. **As of 2026: 108,500 ש"ח per `ענף עבודה` and
 56,750 ש"ח per `ענף משנה`.**
 
-The last figures verified against a primary publication in רשומות were **103,250 and 54,000**,
-effective 1 January 2025 (ק"ת 11787, 9 March 2025). The 2026 pair above is taken from Nevo's
-consolidated text and is arithmetically consistent with it, but the underlying רשומות notice was not
-located, so treat it as current-but-secondary.
+Source: the Registrar's notice in ק"ת 12400 (24 May 2026, p. 2188), effective 1 January 2026. The 2025
+pair was **103,250 and 54,000** (ק"ת 11787, 9 March 2025).
 
 **Always give the figure with its as-of date**, because regulation 3 re-indexes it:
 
@@ -171,11 +172,11 @@ installation).
 
 ### The certificate is a contract term, not a statutory duty on the homeowner
 
-**No statutory duty was located requiring a private homeowner to obtain a `תעודת בודק` after ordinary
+**This skill knows of no statutory duty on a private homeowner to obtain a `תעודת בודק` after ordinary
 apartment electrical work.** The Electricity Law binds the worker (a person may not perform
 electrical work without a licence) and binds whoever installs or fundamentally alters an installation
-to hold a written permit from the Director. The commonly cited "תקנות החשמל (בדיקת מיתקן חשמלי)" does
-not appear to exist as an instrument, and the widely repeated periodic-inspection rule most likely
+to hold a written permit from the Director. Do not cite "תקנות החשמל (בדיקת מיתקן חשמלי)": this skill
+knows of no instrument by that name. The widely repeated periodic-inspection rule most likely
 derives from תקנות הבטיחות בעבודה (חשמל), which are workplace-safety instruments and do not reach a
 private dwelling.
 
@@ -190,20 +191,36 @@ not tell the user it falls on the homeowner rather than on the contractor, or th
 Municipal rules and fees vary, so make it a contract line naming who obtains the permit and who pays,
 and have the user confirm the rule with their own municipality.
 
-## 5. Safety, when the job is large
+## 5. Safety, who is the מבצע בניה
 
-תקנות הבטיחות בעבודה (עבודות בניה), התשמ"ח-1988 put the duty on the `מבצע בניה`:
+תקנות הבטיחות בעבודה (עבודות בניה), התשמ"ח-1988 were substantially amended by ק"ת 12061, in force
+from 16 October 2026. Older guides describe a paper form signed by two people and sent by registered
+post. That procedure is gone.
 
-> מבצע בניה אחראי לכך כי כל עבודת בניה תתבצע בהנהלתו הישירה והמתמדת של מנהל עבודה שהוא מינהו
+**Who carries the duties** (regulation 6):
 
-The appointment is notified to the regional labour inspector: the notice is `תיעשה על גבי טופס` obtainable from that office, is signed by **both** the `מבצע בניה` and the appointed `מנהל עבודה`, and is sent by registered post. Separately, work at height is defined by a concrete threshold: any
-work, including access to the workplace, from which a worker could fall **more than 2 metres**. The threshold at
-which a private apartment renovation becomes "עבודות בניה" for these regulations was **not** verified,
-so do not assert one.
+| How the homeowner engaged the work | Who is the `מבצע בניה` |
+|---|---|
+| One `קבלן ראשי` for the job, with or without subcontractors | The contractor |
+| More than one `קבלן ראשי`, for example a separate electrician, plumber and tiler | **The homeowner** |
+| More than one, but one of them took overall responsibility in writing and sent the inspector notice under regulation 6א | That contractor |
 
-Ask the actionable question instead: **who is the `מבצע בניה` on this job?** If demolition,
-scaffolding, or work at height is involved, the answer determines who must appoint a `מנהל עבודה`,
-and the contract should name that party explicitly. Work at height is separately regulated.
+A homeowner who hires each trade directly may be in the second row without knowing it. Say so, and offer the third row as a contract term.
+
+**The `מנהל עבודה`.** The default is that the `מבצע בניה` appoints a registered `מנהל עבודה` and
+reports the appointment (regulation 2(א)(1)). Regulation 2(ז) lifts the appointment duty for, among
+others, renovation works in an existing building that has received a `תעודת גמר` and that need no licensed engineer's approval
+under section 12 of חוק המהנדסים והאדריכלים, and works exempt from a building permit. **The relief is
+from the appointment, not from the duties:** until a `מנהל עבודה` is appointed, his duties under the
+regulations fall on the `מבצע בניה` as well. Whether an engineer's approval is needed is the engineer's
+call.
+
+**Notices.** Where a notice is due, the `מבצע בניה` sends it to the regional labour inspector immediately,
+on a signed online form (regulation 6א). Do not decide for the user whether a small or short job needs a
+start notice; send them to the regional inspector to confirm.
+
+**Work at height** is separately regulated: any work, including access to the workplace, from which a
+worker could fall **more than 2 metres**.
 
 ## Sources
 
@@ -213,6 +230,7 @@ and the contract should name that party explicitly. Work at height is separately
 | תקנות הפטור מהיתר | https://he.wikisource.org/wiki/תקנות_התכנון_והבנייה_%28עבודות_ומבנים_הפטורים_מהיתר%29 |
 | תקנות רישום קבלנים (היקף כספי) | https://he.wikisource.org/wiki/תקנות_רישום_קבלנים_לעבודות_הנדסה_בנאיות_%28היקף_כספי_ומהות_מקצועית%29 |
 | Nevo consolidated text of the same | https://www.nevo.co.il/law_html/law00/74262.htm |
+| רשומות ק"ת 12400 (2026 amounts) | https://olaw.org.il/takanot/takanot-12400.pdf |
 | רשומות ק"ת 11787 (2025 amounts) | https://olaw.org.il/takanot/takanot-11787.pdf |
 | תקנות סיווג קבלנים רשומים | https://he.wikisource.org/wiki/תקנות_רישום_קבלנים_לעבודות_הנדסה_בנאיות_%28סיווג_קבלנים_רשומים%29 |
 | תקנות החשמל (רשיונות) | https://he.wikisource.org/wiki/תקנות_החשמל_%28רשיונות%29 |

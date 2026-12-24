@@ -76,7 +76,8 @@ Without money still unpaid, the right to deduct is theoretical.
 Sanity checks, whether you run the helper script or do it inline:
 
 1. Stage percentages **plus retention** must sum to exactly one hundred.
-2. No payment before work starts should exceed a modest mobilisation figure.
+2. All payments due before work starts, **added together**, should not exceed a modest mobilisation
+   figure.
 3. The retention must remain unpaid until after the acceptance date, otherwise it is not a retention.
 4. Every stage trigger must be objectively verifiable by looking at the property.
 
@@ -87,12 +88,29 @@ Sanity checks, whether you run the helper script or do it inline:
   bodies established by law, Mifal HaPayis, and an `עסק`. A private individual is not among them, and
   `עסק` is defined as a financial institution, `עוסק מורשה`, or `עוסק פטור`. A tradesperson therefore
   has **no statutory payment date** against a private homeowner; only the contract creates one.
-- **A business paying** (company, עמותה, landlord operating as an `עוסק`). Section 3(ז) applies:
+- **A business paying** (company, landlord operating as an `עוסק`). An ordinary `עמותה` is a `מלכ"ר`,
+  which the VAT Law excludes from `עוסק`, so do not assume it is a business payer. Section 3(ז) applies:
   payment not later than **45 days from the end of the month** in which the invoice was submitted,
   unless the parties expressly set another date in the contract, and that date may be set only where
   the special nature of the engagement requires it or it is not exceptionally unfair.
-- **A public body paying.** Section 3(א): 45 days from submission or 30 days from month end. Section
-  3(ב) extends this for `עבודות הנדסה בנאיות` to 85 days from submission or 70 days from month end.
+- **A public body paying.** The date depends on which body it is and on the kind of work. A renovation
+  normally falls under `עבודות הנדסה בנאיות`, which the contractor-registration law defines to include
+  interior building (`בניית פנים`), so start from the building-work date:
+  - A state authority, a ministry, the sports-betting council or `מפעל הפיס`: section 3(ב), 85 days from
+    submission or 70 days from month end for building work, unless a shorter date applies under 3(ג) or
+    3(ד). For other work, section 3(א): 45 days from submission or 30 days from month end.
+  - A local authority, including a corporation at least half held by one and a water and sewage company:
+    section 3(ו), 80 days from month end for building work, 45 for other work. The authority may defer
+    the part paid from external funding until 10 business days after that funding arrives, and never
+    beyond 150 days from submission of the invoice, only if it gave the supplier written notice of the
+    funding and the possible deferral no later than the contract, or the tender's publication where
+    there was one.
+  - A budgeted higher-education institution, a budgeted body, or another body established by law:
+    section 3(ה) set 45 days from month end. Section 10(א) applies the ministry dates in 3(א) and 3(ב)
+    to these bodies from one year after the law took effect, unless regulations say otherwise. Do not
+    state one date: ask the body which date it applies and why.
+  - The law allows exemptions and leaves some payers out, for example a local authority under a recovery
+    plan (section 12(ד)). Have any public body confirm its date in writing.
 
 ### VAT
 
@@ -183,21 +201,28 @@ renovation of an existing apartment into a sale.
 Third-party cover naming the homeowner as an additional insured; **employers' liability** cover for
 the crew working in the apartment; contract works cover once the job is structural or high value.
 Certificates before the first working day. Present all of these as **contractual preconditions**.
-None was verified as a statutory duty for a private home renovation, so do not describe them as legal
-requirements.
+This skill cites no statute that requires them for a private home renovation, so do not describe them
+as legal requirements.
 
 Insurance is not indemnity. A policy has an excess, exclusions, and can lapse. Add a separate
-indemnity from the tradesperson covering damage to neighbours and to the `רכוש משותף`, or the
-homeowner is personally liable to the neighbour with no contractual recourse.
+indemnity from the tradesperson covering damage to neighbours and to the `רכוש משותף`, because
+without it a homeowner sued by a neighbour has to prove a separate claim against the tradesperson, such
+as breach of contract or contribution, instead of relying on an express promise.
 
 ### Termination, and suspension
 
 The clause bank is useless without an exit. Define material breach, the notice and cure period before
 termination, and the accounting on termination: paid to date, less the reasonable cost to complete,
-plus title to materials already paid for and on site, plus return of keys. Terminating without a
-contractual right makes the HOMEOWNER the breaching party under חוק החוזים (תרופות). Give the
-tradesperson the mirror: a right to suspend for non-payment after written notice, because suspending
-without a clause is itself a breach.
+plus title to materials already paid for and on site, plus return of keys. Even without
+a clause, חוק החוזים (תרופות) lets the injured party cancel: `סעיף 7(א)` for a fundamental breach,
+`סעיף 7(ב)` for another breach after an extension was given and not met within a reasonable time. Only
+in that second case, cancellation is barred where it would be unjust in the circumstances, and the other
+side can argue that only if he opposed the cancellation within a reasonable time after the notice. Either
+way it is done by notice within a reasonable time (`סעיף 8`). An advocate should see the facts before any cancellation notice goes out; cancelling
+with neither a breach nor a clause makes the canceller the breaching party. Give the
+tradesperson the mirror: a right to suspend for non-payment after written notice. Without a clause it
+depends on whether payment was due first, or was due at the same time and the homeowner is not ready
+to pay (`סעיף 43` of חוק החוזים (חלק כללי)).
 
 ### The tradesperson's side, in more than one line
 
@@ -230,8 +255,9 @@ in `סעיף 5`:
 ## 4. Handover
 
 `סעיף 6` makes acceptance a legal event: the customer must accept at the agreed date, or absent
-agreement within a reasonable time after the contractor says the work is finished, and until then the
-contractor carries the risk as a `שומר שכר`. **Date the acceptance**, because it starts the
+agreement within a reasonable time after the contractor says the work is finished, and while the
+property is in the contractor's hands he carries the risk as a `שומר שכר` (`סעיף 6(ב)`:
+`בעודו בידי הקבלן`). An occupied apartment may not be in his hands, so write an express risk clause. **Date the acceptance**, because it starts the
 contractual warranty clock.
 
 Handover checklist:
@@ -255,8 +281,8 @@ Written notice, then the cure opportunity, then a dated photographic record. Tim
 - `סעיף 8`: where the facts were unknown for reasons outside the plaintiff's control and unavoidable
   with reasonable care, the period starts on the day they became known. This is what covers a latent
   waterproofing failure.
-- `סעיף 9`: an acknowledgment restarts the clock, and **an act constituting partial performance
-  counts as an acknowledgment**. A contractor who comes back and does a partial repair may restart
+- `סעיף 9`: an acknowledgment **in writing or before a court** restarts the clock, unless it came
+  with a limitation plea, and **an act constituting partial performance counts as an acknowledgment**. A contractor who comes back and does a partial repair may restart
   the period in the homeowner's favour.
 
 **There is no 14 day right to cancel a renovation engagement.** תקנות הגנת הצרכן (ביטול עסקה) grant
@@ -273,8 +299,8 @@ the general courts; for `הסגת גבול` the plaintiff may choose court or th
 `לפי בחירתו`). A neighbour's tort claim for damage caused by the works is NOT within `סעיף 72(א)`
 and goes to court, where small claims may be open to him.
 A claim against the contractor goes to small claims only if the plaintiff is an **individual** and
-the sum is within the ceiling: the statute enacts 30,000 ש"ח index-linked, and the Justice
-Minister's annual notice sets it at 39,900 ש"ח from 1 January 2026, which a full multi-trade
+the sum is within the ceiling: the statute enacts 30,000 ש"ח index-linked, and the Director
+of Courts' annual notice sets it at 39,900 ש"ח from 1 January 2026, which a full multi-trade
 renovation claim usually exceeds; the court may also decline
 where the plaintiff filed more than five claims that year.
 
@@ -292,9 +318,9 @@ homeowner. Between two non-`עוסק` parties the governing figure is item (2). 
 
 What is left lawful is not a budget equal to the Schedule figure. The definition of `תשלום במזומן` in
 `סעיף 1` excludes `סכום הנמוך מבין אלה`: ten percent of the transaction price, or the Schedule amount.
-The LOWER of the two. On any job priced below ten times the Schedule figure, and that is the ordinary
-renovation, the ten percent limb binds and the lawful residue is well under it. Compute it from the
-agreed price each time; never carry a number over from another job.
+The LOWER of the two. For a price above 6,000 and below 60,000 ש"ח it is ten percent of the price,
+and from 60,000 up it is 6,000. `מחיר העסקה` is defined to include VAT, so compute it from the
+VAT-inclusive price each time; never carry a number over from another job.
 
 **Standard-form terms.** Where the tradesperson's terms are drafted in advance for use with many
 clients they are a `חוזה אחיד`. `סעיף 4` presumes as `מקפח`, among others: `4(1)` a term exempting or

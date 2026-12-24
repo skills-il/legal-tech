@@ -15,6 +15,9 @@ Usage:
       --stage "mobilisation:10" --stage "first fix:20" --stage "tiling:25" \\
       --stage "carpentry:20" --stage "practical completion:15" --retention 10
 
+  Declare every payment due before work starts with --pre-work, for example
+      --pre-work "down payment:10". Those rows are listed first and added together.
+
   python3 payment_schedule.py --example
 """
 
@@ -38,13 +41,17 @@ RETENTION_WARN_PCT = 5.0
 class Stage:
     name: str
     pct: float
+    declared_pre_work: bool = False
 
     @property
     def is_pre_work(self) -> bool:
-        """True for a payment that falls due before any work is verifiable."""
+        """True if declared with --pre-work, or if the name suggests it. A name is only a hint."""
+        if self.declared_pre_work:
+            return True
         n = self.name.strip().lower()
         return any(k in n for k in ("mobilis", "mobiliz", "advance", "deposit", "signature",
-                                    "מקדמה", "חתימה"))
+                                    "on signing", "down payment", "upfront", "up front", "before work",
+                                    "מקדמה", "חתימה", "תשלום ראשון", "תחילת העבודה"))
 
 
 def parse_stage(raw: str) -> Stage:
@@ -75,13 +82,21 @@ def build(total: float, stages: list[Stage], retention: float, vat: str) -> tupl
         )
 
     # Check 2, front-loading.
-    for s in stages:
-        if s.is_pre_work and s.pct > MOBILISATION_WARN_PCT:
-            findings.append(
-                f"WARNING: '{s.name}' is {s.pct:g}% and falls due before any work can be verified. "
-                f"Above about {MOBILISATION_WARN_PCT:g}% this stops being mobilisation and starts "
-                f"being an unsecured loan to the contractor. Discuss, this is not a legal limit."
-            )
+    pre_work = [s for s in stages if s.is_pre_work]
+    pre_work_pct = sum(s.pct for s in pre_work)
+    if pre_work_pct - MOBILISATION_WARN_PCT > 1e-6:
+        names = ", ".join(repr(s.name) for s in pre_work)
+        findings.append(
+            f"WARNING: {names} total {pre_work_pct:g}%. If they fall due before any work can be "
+            f"verified, above about {MOBILISATION_WARN_PCT:g}% this stops being mobilisation and starts "
+            f"being an unsecured loan to the contractor. Discuss, this is not a legal limit."
+        )
+    # Names cannot prove that nothing else is due early, so this line is always printed.
+    findings.append(
+        f"MANUAL CHECK, front-loading: {pre_work_pct:g}% was counted as due before work starts. Add up "
+        f"every payment due before work starts, declare each with --pre-work, and compare the sum with "
+        f"about {MOBILISATION_WARN_PCT:g}%."
+    )
 
     # Check 3, the retention must exist and must be worth something.
     if retention <= 0:
@@ -133,6 +148,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--total", type=float, help="agreed total price in NIS")
     p.add_argument("--stage", action="append", default=[], metavar="NAME:PCT",
                    help="a payment stage, repeatable, e.g. --stage 'first fix:20'")
+    p.add_argument("--pre-work", action="append", default=[], metavar="NAME:PCT",
+                   help="a payment due before work starts, repeatable, counted in the 100 percent")
     p.add_argument("--retention", type=float, default=0.0,
                    help="percent held back until after acceptance")
     p.add_argument("--vat", choices=("included", "excluded", "unknown"), default="unknown",
@@ -145,13 +162,16 @@ def main(argv: list[str] | None = None) -> int:
         args.stage = ["mobilisation:10", "first fix:20", "tiling:25",
                       "carpentry:20", "practical completion:15"]
 
-    if args.total is None or not args.stage:
-        p.error("--total and at least one --stage are required (or use --example)")
+    if args.total is None or not (args.stage or args.pre_work):
+        p.error("--total and at least one --stage or --pre-work are required (or use --example)")
     if args.total <= 0:
         p.error("--total must be positive")
 
     try:
-        stages = [parse_stage(s) for s in args.stage]
+        stages = [parse_stage(s) for s in args.pre_work]
+        for s in stages:
+            s.declared_pre_work = True
+        stages += [parse_stage(s) for s in args.stage]
     except ValueError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
