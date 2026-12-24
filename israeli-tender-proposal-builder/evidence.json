@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-tender-proposal-builder",
-  "generated_at": "2026-12-23T01:18:20Z",
+  "generated_at": "2026-12-23T17:41:53Z",
   "claims": [
     {
       "claim_id": "takanot-5753-1993-takana-6",
@@ -867,6 +867,126 @@
       "fetched_at": "2026-12-23T00:54:19Z",
       "appears_in": [
         "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-textile-made-by-bidder",
+      "claim": "Pref reg 3א(א): for textiles, Israeli-made goods are goods made in Israel or the Area by the bidder (מציע) itself",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "טובין שיוצרו בישראל או באזור בידי מציע שהוא אזרח ישראל או תושב קבע בישראל, או תאגיד רשום בישראל, שרוב עובדיו",
+      "fetched_at": "2026-12-23T01:46:24Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pref-yields-to-treaty",
+      "claim": "Mandatory Tenders Law סעיף 5א(ב): regulations under the law apply only so far as they do not conflict with Israel's treaty commitments",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "תקנות לפי חוק זה יחולו ככל שאינן סותרות התחייבות של המדינה באמנה בינלאומית",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "muni-reg-24-treaty",
+      "claim": "City tender reg 24(א): the regulations apply only so far as they do not conflict with Israel's treaty commitments",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "תקנות אלה יחולו ככל שאינן סותרות התחייבות של המדינה לפי אמנה בין־לאומית",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-who-is-buyer",
+      "claim": "Pref reg 1: the buyer bound by the regulations is the State or a government corporation, with exceptions",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "המדינה ותאגיד ממשלתי המתקשרים לפי תקנות אלה למעט חברה",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-foreign-supplier-includes-importer",
+      "claim": "Pref reg 1: a foreign supplier includes an importer of imported goods",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "יצרן, ספק או יבואן של טובין מיובאים",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "budgetkey-budget-data-1997",
+      "claim": "BudgetKey listing: budget data (not contracts) starts in 1997",
+      "source_url": "https://agentskills.co.il/en/mcp/budgetkey",
+      "raw_snippet": "Historical budget data spanning 1997-2025",
+      "fetched_at": "2026-12-23T17:37:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "budgetkey-few-contracts-before-2015",
+      "claim": "Live query of the BudgetKey contracts table: about 0.3 percent of dated procurement contracts are from before 2015",
+      "source_url": "https://next.obudget.org/api/query?query=select%20y.year%2C%20y.percent_of_contracts%2C%20t.percent_before_2015%20from%20%28select%20extract%28year%20from%20order_date%29%20as%20year%2C%20round%28100.0%2Acount%28%2A%29%2F%28select%20count%28%2A%29%20from%20contract_spending%20where%20order_date%20is%20not%20null%29%2C1%29%20as%20percent_of_contracts%20from%20contract_spending%20where%20order_date%20%3E%3D%20%272005-01-01%27%20group%20by%201%29%20y%20cross%20join%20%28select%20round%28100.0%2Asum%28case%20when%20order_date%20%3C%20%272015-01-01%27%20then%201%20else%200%20end%29%2Fcount%28%2A%29%2C1%29%20as%20percent_before_2015%20from%20contract_spending%20where%20order_date%20is%20not%20null%29%20t%20order%20by%201",
+      "raw_snippet": "\"percent_before_2015\": 0.3",
+      "fetched_at": "2026-12-23T17:37:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "il-budget-runs-locally",
+      "claim": "IL Budget listing: the server uses the stdio transport, so it runs on the user's computer",
+      "source_url": "https://agentskills.co.il/en/mcp/il-budget",
+      "raw_snippet": "Standard I/O (stdio)",
+      "fetched_at": "2026-12-23T17:37:12Z",
+      "appears_in": [
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "experience-bidders-own",
+      "claim": "Case-law summary: unless the tender says otherwise, the bidder itself must meet the experience condition (covers experience, not turnover or staff)",
+      "source_url": "https://www.dinrega.com/gs/%D7%A0%D7%99%D7%A1%D7%99%D7%95%D7%9F%20%D7%A7%D7%95%D7%93%D7%9D%20%D7%A9%D7%9C%20%D7%9E%D7%A6%D7%99%D7%A2%20%D7%91%D7%9E%D7%9B%D7%A8%D7%96",
+      "raw_snippet": "בהיעדר קביעה אחרת בתנאי המיכרז, על המציע עצמו להיות זה אשר עומד בתנאי הסף בדבר ניסיון",
+      "fetched_at": "2026-12-23T17:41:53Z",
+      "appears_in": [
+        "references/threshold-conditions.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "gov-corporation-definition",
+      "claim": "Mandatory Tenders Law s.1: a government corporation is a government company, its subsidiary, or a corporation set up by statute",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "חברה ממשלתית, חברת־בת ממשלתית, או תאגיד שהוקם בחוק",
+      "fetched_at": "2026-12-23T17:41:53Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "budgetkey-hosted-http",
+      "claim": "BudgetKey listing: hosted as an HTTP endpoint",
+      "source_url": "https://agentskills.co.il/en/mcp/budgetkey",
+      "raw_snippet": "Hosted as an HTTP endpoint, no local setup required",
+      "fetched_at": "2026-12-23T17:41:53Z",
+      "appears_in": [
         "SKILL_HE.md"
       ]
     }

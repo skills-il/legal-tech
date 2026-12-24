@@ -26,7 +26,8 @@ tenders, both state bodies (חוק חובת המכרזים and תקנות חוב
 - [x] Affidavit formalities: sworn before a lawyer, dated on or before the submission deadline.
 - [x] Bid guarantee: amount, autonomous type, validity, template wording; forfeiture power.
 - [x] Israeli-product preference as a full table: 15% Israeli goods, 20% Gaza-envelope goods, 10% for
-  exporting government companies or units, 50% textiles for the police, prisons and their ministry (Israeli-made only for the MOD and IDF), and the
+  exporting government companies or units, 50% textiles for the police, prisons and their ministry (Israeli-made only for the MOD and IDF; in both cases the
+  bidder itself must make the goods), and the
   split-tender rule above 30 million NIS.
 - [x] Tie-breakers: women-controlled business (s.2ב of the Mandatory Tenders Law) and reserve-service
   business (s.2ד).
@@ -41,8 +42,9 @@ tenders, both state bodies (חוק חובת המכרזים and תקנות חוב
 ## Should cover (advanced)
 
 - [ ] Abnormally low bids: municipal reg 20(ב) lets the committee drop unreasonable prices after a hearing.
-- [ ] Threshold conditions tested as of the submission date; experience must be the bidder's own
-  (case law, not yet sourced).
+- [x] Experience: the bidder's own unless the tender says otherwise (case law, see evidence.json). Applying the
+  same rule to turnover and staff is a cautious working rule.
+- [ ] Threshold conditions tested as of the submission date (case law, not yet sourced).
 - [ ] Quality/price weighting and two-stage evaluation mechanics.
 - [ ] Guarantee extension requests and forfeiture on withdrawal.
 - [ ] Consortium and subcontractor rules; guarantee issued in the bidder's own name.

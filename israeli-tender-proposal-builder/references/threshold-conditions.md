@@ -39,4 +39,4 @@ Set by the issuing body. Common categories:
 - **Vague wording** in a discretionary condition is often deliberate. Submit a clarification question in writing to pin it down.
 - **Combined conditions** (for example "experience AND turnover AND team size") must ALL be met simultaneously. Missing one disqualifies.
 - **Grandfathering language** (for example "was valid at the time of publication") requires date specific proof. Gather the evidence with a dated cover sheet.
-- **Related parties** language (בעלי זיקה) means the threshold applies to the group, not just the bidding entity. Map the corporate structure.
+- **Related parties** (בעלי זיקה): in some conditions the declarations and the no-conviction or no-fines tests also cover the bidder's related parties, so map the corporate structure and check each one. This does not let the bidder count their experience, unless the tender says otherwise (case law). To be safe, treat turnover and staff the same way: count another company's figures only if the tender expressly allows it; otherwise ask a clarification question.

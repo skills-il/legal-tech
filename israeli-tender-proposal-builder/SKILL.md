@@ -139,21 +139,22 @@ Verify the bank issued exactly what the template requires before you submit. If 
 
 **The three preference regimes.**
 
-Three statutory preferences run side by side. The first works on price; the other two are identical-score tie-breakers. Know which ones the bidder can claim and attach the proof up front.
+Three statutory preferences run side by side. The first works on price; the other two are identical-score tie-breakers.
 
 | Regime | Hebrew | Legal basis | How it works |
 |--------|--------|-------------|--------------|
-| Israeli-product preference | העדפת תוצרת הארץ | תקנות חובת המכרזים (העדפת תוצרת הארץ), תשנ"ה-1995 | Price preference: if a foreign supplier would otherwise win, the committee re-scores Israeli-made goods with their price divided by 1.15. See the mechanics below. |
+| Israeli-product preference | העדפת תוצרת הארץ | תקנות חובת המכרזים (העדפת תוצרת הארץ), תשנ"ה-1995 | Price preference in some goods tenders. See below. |
 | Women-controlled business | העדפת עסק בשליטת אישה | חוק חובת המכרזים, תשנ"ב-1992, סעיף 2ב (עידוד נשים בעסקים) | Identical-score tie-breaker: when two or more offers tie on the highest weighted score, an offer from a business controlled by a woman wins, provided the bidder attached the required affidavit and accountant's certificate at the time of submission. |
 | Reserve-service business | העדפת עסק בשליטת משרת מילואים פעיל | חוק חובת המכרזים, תשנ"ב-1992, סעיף 2ד (עידוד משרתי מילואים בעסקים זעירים, קטנים או בינוניים) | Identical-score tie-breaker for a micro, small or medium business: when offers tie on the highest weighted score, an offer from a business 50% or more controlled by an active reserve servicemember wins, provided the required declaration was attached to the bid. |
 
-**Israeli-product preference (העדפת תוצרת הארץ), 5755-1995.** A tender for goods gives a price preference to Israeli-made goods. It applies only when a foreign supplier would win without it. The committee then re-scores the Israeli offers with their price divided by 1.15. **The preference does not promise the bidder its own price:** an Israeli offer that ties or beats the foreign one after re-scoring is first offered the contract at the price that would give it a score equal to the foreign offer's (reg 3(ו)). If the bidder refuses, up to two more Israeli bidders are asked; if all refuse, the contract still goes to the best-scoring Israeli offer (regs 3(ז)-(ח)).
+**Israeli-product preference (העדפת תוצרת הארץ), 5755-1995.** The State and government corporations (government companies, their subsidiaries and statutory corporations; some are exempt) give a price preference to Israeli-made goods, only when a "foreign supplier" (which includes an Israeli importer, reg 1) would win without it. The committee then re-scores the Israeli offers with their price divided by 1.15. **The preference does not promise the bidder its own price:** an Israeli offer that ties or beats the foreign one after re-scoring is first offered the contract at the price that equalizes its score with the foreign offer's (reg 3(ו)). If the bidder refuses, up to two more Israeli bidders are asked; if all refuse, the contract goes to the best-scoring Israeli offer (regs 3(ז)-(ח)).
 
 - Israeli-made means made in Israel or in the Area (Judea and Samaria) by an Israeli citizen, permanent resident or Israeli-registered corporation, with an Israeli component of at least 35% of the offer price (reg 1). Have the CPA check the component before anyone signs. If the offer qualifies, declare it in the bid: the declaration is a condition of the preference, and a CPA certificate of the Israeli component is required before the contract is signed (reg 3(ג)).
+- Other buyers: only under their own rules or tender terms. A treaty can rule the preference out (law s.5א(ב), city reg 24): check the tender first.
 - If you are bidding imported goods against a likely Israeli competitor, build the 15% preference into your expectations. Your nominal price has to beat the Israeli competitor's price divided by 1.15, not just their raw price.
 - 15% is only one row of the table. The same regulations set 20% for goods from the Gaza envelope area (a temporary provision until 1.9.2028),
   and 10% where the buyer is a government company or unit that exports at least 30% of its output.
-- Textiles for the security bodies follow reg 3א (tenders published until 15.7.2030, with listed exceptions). Israeli-made there needs a component above 50% and a bidder most of whose workers are Israeli citizens or permanent residents. The National Security Ministry, police and prison service give 50%, with no price-match request; in Ministry of Defense and IDF tenders, as a rule, only Israeli-made offers may take part.
+- Textiles for the security bodies follow reg 3א (tenders published until 15.7.2030, with listed exceptions). Israeli-made there also requires that the bidder itself made the goods in Israel or the Area, a component above 50%, and mostly Israeli-citizen or permanent-resident workers. The National Security Ministry, police and prison service give 50%, with no price-match request; in Ministry of Defense and IDF tenders, as a rule, only Israeli-made offers may take part.
 - In a splittable goods tender above 30 million
   NIS (the 1995 figure, updated each January, so check the current one), the buyer may cut a winning foreign supplier to 50%,
   and the cheapest Israeli bidder is offered the other 50% at the foreign price.
@@ -212,7 +213,7 @@ Pairs with these MCP servers from the skills-il directory for live Israeli state
 
 | MCP | What it gives you |
 |-----|-------------------|
-| [BudgetKey](https://agentskills.co.il/en/mcp/budgetkey) | Historical procurement contracts (1997 onward), support payments, budget book line items, government entities. Hebrew and English text search. |
+| [BudgetKey](https://agentskills.co.il/en/mcp/budgetkey) | Procurement contracts (very few before 2015), support payments, budget book line items (from 1997), government entities. Hebrew/English text search. |
 | [IL Budget](https://agentskills.co.il/en/mcp/il-budget) | OpenBudget API access to the full governmental budget tree, procurement contracts, and support payments. Good for drilling into specific budget items. |
 
 ## Gotchas
@@ -236,7 +237,7 @@ Domain specific failure modes an AI agent is likely to hit if not explicitly war
 |--------|-----|---------------|
 | תקנות חובת המכרזים, תשנ"ג-1993 (Nevo) | https://www.nevo.co.il/law_html/law01/242_002.htm | Current text of the regulations, including Takana 6 |
 | חוק חובת המכרזים, תשנ"ב-1992 (Nevo) | https://www.nevo.co.il/law_html/law01/242_001.htm | Current text of the Mandatory Tenders Law: covered bodies and the public-tender duty, סעיף 2ב women-controlled preference, סעיף 2ד reserve-service preference |
-| חוק חובת המכרזים (כל זכות) | https://www.kolzchut.org.il/he/חוק_חובת_המכרזים | Plain-language explanation of the Mandatory Tenders Law, covered bodies, and Takana 6 threshold conditions |
+| חוק חובת המכרזים (כל זכות) | https://www.kolzchut.org.il/he/חוק_חובת_המכרזים | One-line summary with legislation links |
 | תקנות העדפת תוצרת הארץ, תשנ"ה-1995 (Nevo) | https://www.nevo.co.il/law_html/law00/72502.htm | Current text of the Israeli-product preference regulations and the 15% mechanism |
 | תקנות העיריות (מכרזים) (Wikisource) | https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_(%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D) | Municipal regime: CPI linkage, reg 20(ג) reservations, reg 22(ט) inspection |
 | מינהל הרכש הממשלתי | mr.gov.il | Government Procurement Administration portal, Yahalom electronic tender box |
