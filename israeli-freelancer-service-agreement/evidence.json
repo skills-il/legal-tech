@@ -1,7 +1,7 @@
 {
   "skill_slug": "israeli-freelancer-service-agreement",
   "schemaVersion": "1.0",
-  "generated_at": "2026-09-15T10:57:09Z",
+  "generated_at": "2026-12-23T01:16:19Z",
   "claims": [
     {
       "id": "osek-patur-threshold-2026",
@@ -104,7 +104,7 @@
     },
     {
       "id": "retroactive-recognition-rights",
-      "claim": "On retroactive recognition, the worker is entitled to social rights: severance pay, pension contributions, vacation, sick leave, holidays, and recuperation allowance (הבראה).",
+      "claim": "On retroactive recognition the worker may claim social rights (severance, pension contributions, vacation, sick leave, holidays, recuperation allowance). The amount payable is subject to the stage 1 credit in reclassification-setoff-kotta.",
       "claim_type": "feature",
       "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
       "source_fetched_at": "2026-06-18",
@@ -112,17 +112,17 @@
       "confidence": "high"
     },
     {
-      "id": "reclassification-leading-case-eisik",
-      "claim": "Where a court retroactively recognises an employer-employee relationship, the employer may set off the excess it paid the worker as an 'independent contractor' against the social rights now owed. The leading authority is ע\"ע 300256/98 אורי אייזיק נ' תה\"ל.",
-      "claim_type": "feature",
+      "id": "reclassification-setoff-kotta",
+      "claim": "Under ע\"ע 15868-04-18 כותה נ' עיריית רעננה (National Labour Court, 7 April 2021), the employer's full cost at the proven alternative wage is compared with the contractor fee. If the cost is higher, the worker receives the monetary rights found due, up to that gap; if the fee is at least that cost, no monetary rights remain to be paid (judgment, concurring opinion para 22(ג)-(ד)).",
+      "claim_type": "law",
       "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
-      "source_fetched_at": "2026-08-02",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
       "raw_snippet": "ניתן לקזז מהעובד את הסכומים להם הוא זכאי כתוצאה מההכרה בדיעבד במעמדו כעובד",
       "confidence": "high"
     },
     {
       "id": "noncompete-checkpoint-case",
-      "claim": "ע\"ע 164/99 פרומר וצ'ק פוינט נ' רדגארד בע\"מ is the leading authority holding that a bare non-compete clause is not enforceable; it is enforced only where a legitimate interest (chiefly a trade secret / סוד מסחרי) and reasonableness in scope, time and geography exist.",
+      "claim": "ע\"ע 164/99 פרומר וצ'ק פוינט נ' רדגארד בע\"מ is the leading authority, about an employment contract, holding that a bare non-compete clause is not enforceable; it is enforced only where a legitimate interest (chiefly a trade secret / סוד מסחרי) and reasonableness in scope, time and geography exist.",
       "claim_type": "company",
       "source_url": "https://he.afiklaw.com/caselaw/2573",
       "source_fetched_at": "2026-08-02",
@@ -185,7 +185,7 @@
     },
     {
       "id": "kablanut-client-setoff-remedy",
-      "claim": "Under סעיף 4 of חוק חוזה קבלנות, if the contractor does not cure a defect within a reasonable time the client may fix it and demand reimbursement of reasonable costs, OR deduct from the fee the amount by which the defect reduced the value of the work. A freelancer's draft should bound this set-off.",
+      "claim": "Under סעיף 4 of חוק חוזה קבלנות, if the contractor does not cure a defect within a reasonable time after notice, the client may fix it and demand reimbursement of reasonable costs, OR deduct from the fee the amount by which the defect reduced the value.",
       "claim_type": "law",
       "source_url": "https://www.nevo.co.il/law_html/law00/71886.htm",
       "source_fetched_at": "2026-08-02",
@@ -230,7 +230,7 @@
     },
     {
       "id": "moser-non-derogation",
-      "claim": "סעיף 7 of חוק מוסר תשלומים is a one-way non-derogation clause: its provisions may be varied only in the supplier's favour.",
+      "claim": "סעיף 7 of חוק מוסר תשלומים: its provisions may be varied only in the supplier's favour. סעיף 3 itself lets the business and budgeted-body tiers agree a later date on conditions.",
       "claim_type": "law",
       "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
       "source_fetched_at": "2026-08-02",
@@ -239,7 +239,7 @@
     },
     {
       "id": "moser-government-tier",
-      "claim": "Under סעיף 3 of חוק מוסר תשלומים, a state authority, government ministry, מפעל הפיס or the sports-betting council must pay no later than 45 days from invoice delivery, or no later than 30 days from the end of the invoice month when counted from month end. No contract-out clause is provided for this tier.",
+      "claim": "Under סעיף 3 of חוק מוסר תשלומים, a state authority, government ministry, מפעל הפיס or the sports-betting council must pay no later than 45 days from invoice delivery, or no later than 30 days from the end of the invoice month when counted from month end. No contract-out clause is provided for this tier. Building works have a longer term (85 days, or 70 days from month end).",
       "claim_type": "threshold",
       "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
       "source_fetched_at": "2026-08-02",
@@ -266,7 +266,7 @@
     },
     {
       "id": "moser-check-period-23-business-days",
-      "claim": "The invoice check period (תקופת הבדיקה) is 23 business days from invoice delivery for the state, budgeted-body, local-authority and business tiers, excluding building works.",
+      "claim": "The invoice check period (תקופת הבדיקה) is 23 business days from invoice delivery for the state, budgeted-body, local-authority and business tiers, except building works for a payer on the ministry terms (סעיף 3(ב)) or for a local authority (60 days).",
       "claim_type": "threshold",
       "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
       "source_fetched_at": "2026-08-02",
@@ -275,7 +275,7 @@
     },
     {
       "id": "moser-esek-definition-israeli",
-      "claim": "חוק מוסר תשלומים defines \"עסק\" in סעיף 2 as a financial institution, עוסק מורשה or עוסק פטור as defined in the VAT Law. A foreign entity is none of these, so the business payment tier does not reach a foreign client.",
+      "claim": "חוק מוסר תשלומים defines \"עסק\" in סעיף 2 as a financial institution, עוסק מורשה or עוסק פטור as defined in the VAT Law. A foreign entity that is not registered as an עוסק in Israel is none of these, so the business payment tier does not reach such a client.",
       "claim_type": "law",
       "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
       "source_fetched_at": "2026-08-02",
@@ -293,7 +293,7 @@
     },
     {
       "id": "vat-zero-rate-foreign-resident-b",
-      "claim": "The zero-rate benefit is DENIED where the service is in fact supplied, in addition to the foreign resident, also to an Israeli resident in Israel; a single Israeli beneficiary defeats it. It is therefore not automatic for a freelancer billing a foreign parent company.",
+      "claim": "The zero-rate benefit is DENIED where the service is in fact supplied, in addition to the foreign resident, also to an Israeli resident in Israel. The same guide adds that a negligible, incidental service to an Israeli resident is commonly accepted as not defeating it. It is therefore not automatic for a freelancer billing a foreign parent company.",
       "claim_type": "law",
       "source_url": "https://www.klf.co.il/tax-updates/zero-rate-vat-understanding-section-30-a-5-of-the-value-added-tax-law",
       "source_fetched_at": "2026-08-09",
@@ -370,6 +370,321 @@
       "source_url": "https://horizon.org.il/cfo-outsource/allocation-number-invoice-2026/",
       "source_fetched_at": "2026-09-15T10:57:09Z",
       "raw_snippet": "הסף ירד מ-10,000 ש״ח שהיה בתוקף מ-1 בינואר 2026",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-alternative-wage-burden",
+      "claim": "The employer must prove the alternative wage (שכר חלופי); if it does not, the rights are calculated on the contractor fee, with no credit.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "הנטל להוכיח את השכר החלופי מוטל על המעסיק",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-no-repayment",
+      "claim": "The employer cannot sue the worker to return a surplus that remains after the credit.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "אך גם לא יוכל לתבוע מהעובד בתביעת השבה את סכום ההפרש שלטובתו",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-budgeted-body-exception",
+      "claim": "For a budgeted or State-supported body a repayment duty may arise under סעיף 29 of חוק יסודות התקציב. The Kotta judgment expressed no view on such employers.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "אם יוכרו בדיעבד יחסי עובד -מעביד בגוף מתוקצב או נתמך על ידי המדינה, קמה חובת השבה מכוח סעיף 29 לחוק יסודות התקציב",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-non-monetary",
+      "claim": "The court may add non-monetary compensation; it is awarded unless the employer shows why not.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "הפיצוי שאינו ממוני נתון לשיקול דעת בית הדין והעובד יהיה זכאי לפיצוי זה אלא אם המעסיק ישכנע שקיימים שיקולים השוללים זכאות זו",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-no-clause-needed",
+      "claim": "The set-off follows from the calculation in every retrospective accounting, so it does not depend on a contract clause (judgment paras 66, 76; paras 52 and 55 of the concurring opinion apply it where the agreement had no such clause).",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/legalinfo/law15868-04-18/he/LegalInformation_kesher_15868-04-18.pdf",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "וכן יבוצע קיזוז (כפי ברירת המחדל שהייתה עד כה",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-surplus-not-against-non-monetary",
+      "claim": "The surplus cannot be set off against the non-monetary compensation, though it may be weighed when fixing it (judgment, concurring opinion para 22(ד)).",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/legalinfo/law15868-04-18/he/LegalInformation_kesher_15868-04-18.pdf",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "והמעסיק אף אינו יכול לתבוע את השבתה באופן",
+      "confidence": "high"
+    },
+    {
+      "id": "copyright-state-commissioned",
+      "claim": "Under סעיף 36 of חוק זכות יוצרים the State is the first owner of copyright in a work it commissioned, unless otherwise agreed.",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/3953.htm",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "המדינה היא הבעלים הראשון של זכות היוצרים ביצירה שנוצרה או שהוזמנה על ידה",
+      "confidence": "high"
+    },
+    {
+      "id": "kablanut-urgent-defect",
+      "claim": "Under סעיף 4(ב) an urgent defect may be repaired by the client, with reimbursement, without prior notice. It does not extend the fee deduction.",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/71886.htm",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "רשאי המזמין לתקנו כאמור בסעיף קטן (א)(1) גם בלי שעשה כאמור בסעיף 3(א)",
+      "confidence": "high"
+    },
+    {
+      "id": "osek-patur-excluded-occupations",
+      "claim": "Some occupations must register as עוסק מורשה whatever their turnover (תקנה 13 לתקנות מס ערך מוסף (רישום)), including engineers, architects, technicians, translators, bookkeepers and organisational, management or scientific consultants.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%95%D7%A1%D7%A7_%D7%A4%D7%98%D7%95%D7%A8",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "יועץ לארגון, יועץ לניהול, יועץ מדעי, יועץ מס, כלכלן, מהנדס, מודד, מנהל חשבונות, מתורגמן",
+      "confidence": "high"
+    },
+    {
+      "id": "moser-late-return",
+      "claim": "If the invoice is returned after the check period, payment is due within 10 business days of the last payment date, not counting the time until a corrected invoice is delivered.",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "לא תבוא במניין הימים לתשלום החשבון כאמור",
+      "confidence": "high"
+    },
+    {
+      "id": "interest-law-current-terms",
+      "claim": "The Interest and Linkage Law now uses ריבית שקלית and דמי פיגורים; the defined term הפרשי הצמדה וריבית was deleted.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%A1%D7%99%D7%A7%D7%AA_%D7%A8%D7%99%D7%91%D7%99%D7%AA_%D7%95%D7%94%D7%A6%D7%9E%D7%93%D7%94",
+      "source_fetched_at": "2026-12-23T01:16:19Z",
+      "raw_snippet": "הפרשי הצמדה וריבית“ – (נמחקה)",
+      "confidence": "high"
+    },
+    {
+      "id": "moser-budgeted-body-section-10",
+      "claim": "סעיף 10(א) applies the ministry payment terms to the bodies in סעיף 3(ה) (budgeted bodies, budgeted higher-education institutions, other statutory bodies) one year after the law took effect, unless set otherwise for them.",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "הוראות סעיף 3(א) ו-(ב) יחולו על מזמין שהוא אחד מהגופים שהוראות סעיף 3(ה) חלות עליו",
+      "confidence": "high"
+    },
+    {
+      "id": "moser-check-period-contract-out",
+      "claim": "In the budgeted-body and business tiers the parties may agree on other check-period rules only where the engagement's special character requires it or they are not exceptionally unfair (סעיף 3(ח)(3)).",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "ואולם לא ייקבעו הוראות אחרות כאמור אלא אם כן הדבר נדרש בשל אופייה המיוחד של ההתקשרות או שהן אינן בלתי הוגנות באופן חריג",
+      "confidence": "high"
+    },
+    {
+      "id": "infosec-reg-15-outsourcing",
+      "claim": "תקנה 15 of the information-security regulations requires a database owner to set, in its agreement with an outside provider given access to the database, the permitted uses, security duties, return or deletion of the data, and notice of a security incident.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA_%28%D7%90%D7%91%D7%98%D7%97%D7%AA_%D7%9E%D7%99%D7%93%D7%A2%29",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "חובתו של הגורם החיצוני לדווח, אחת לשנה לפחות, לבעל מאגר המידע על אודות אופן ביצוע חובותיו לפי תקנות אלה וההסכם ולהודיע לבעל המאגר במקרה של אירוע אבטחה",
+      "confidence": "high"
+    },
+    {
+      "id": "infosec-reg-15-individual-exception",
+      "claim": "תקנה 15 does not apply to a database owner's engagement with an individual.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA_%28%D7%90%D7%91%D7%98%D7%97%D7%AA_%D7%9E%D7%99%D7%93%D7%A2%29",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "תקנה זו לא תחול על התקשרות של בעל מאגר עם יחיד",
+      "confidence": "high"
+    },
+    {
+      "id": "privacy-amendment-13-effective",
+      "claim": "Amendment 13 to the Privacy Protection Law took effect on 14 August 2025.",
+      "claim_type": "law",
+      "source_url": "https://www.rsm.global/israel/he/node/228",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "התיקון עתיד להיכנס לתוקפו ב-14 באוגוסט 2025",
+      "confidence": "high"
+    },
+    {
+      "id": "withholding-services-duty",
+      "claim": "A payer covered by the income-tax regulations on payments for services or assets must withhold tax from the payment, at a higher rate where the recipient has no bookkeeping certificate.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D_%D7%91%D7%A2%D7%93_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%90%D7%95_%D7%A0%D7%9B%D7%A1%D7%99%D7%9D%29",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "ואין בידו אישור בכתב מפקיד השומה כי ניהל פנקסים קבילים והגיש את הדו״חות האמורים, ינוכה מס בשיעור של 30%",
+      "confidence": "high"
+    },
+    {
+      "id": "withholding-reduction-certificate",
+      "claim": "The assessing officer may permit in writing that the withholding be reduced.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D_%D7%91%D7%A2%D7%93_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%90%D7%95_%D7%A0%D7%9B%D7%A1%D7%99%D7%9D%29",
+      "source_fetched_at": "2026-12-23T01:28:49Z",
+      "raw_snippet": "רשאי פקיד השומה להתיר בכתב כי ניכוי המס לפי תקנות אלה יוקטן",
+      "confidence": "high"
+    },
+    {
+      "id": "moser-health-and-recovery-exclusions",
+      "claim": "סעיף 12 of חוק מוסר תשלומים: the law does not apply to transactions between health institutions and suppliers for services under the National Health Insurance Law, and the local-authority terms do not apply to a local authority in recovery, unless the ministers set otherwise.",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
+      "source_fetched_at": "2026-12-23T10:42:06Z",
+      "raw_snippet": "חוק זה לא יחול על עסקאות בין מוסדות בריאות לספקים לצורך מתן שירותים בהתאם לחוק ביטוח בריאות ממלכתי",
+      "confidence": "high"
+    },
+    {
+      "id": "moser-government-building-works",
+      "claim": "Under סעיף 3(ב) the ministry-tier payers pay for building works within 85 days of invoice delivery, or 70 days from the end of the invoice month.",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
+      "source_fetched_at": "2026-12-23T10:42:06Z",
+      "raw_snippet": "לא יאוחר מ-85 ימים מהמועד שבו הומצא החשבון למזמין",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-good-faith-majority",
+      "claim": "In ע\"ע 15868-04-18 כותה five of the nine panel members declined to join the President's wider good-faith test at the recognition stage (Davidov-Motola para 34; Itach para 4; Gliksman para 7; Ofek-Gandler para 3; Ron para 1). Three of them left extreme bad faith to rare cases (Davidov-Motola para 33; Itach para 7; Ron paras 2 and 13). Two rejected any such exception at that stage (Gliksman para 11; Ofek-Gandler paras 9 and 11). Consent may carry weight in borderline cases (Itach para 6; Gliksman para 8; Ofek-Gandler para 6).",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/legalinfo/law15868-04-18/he/LegalInformation_kesher_15868-04-18.pdf",
+      "source_fetched_at": "2026-12-23T10:44:10Z",
+      "raw_snippet": "אף אני סבורה כי יש להותיר זאת למקרים נדירים במיוחד",
+      "confidence": "high"
+    },
+    {
+      "id": "osek-patur-regulation-6a-services",
+      "claim": "תקנה 13(1) of the VAT registration regulations also names providers of the services listed in תקנה 6א of the VAT regulations, for those services only. The list itself is in the entry vat-regulation-6a-list.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3_(%D7%A8%D7%99%D7%A9%D7%95%D7%9D)",
+      "source_fetched_at": "2026-12-23T10:44:10Z",
+      "raw_snippet": "ולגבי אותם שירותים בלבד",
+      "confidence": "high"
+    },
+    {
+      "id": "moser-local-authority-corporations",
+      "claim": "In חוק מוסר תשלומים לספקים, a corporation in which a local authority holds at least half the capital or the voting power, and a water and sewage company, are excluded from \"עסק\" and included in \"רשות מקומית\" (סעיף 2).",
+      "claim_type": "law",
+      "source_url": "https://www.nevo.co.il/law_html/law00/144599.htm",
+      "source_fetched_at": "2026-12-23T14:56:07Z",
+      "raw_snippet": "לרבות תאגיד שבידי רשות מקומית לפחות מחצית מההון או מחצית מכוח ההצבעה בו",
+      "confidence": "high"
+    },
+    {
+      "id": "vat-regulation-6a-list",
+      "claim": "תקנה 6א of the VAT regulations lists, among other services, lecturing, teaching, training, translation, and writing or editing.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3",
+      "source_fetched_at": "2026-12-23T14:58:54Z",
+      "raw_snippet": "תרגום בכתב או בעל פה; כתיבה או עריכה",
+      "confidence": "high"
+    },
+    {
+      "id": "osek-patur-6a-kolzchut-rule",
+      "claim": "According to Kol Zchut, a provider of the תקנה 6א services whose main income is not a salary, pension or allowance, or who does not provide them independently to a business, non-profit or financial institution, registers as עוסק פטור or עוסק מורשה by turnover.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%95%D7%A1%D7%A7_%D7%A4%D7%98%D7%95%D7%A8",
+      "source_fetched_at": "2026-12-23T14:58:54Z",
+      "raw_snippet": "עליהם להירשם כעוסק פטור או עוסק מורשה בהתאם למחזור",
+      "confidence": "high"
+    },
+    {
+      "id": "osek-patur-payment-demand",
+      "claim": "An עוסק פטור sends the client a payment demand (חשבונית עסקה) and issues only a receipt, when the payment is received.",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%95%D7%A1%D7%A7_%D7%A4%D7%98%D7%95%D7%A8",
+      "source_fetched_at": "2026-12-23T14:58:54Z",
+      "raw_snippet": "בעת קבלת התשלום עוסק פטור מוציא קבלה בלבד",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-wage-shortfall",
+      "claim": "In the ע\"ע 15868-04-18 comparison the monetary award covers the gap between the alternative wage together with social rights and the consideration paid, so a shortfall in the wage itself can be due (President para 75).",
+      "claim_type": "law",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93_%D7%91%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A2%D7%95%D7%91%D7%93_%D7%A9%D7%94%D7%95%D7%A2%D7%A1%D7%A7_%D7%9B%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
+      "source_fetched_at": "2026-12-23T15:00:49Z",
+      "raw_snippet": "הפיצוי הממוני ייקבע בהתאם להפרש בין השכר החליפי והזכויות הסוציאליות",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-limitation-period",
+      "claim": "The ע\"ע 15868-04-18 calculation covers no more than the limitation period.",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/legalinfo/law15868-04-18/he/LegalInformation_kesher_15868-04-18.pdf",
+      "source_fetched_at": "2026-12-23T15:00:49Z",
+      "raw_snippet": "אך לא יותר מתקופת ההתיישנות",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-good-faith-not-applied",
+      "claim": "ע\"ע 15868-04-18 (Gliksman para 11) notes that the Bucharis remarks on good faith at the recognition stage had not been applied in practice.",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/legalinfo/law15868-04-18/he/LegalInformation_kesher_15868-04-18.pdf",
+      "source_fetched_at": "2026-12-23T15:00:49Z",
+      "raw_snippet": "ולא בכדי האמירות בעניין בוכריס לא יושמו בפועל עד היום",
+      "confidence": "high"
+    },
+    {
+      "id": "kotta-non-monetary-choice",
+      "claim": "When non-monetary compensation is set, the court weighs, among other things, the worker's contribution to the wrong classification, provided it was made knowingly and of free will.",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/legalinfo/law15868-04-18/he/LegalInformation_kesher_15868-04-18.pdf",
+      "source_fetched_at": "2026-12-23T15:00:49Z",
+      "raw_snippet": "בהנחה ותרומת העובד נעשתה מדעת",
+      "confidence": "high"
+    },
+    {
+      "id": "vat-zero-rate-israeli-resident-company",
+      "claim": "סעיף 30(א)(5) of the VAT Law also denies the zero rate where the service is in fact also supplied to a partnership mostly held by Israeli residents, or to a company treated as Israeli-resident for income tax.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3",
+      "source_fetched_at": "2026-12-23T17:36:59Z",
+      "raw_snippet": "לשותפות שרוב הזכויות בה הן של שותפים תושבי ישראל או לחברה שלענין פקודת מס הכנסה רואים אותה כתושבת ישראל",
+      "confidence": "high"
+    },
+    {
+      "id": "vat-zero-rate-foreign-resident-definition",
+      "claim": "For סעיף 30, a foreign resident is one who is outside Israel and has no business or activity in Israel.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3",
+      "source_fetched_at": "2026-12-23T17:36:59Z",
+      "raw_snippet": "כשהוא נמצא מחוץ לישראל ואין לו עסקים או פעילות בישראל",
+      "confidence": "high"
+    },
+    {
+      "id": "designs-law-commissioned-first-owner",
+      "claim": "סעיף 13 of חוק העיצובים, התשע\"ז-2017 makes the commissioner the first owner of a commissioned design, unless agreed otherwise.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-23T17:44:20Z",
+      "raw_snippet": "הבעלים הראשון של עיצוב שעוצב לפי הזמנה, הוא המזמין, אלא אם כן הוסכם אחרת בין המזמין ובין המעצב",
+      "confidence": "high"
+    },
+    {
+      "id": "designs-law-product-definition",
+      "claim": "In חוק העיצובים a product includes packaging, a graphic symbol and a screen display, and excludes a typeface and software.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-23T17:44:20Z",
+      "raw_snippet": "תצוגת מסך, ולמעט גופן",
+      "confidence": "high"
+    },
+    {
+      "id": "copyright-law-design-exclusion",
+      "claim": "סעיף 7 of חוק זכות יוצרים excludes copyright in a design unless it is neither used nor intended for industrial production.",
+      "claim_type": "law",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%AA_%D7%99%D7%95%D7%A6%D7%A8%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-23T17:44:20Z",
+      "raw_snippet": "אלא אם כן המדגם או העיצוב אינו משמש ואינו מכוון לשמש לייצור תעשייתי",
       "confidence": "high"
     }
   ]

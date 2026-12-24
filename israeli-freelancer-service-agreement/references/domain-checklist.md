@@ -9,31 +9,34 @@ checks); ASCII statute/case URLs are linked directly.
 ## Must cover (core)
 
 - [ ] Employee-vs-contractor distinction + retroactive reclassification risk. Israeli labor
-  courts ignore the contract label and apply the מבחן מעורב (mixed test), dominated by the
+  courts do not treat the contract label as decisive and apply the מבחן מעורב (mixed test), dominated by the
   מבחן ההשתלבות (integration test). A "contractor" can be recognized retroactively as an
   employee (הכרה בדיעבד) and claim severance, pension, vacation, sick days, holidays, הבראה.
   Source: כל-זכות, "קביעת קיומם של יחסי עובד-מעסיק" + "הכרה בדיעבד בזכויות עובד שהועסק כעצמאי".
-  Why core: the single biggest legal exposure a freelancer service agreement must manage.
+  Why core: mainly the client's exposure, and possibly rights the freelancer already has. Say so before any declaration is signed.
 - [ ] Independent-contractor declaration + "no employer-employee relationship" + restitution/
   set-off clause (הצהרת קבלן עצמאי). The provider declares it bears its own tax/Bituach
-  Leumi/pension; if a court later finds employment, the fee is treated as gross-inclusive and
-  the excess is set off. Courts give such clauses evidential weight only (case אורי אייזיק,
-  ע"ע 300256/98). Why core: the central protective mechanism, but must be presented honestly.
+  Leumi/pension. Courts give such clauses evidential weight only. If a court later finds employment,
+  the credit for the contractor premium follows ע"ע 15868-04-18 כותה נ' עיריית רעננה (2021), with or
+  without a set-off clause: see legal-reference section 1. Why core: expected clause, evidence only, and must be presented honestly.
 - [ ] Scope of services + consideration & payment terms under חוק מוסר תשלומים לספקים 2017.
-  Statutory default when silent: שוטף+45 (no later than 45 days from end of the invoice month);
-  late payment carries interest + דמי פיגורים. Source:
+  Statutory default when silent: שוטף+45 (no later than 45 days from the end of the month in which the payment demand, חשבון, was delivered);
+  late payment carries interest + דמי פיגורים, for a business client only where it had superior power
+  in shaping the terms. Source:
   [nevo statute](https://www.nevo.co.il/law_html/law00/144599.htm). Why core: late payment is
   the #1 freelancer pain point; the contract should set an explicit (shorter) term.
 - [ ] IP ownership of work product (יצירה מוזמנת). Under חוק זכות יוצרים 2007 the default first
   owner of a commissioned work is the CREATOR (the freelancer), not the client. Critically, that
   default is displaced by agreement "במפורש או במשתמע", express OR IMPLIED, so silence does not
   protect the freelancer and a client can argue implied transfer from the commercial context. The
-  allocation must be written down whichever way it goes; an assignment needs a written document.
+  allocation must be written down whichever way it goes (`--ip assign` or `--ip license`; month by month in a retainer); an assignment needs a written document.
   Source: [nevo statute](https://www.nevo.co.il/law_html/law00/3953.htm). Why core: clients routinely
   assume they own deliverables by default, and freelancers wrongly assume silence protects them.
+  Exceptions: the State is first owner of a work it commissions (סעיף 36), and the client is first owner of a commissioned
+  design (סעיף 13 of the Designs Law, 2017), unless agreed otherwise.
 - [ ] Tax & invoicing context (עוסק פטור / עוסק מורשה, מע"מ, חשבונית). עוסק פטור turnover cap
   is 122,833 ₪ (2026); VAT rate is 18% (from 1 Jan 2025). The price clause must state whether
-  it is +VAT. Source: כל-זכות "עוסק פטור" +
+  it is +VAT, add VAT from when VAT is due rather than from registration, and count payment from a written payment demand. Source: כל-זכות "עוסק פטור" +
   [כל-זכות, עוסק מורשה](https://www.kolzchut.org.il/he/%D7%A2%D7%95%D7%A1%D7%A7_%D7%9E%D7%95%D7%A8%D7%A9%D7%94). Why core: a wrong VAT
   assumption is a direct financial error in the price clause.
 - [ ] Term, termination & notice. Fixed vs at-will, termination for convenience vs breach,
@@ -42,7 +45,7 @@ checks); ASCII statute/case URLs are linked directly.
 - [ ] Confidentiality (סודיות). Mutual or one-way NDA, survives termination; also anchors the
   legitimate-interest basis for any restraint clause. Why core: standard, expected clause.
 - [ ] Withholding tax (ניכוי מס במקור) + certificates. The client may be legally required to withhold
-  tax unless the freelancer furnishes a valid אישור ניהול ספרים and ניכוי-מס certificate. Why core:
+  tax unless the freelancer furnishes a valid אישור ניהול ספרים and ניכוי-מס certificate (a reduced-rate certificate lowers the withholding, it does not remove it). Why core:
   a silent contract means the first payment arrives net of withholding and the freelancer is
   surprised. Source: Income Tax withholding regime (background, not a rate).
 - [ ] Moral rights (הזכות המוסרית) handled separately from the IP assignment. They are non-assignable
@@ -63,7 +66,7 @@ checks); ASCII statute/case URLs are linked directly.
   Source: [nevo statute](https://www.nevo.co.il/law_html/law00/144599.htm). Why core: the headline
   שוטף+45 alone produces a contract that overstates the freelancer's statutory protection.
 - [ ] Counterparty nationality triage. The payment law's business tier keys off an Israeli-registered
-  "עסק", so a foreign (for example Delaware) client takes the engagement outside the law entirely,
+  "עסק", so a foreign (for example Delaware) client not registered as an עוסק in Israel takes the engagement outside the law entirely,
   and the fee clause's 18% VAT line may be wrong because a service to a foreign resident can be
   zero-rated. Why core: Israeli startups routinely contract through a foreign parent, and the skill's
   flagship example is a developer working for a startup.
@@ -75,18 +78,20 @@ checks); ASCII statute/case URLs are linked directly.
 
 - [ ] Non-compete / restraint of trade (אי-תחרות). A bare non-compete is generally NOT
   enforceable in Israel; enforced only for a legitimate interest (chiefly a trade secret) and
-  reasonable scope/time/geography (case צ'ק פוינט נ' רדגארד, ע"ע 164/99). Default to a narrow
-  trade-secret / non-solicitation clause. Source:
+  reasonable scope/time/geography (case צ'ק פוינט נ' רדגארד, ע"ע 164/99, an employment-contract ruling). Default to a narrow
+  trade-secret / non-solicitation clause, limited to clients met through the services and in time. Source:
   [afiklaw case summary](https://he.afiklaw.com/caselaw/2573).
-- [ ] Liability cap & MUTUAL indemnity. Cap (e.g. fees paid), carve-outs (willful misconduct, IP
+- [ ] Liability cap & indemnity. Cap (e.g. fees paid), carve-outs (willful misconduct, IP
   infringement, confidentiality breach), and a client-side indemnity (client-supplied materials,
   client misuse of deliverables), not a one-way cap that only protects the client.
 - [ ] Data protection under Amendment 13 (תיקון 13, in force Aug 2025). When the freelancer processes
   the client's personal data, a processor clause with security obligations and breach notification.
 - [ ] Public-body payment default. Government / public-body clients carry their own payment-timing
-  tiers under חוק מוסר תשלומים and cannot contract out of them; the ministry tier is in fact SHORTER
-  (שוטף+30 counted from month end) and local authorities run to שוטף+80 for building works. Do not
-  assume שוטף+45 for them and do not assume "public means longer".
+  tiers under חוק מוסר תשלומים. Ministries and local authorities cannot agree to a later date, a budgeted
+  body can on conditions, unless the ministry terms already apply to it (legal-reference 2a). The ministry tier is in fact SHORTER
+  (שוטף+30 counted from month end; שוטף+70 for building works) and local authorities run to שוטף+80 for building works. Do not
+  assume one term for all public bodies. A corporation at least half held by a local authority and a water and
+  sewage company are on the local-authority terms, not the business tier.
 - [ ] Professional liability insurance (ביטוח אחריות מקצועית). Often a precondition when serving
   companies/public bodies. Source:
   [bizreviews guide](https://www.bizreviews.co.il/article/professional-liability-insurance-guide).

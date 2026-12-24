@@ -4,7 +4,9 @@ This reference grounds each clause of the generated agreement in Israeli statute
 It is background for drafting, not legal advice. For ASCII statute links, see the table at the
 bottom; Hebrew-slug source pages are named in prose.
 
-## 1. The core risk: employee-vs-contractor reclassification
+## 1. Employee-vs-contractor reclassification
+
+This is mainly the client's exposure: recognition can give the freelancer rights the client must pay.
 
 Israeli labor courts do not treat the words "independent contractor" in a contract as decisive.
 They apply the **מבחן מעורב (mixed test)**, whose dominant component is the **מבחן ההשתלבות
@@ -18,20 +20,35 @@ If the relationship looks like employment, a worker hired as a "contractor" can 
 rights: severance pay, pension contributions, vacation, sick leave, holidays, and recuperation
 allowance (הבראה). The contractual label is evidential, not determinative.
 
-The leading case is **ע"ע 300256/98 אורי אייזיק נ' תה"ל**, which set the framework for both
-retroactive recognition and the **restitution / set-off (קיזוז)** of the extra "contractor
-premium" the worker was paid above a comparable employee wage. Restitution is allowed only in
-narrow circumstances (for example, the fee was markedly higher than an employee wage AND the
-contract expressly provided for set-off, or the worker insisted on עצמאי status).
+Two narrow limits. In a borderline case, where the tests are close to even, a genuine choice of contractor
+status may carry some weight. A worker's extreme bad faith may defeat recognition only in rare, exceptional
+cases. In Kotta (below) the President proposed a wider good-faith test, but five of the nine panel members declined to join it, and
+two of the five reject any such exception; one opinion notes that it had not been applied in practice.
 
-Important framing: a set-off / gross-up clause **protects the client, not the freelancer**. It is
-the client's mechanism to claw back the contractor premium if the relationship is reclassified, it
-is enforced only in those narrow cases, and a court is not bound to honor it. It also cannot waive
-non-waivable (cogent) labor rights such as severance or annual leave. So the clause should be
-explained honestly, not presented to the freelancer as their protection.
+An earlier authority on the weight of the parties' label is **ע"ע 300256/98 אורי אייזיק נ' תה"ל**. The
+current rule on what is payable is the National Labour Court's in **ע"ע 15868-04-18 כותה נ' עיריית
+רעננה** (7 April 2021):
 
-Drafting implication: the freelancer's real protection against a surprise reclassification is the
-**facts**, not the wording. Include an honest independent-contractor declaration (evidential only),
+- **Stage 1, monetary.** The employer bears the burden of proving the **שכר חלופי**, the wage it would
+  have paid had the worker been an employee. If proven, the employer's full cost at that wage (social
+  rights and employer National Insurance included) is compared with the fee paid. If the cost is
+  higher, the worker receives the monetary rights found due, up to that gap, including any shortfall in the wage
+  itself (President, para 75). The calculation covers the limitation period. If the fee equals or exceeds the cost, no
+  monetary rights remain to be paid. The worker does not have to repay any surplus above the cost, but the position may differ for a budgeted or State-supported
+  body (סעיף 29 לחוק יסודות התקציב).
+- **If the שכר חלופי is not proven**, the rights are calculated on the contractor fee, with no credit.
+- **Stage 2, non-monetary.** The court may add non-monetary compensation. The starting point is that it
+  is awarded, and the employer must show why not. The surplus is not credited against it, though the
+  court may weigh it. The worker's genuine choice and good faith are weighed here too and may reduce or cancel this award.
+
+Important framing: the credit in stage 1 does not depend on a contract clause. A set-off clause
+**protects the client, not the freelancer**: it records the client's position, a court is not bound to
+honor it, and it cannot waive non-waivable (cogent) labor rights such as severance or annual leave. So
+it should be explained honestly, not presented to the freelancer as their protection.
+
+Drafting implication: classification turns on the **facts**, not the wording. A user who may already have worked
+like an employee should get labour-law advice before signing a declaration, because it can be used as evidence
+and claims are subject to limitation periods. Otherwise, include an honest independent-contractor declaration (evidential only),
 and pair it with operational hygiene (own tools, own hours, no company email, freedom to serve
 other clients, no exclusivity, invoicing per deliverable, and an express right to use
 subcontractors, since a personal-performance requirement is itself an integration-test marker).
@@ -40,21 +57,24 @@ subcontractors, since a personal-performance requirement is itself an integratio
 
 When a business client orders a service and the contract is silent on timing, סעיף 3 imposes a
 default of **שוטף+45**: payment no later than 45 days from the end of the month in which the
-invoice was submitted.
+payment demand (חשבון) was delivered.
 
 ### 2a. The payment tiers (סעיף 3), by payer type
 
-The law does not have one default. It has five, and only two of them can be varied by contract.
+The law does not have one default. It has five, and only two of them can be extended by contract.
 
-| Payer | Statutory term | Can the contract vary it? |
+| Payer | Statutory term | Can the contract set a later date? |
 |---|---|---|
 | רשות מדינה, משרד ממשלתי, מפעל הפיס, המועצה להסדר ההימורים בספורט | 45 days from invoice delivery, or **שוטף+30** when counted from month end | No. No contract-out clause |
 | The same payers, for עבודות הנדסה בנאיות | 85 days from delivery, or שוטף+70 | No |
-| מוסד להשכלה גבוהה מתוקצב, גוף מתוקצב, other statutory bodies | שוטף+45 | Only with the payer's CEO approval, only where justified by the engagement's special character or not exceptionally unfair, and reported to the SMB Agency |
-| רשות מקומית | שוטף+45, and **שוטף+80** for building works | No. Externally funded portions may be deferred, capped at 150 days from invoice delivery |
-| עסק (private business) | שוטף+45 | Yes, where justified by the engagement's special character or the term is not exceptionally unfair |
+| מוסד להשכלה גבוהה מתוקצב, גוף מתוקצב, other statutory bodies | שוטף+45 | Only with the payer's CEO approval, only where required by the engagement's special character or not exceptionally unfair, stated in the tender if there was one, and reported to the SMB Agency. Check first whether סעיף 10(א) already moved the body to the ministry terms in the first two rows: it does so one year after the law took effect, unless set otherwise |
+| רשות מקומית, including a corporation at least half held by one (capital or votes) and a water and sewage company | שוטף+45, and **שוטף+80** for building works | No. Externally funded portions may be deferred until 10 business days after the funding arrives, and no later than 150 days from invoice delivery, only if the authority gave written notice by the engagement date (in a tender, when it was published) |
+| עסק (private business; the bodies in the row above are excluded from this definition) | שוטף+45 | Yes, by express agreement, where required by the engagement's special character or the term is not exceptionally unfair |
 
-Note the direction of the common error: the ministry tier is **שוטף+30**, shorter than the business
+Not covered, unless the ministers set otherwise (סעיף 12): transactions of health institutions for services under the
+National Health Insurance Law, and, for the local-authority terms, a local authority in recovery (רשות מקומית בהבראה).
+
+Public bodies do not share one term: ministries are shorter than a business client, local authorities are not. The ministry tier is **שוטף+30**, shorter than the business
 tier, and it is mandatory rather than "often shorter". Look up the payer's tier; do not generalise.
 
 ### 2b. Interest is gated on bargaining power (סעיף 4)
@@ -73,9 +93,10 @@ statute as an additional, non-exclusive remedy rather than the primary one.
 
 > אין להתנות על הוראות חוק זה אלא לטובת הספק.
 
-The law is a one-way floor: its terms may be varied only in the supplier's favour. This is the
-clean answer to a client pressing pay-when-paid or an unusually long term, and it should be cited
-rather than hedged.
+The law is a floor: its terms may be varied only in the supplier's favour. That does not make every
+long term void, because סעיף 3 itself allows a later date in the business and budgeted-body tiers on
+the conditions in table 2a. Against a business client pressing pay-when-paid, the argument is that the
+date fails those conditions, and a court decides that on the facts.
 
 ### 2d. The bounced-invoice reset and the check period (סעיף 3)
 
@@ -85,11 +106,14 @@ treated as never having been delivered**, provided the client itemises the defic
 restarts on the corrected invoice.
 
 The check period is capped: 23 business days from invoice delivery for the state, budgeted-body,
-local-authority, and business tiers, and 60 days for building works. If the client returns the
-invoice after that window, payment falls due within 10 business days of the original deadline.
+local-authority, and business tiers, and 60 days for building
+works ordered by a payer on the ministry terms (the first two rows of table 2a) or by a local authority. If the client returns the
+invoice after that window, payment falls due within 10 business days of the original deadline, not
+counting the time from the return until the supplier delivers a corrected invoice.
 
-Two traps: business-tier parties may **contract out of** the check-period rules, so a client-supplied
-draft can strip the 23-day cap; and the clock runs from המצאה, so the contract should also nominate
+Two traps: in the business and budgeted-body tiers the parties may agree on other check-period rules,
+though only where the engagement's special character requires it or the terms are not exceptionally
+unfair, so read a client-supplied draft for this; and the clock runs from המצאה, so the contract should also nominate
 one of the statutory delivery methods and an address.
 
 Drafting implication: the freelancer benefits from setting an explicit, shorter term (for
@@ -100,7 +124,8 @@ reserving the right to suspend work on non-payment.
 ### 2e. Applicability: the client must be an Israeli "עסק"
 
 The business tier keys off "עסק", defined in סעיף 2 as a מוסד כספי, עוסק מורשה, or עוסק פטור as
-defined in the VAT Law. A foreign entity, including the Delaware parent an Israeli startup often
+defined in the VAT Law, excluding a corporation at least half held by a local authority and a water and sewage
+company (both on the local-authority terms). A foreign entity that is not registered as an עוסק in Israel, including the Delaware parent an Israeli startup often
 contracts through, is none of those. For a foreign client the whole of this chapter is inapplicable:
 no default term, no interest regime, no non-derogation protection. Every payment safeguard must then
 be drafted from scratch.
@@ -116,7 +141,7 @@ state that invoices will carry an allocation number.
 
 In Israeli B2B practice a client is often legally required to **withhold tax at source** from
 payments to a supplier, unless the supplier provides a valid **אישור ניהול ספרים** and an
-**אישור פטור / שיעור מופחת מניכוי מס במקור**. A complete agreement therefore states that the
+**אישור פטור / שיעור מופחת מניכוי מס במקור**. An exemption removes the withholding; a reduced rate only lowers it. A complete agreement therefore states that the
 consideration is subject to lawful withholding, that the provider will furnish these certificates,
 and that absent valid certificates the client withholds at the statutory rate. Omitting this is a
 common, painful surprise: the first payment arrives net of withholding and the contract is silent.
@@ -137,10 +162,16 @@ their rights are safe because the contract is silent. Silence is contested groun
 parties want it, the allocation belongs in writing. Under סעיף 37 an assignment of copyright (or an
 exclusive licence) requires a written document in any event.
 
-Two contrasts:
+Four contrasts:
 
+- סעיף 36 provides that the **State** is the first owner of a work it commissioned, unless agreed
+  otherwise. With a State client, the freelancer keeps rights only if the contract says so.
 - סעיף 35 also provides that for a commissioned **portrait or photo of a family/private event**,
   the default owner is the **commissioner** (the opposite default).
+- סעיף 13 of the Designs Law, 2017 (חוק העיצובים) provides that the first owner of a commissioned **design** is the
+  **commissioner**, unless agreed otherwise. A design is the look of a product, and "product" includes packaging, a graphic
+  symbol and a screen display, but not a typeface or software. Under סעיף 7 of the Copyright Law such a design has no
+  copyright unless it is neither used nor intended for industrial production, so check which law applies before relying on סעיף 35.
 - סעיף 34 provides that for a work made by an **employee** in the course of employment, the
   **employer** owns it by default. This is why the contractor case is different: there is no
   automatic transfer to the client.
@@ -172,13 +203,13 @@ categories of modification** (which feeds directly into the סעיף 50 reasonab
 an explicit **attribution arrangement** stating whether and how the creator is credited.
 
 Drafting implication for the assignment itself: if the client is to own the deliverables, the
-agreement must **expressly assign** the economic rights in writing (commonly on full payment), carve
+agreement must **expressly assign** the economic rights in writing (commonly on full payment, or month by month in a retainer, which has no single full payment), carve
 out **third-party and open-source components** (which the freelancer can only license, not assign),
 and let the freelancer retain rights in pre-existing tools, know-how, and general methods.
 
 ## 3d. Inventions (חוק הפטנטים, התשכ"ז-1967)
 
-Copyright covers code and designs but not inventions. סעיף 132 vests a service invention
+Copyright does not cover inventions. סעיף 132 vests a service invention
 (אמצאת שירות) in the employer only where the inventor is an employee. A contractor's invention
 therefore stays with the contractor absent an express assignment. A complete agreement addresses
 inventions expressly, together with source-file delivery and an open-source component list.
@@ -186,9 +217,10 @@ inventions expressly, together with source-file delivery and an open-source comp
 ## 3a. Data protection: Amendment 13 to the Privacy Protection Law
 
 If the freelancer processes personal data on the client's behalf (a developer touching a user
-database, a marketer handling a CRM or mailing list), the Privacy Protection Law and its
-**Amendment 13 (in force August 2025)**, together with the information-security regulations, call
-for a data-processing clause: the freelancer acts as a holder/processor for the client only, takes
+database, a marketer handling a CRM or mailing list), include a data-processing clause. תקנה 15 of the
+information-security regulations requires the database owner to set such terms in its agreement with an
+outside provider given access to the database, but not where the provider is an individual (יחיד).
+**Amendment 13** to the Privacy Protection Law took effect on 14 August 2025. In the clause, the freelancer acts as a holder/processor for the client only, takes
 reasonable security measures, notifies the client of a security incident without delay, and returns
 or deletes the data at the end of the engagement.
 
@@ -206,8 +238,9 @@ That is precisely a freelancer service agreement. Its rules are **defaults**, no
 **סעיף 4: the client's self-help and unilateral price reduction.** Where the freelancer fails to cure
 a defect within a reasonable time after notice, the client may (1) fix it and demand reimbursement of
 reasonable costs, or (2) **deduct from the fee** the amount by which the defect reduced the work's
-value. For an urgent defect the client may skip notice entirely, and where the defect cannot be
-cured the deduction is available directly. This is a live, default-on client remedy: a startup
+value. For a defect too urgent to wait, the client may use route (1), repair and
+reimbursement, without prior notice. Where the defect cannot be cured, the deduction is available
+directly. This is a live, default-on client remedy: a startup
 client facing a production bug has a statutory route to withhold part of the fee without agreeing
 anything with the freelancer first.
 
@@ -238,15 +271,25 @@ duty to give notice and a cure opportunity for defects discovered later.
 - **עוסק פטור** (VAT-exempt dealer): allowed only while annual business turnover does not exceed
   **122,833 ₪ (2026)**. An עוסק פטור does not charge VAT and reports turnover once a year (by
   31 January for the prior year). Above the threshold the provider must register as **עוסק
-  מורשה**.
+  מורשה**. Some occupations must register as עוסק מורשה **whatever their turnover** (תקנה 13 לתקנות
+  מע"מ (רישום)), among them engineers, architects, technicians, translators, bookkeepers, and
+  management, organisational, or scientific consultants. The same regulation names providers of the
+  services in תקנה 6א of the VAT regulations (among them writing or editing, translation, lecturing, teaching and
+  training), for those services only. According to Kol Zchut, such a provider whose main income is not a
+  salary, pension or allowance, or who does not serve a business, non-profit or financial institution, registers by turnover. Check the provider's occupation first.
 - **מע"מ (VAT)**: the rate is **18%** for transactions whose tax-liability date is on or after
-  1 January 2025 (raised from 17%). An עוסק מורשה adds VAT against a חשבונית מס.
+  1 January 2025 (raised from 17%). An עוסק מורשה adds VAT against a חשבונית מס. A provider who stops qualifying as
+  פטור adds VAT to every payment on which VAT is due, even if the liability began before the registration.
+- **What starts the payment clock**: a written payment demand (חשבון), such as a חשבון עסקה. An עוסק פטור never issues
+  a tax invoice and gives a receipt only after payment.
 
 - **Foreign clients and the zero rate**: under סעיף 30 of חוק מס ערך מוסף a service supplied to a
   foreign resident may be **zero-rated**. It is not automatic. The benefit is denied where the
   subject of the engagement is that the service is in fact supplied, in addition to the foreign
-  resident, also to an Israeli resident in Israel, and a single Israeli beneficiary is enough to
-  defeat it. This bites often in practice: a developer contracting with a foreign parent while
+  resident, also to an Israeli resident in Israel, to a partnership mostly held by Israeli residents, or to a company treated as
+  Israeli-resident for income tax. The client itself must also be outside Israel with no business or activity in
+  Israel. The cited guide adds that a negligible, incidental
+  service to an Israeli resident is commonly accepted as not defeating it. This bites often in practice: a developer contracting with a foreign parent while
   serving the Israeli subsidiary's team is exactly the contested pattern. Flag it and send the user
   to a רואה חשבון; do not pick a rate for them.
 
@@ -257,7 +300,8 @@ liability.
 
 ## 5. Non-compete and restraint of trade: ע"ע 164/99 צ'ק פוינט נ' רדגארד
 
-A bare non-compete clause is generally **not enforceable** in Israel. The court enforces a
+This ruling concerned an employment contract; a court may treat a contract between businesses
+differently. A bare non-compete clause is generally **not enforceable** in Israel. The court enforces a
 restraint only where it protects a **legitimate interest**, chiefly a genuine **trade secret
 (סוד מסחרי)**, special employer-funded training, special consideration paid for the restriction,
 or good-faith/fiduciary duties, AND the restraint is reasonable in scope, duration, and
@@ -270,7 +314,7 @@ clause rather than a broad "do not compete" clause that a court will likely stri
 
 - A **liability cap** (for example, total liability limited to fees paid in the prior 12 months)
   with carve-outs for willful misconduct, IP infringement, and confidentiality breach is
-  standard and enforceable by contract freedom.
+  common. A court may still limit or cancel it, for example in a standard contract.
 - **Professional liability insurance (ביטוח אחריות מקצועית)** covers professional negligence,
   errors and omissions, breach of confidentiality, and document loss, including legal costs and
   client compensation. It is frequently a precondition for contracting with companies and public
