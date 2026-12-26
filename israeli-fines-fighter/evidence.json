@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-fines-fighter",
-  "generated_at": "2026-08-13T01:29:38.488122+00:00",
+  "generated_at": "2026-12-23T12:00:00+00:00",
   "claims": [
     {
       "claim_id": "appeal-windows-and-surcharge",
-      "claim": "An objection (hasagah / bakasha le-bitul) to the issuing authority must be filed within 30 days of service of the fine notice. An arar to the traffic tribunal must be filed within 90 days of service, or within 30 days of a decision rejecting the objection.",
+      "claim": "A hasagah must be filed within 30 days of service of the fine notice.",
       "source_url": "https://www.kolzchut.org.il/he/ערעור_על_דוח_תנועה_לתשלום_קנס",
       "raw_snippet": "יש להגיש את ההשגה בתוך 30 ימים מהיום שבו נמסרה הודעת הקנס (הדוח).",
       "fetched_at": "2026-08-09T00:00:00Z",
@@ -16,7 +16,7 @@
     },
     {
       "claim_id": "point-system-bands",
-      "claim": "Traffic Regulation 549 corrective measures: 12-22 points basic course + test; 24-34 advanced course + test; 36+ three-month suspension.",
+      "claim": "Traffic Regulation 549: a driver with 12 to 22 valid points must take a basic course and pass a test.",
       "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
       "raw_snippet": "נהג שלחובתו רשומות 12 עד 22 נקודות תקפות יחויב לקבל הדרכה בנהיגה נכונה בקורס בסיסי מטעם רשות הרישוי ולעמוד בהצלחה במבחן.",
       "fetched_at": "2026-08-13T00:38:42.604490+00:00",
@@ -27,7 +27,7 @@
     },
     {
       "claim_id": "online-tribunal-and-mafna",
-      "claim": "Since 8 February 2026 some offences can be challenged by an arar heard online by the traffic tribunal instead of a request to be tried; objections against police fine notices go through the National Driver Inquiries Center (Merkaz Pniyot Nehagim).",
+      "claim": "Since 8 February 2026 some offences can be challenged by an arar heard online by the traffic tribunal instead of a request to be tried.",
       "source_url": "https://www.kolzchut.org.il/he/ערעור_על_דוח_תנועה_לתשלום_קנס",
       "raw_snippet": "החל מ-08.02.2026 על חלק מהעבירות ניתן להגיש ערר ללא צורך בהגשת בקשה להישפט, והעניין יידון בפני בית דין לתעבורה באופן מקוון (במקום דיון בבית המשפט).",
       "fetched_at": "2026-08-09T00:00:00Z",
@@ -49,7 +49,7 @@
     },
     {
       "claim_id": "illustrative-fine-and-point-values",
-      "claim": "ערכי הנקודות בטבלה נלקחו מטבלת סמלי העבירות של משרד התחבורה: אור אדום 10 לפי תקנה 22(א), מהירות 21-30 עירוני 8 ומהירות 31-40 עירוני 10 לפי תקנה 54(א), טלפון ללא דיבורית 8 לפי תקנה 28(ב)(1)(א), נהג ללא חגורה 6 לפי 83א(ב), נוסע ללא חגורה 2 לפי 83ב(א), ועקיפה 4 עד 10 לפי סוג העבירה שבתקנה 47. סכומי הקנס הוסרו מהטבלה ולא הוחלפו במקור אחר, משום שהם נקבעים בצו של השר וצמודים למדד.",
+      "claim": "ערכי הנקודות בטבלה נלקחו מטבלת סמלי העבירות של משרד התחבורה: אור אדום 10 לפי תקנה 22(א), מהירות 21-30 עירוני 8 ומהירות 31-40 עירוני 10 לפי תקנה 54(א), טלפון ללא דיבורית 8 (לעבירה לפני 20.8.2026) לפי תקנה 28(ב)(1)(א), נהג ללא חגורה 6 לפי 83ב(א), ועקיפה 4 עד 10 לפי סוג העבירה שבתקנה 47. סכומי הקנס הוסרו מהטבלה ולא הוחלפו במקור אחר, משום שהם נקבעים בצו של השר.",
       "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=a2dd714b-e012-46e4-a996-6307f8b46fc5&q=%D7%90%D7%93%D7%95%D7%9D&limit=40",
       "raw_snippet": "\"תיאור עבירה\": \"נהיגה כשברמזור אור אדום",
       "fetched_at": "2026-08-17",
@@ -99,7 +99,7 @@
     },
     {
       "claim_id": "staged-application-stage2",
-      "claim": "Stage 2 of the administrative track (750-1,500 NIS and Regulation 54 speeding) begins at the end of six months from the commencement date.",
+      "claim": "Stage 2 of the administrative track (750-1,500 NIS and Regulation 54 speeding) begins at the end of six months from the commencement date. The Law gives the period, not a calendar date: 8 August 2026 is computed from 8 February 2026.",
       "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
       "raw_snippet": "לגבי הפרות תעבורה ששיעור הקנס שנקבע לגביהן בתוספת הראשונה הוא 750 עד 1,500 שקלים חדשים ולגבי הפרות תעבורה לפי תקנה 54 לתקנות התעבורה – בתום שישה חודשים מיום התחילה.",
       "fetched_at": "2026-08-13T00:32:54.658578+00:00",
@@ -171,7 +171,10 @@
       "fetched_at": "2026-08-13T00:32:54.658578+00:00",
       "appears_in": [
         "SKILL.md",
-        "SKILL_HE.md"
+        "SKILL_HE.md",
+        "references/appeal-grounds.md",
+        "references/fine-types.md",
+        "scripts/deadline-calculator.py"
       ]
     },
     {
@@ -288,7 +291,7 @@
     },
     {
       "claim_id": "points-549d-72-or-repeat",
-      "claim": "The nine-month suspension tier is triggered by 72+ valid points, or by 36+ again within six years of the offence that caused the 549(c) suspension, and renewal requires medical examination and the tests under regs 202-210.",
+      "claim": "The nine-month suspension tier is triggered by 72+ valid points, or by 36+ again within six years of the last offence that caused the 549(c) suspension, and renewal requires medical examination and the tests under regs 202-210.",
       "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
       "raw_snippet": "נהג שלחובתו רשומות 72 נקודות תקפות או יותר, או נהג שהוטלה עליו פסילה לפי תקנת משנה (ג), ורשומות לחובתו 36 נקודות תקפות או יותר בטרם חלפו שש שנים",
       "fetched_at": "2026-08-13T00:38:42.604490+00:00",
@@ -369,7 +372,7 @@
     },
     {
       "claim_id": "cpl-225a-camera-four-months",
-      "claim": "For camera-based traffic offences under Traffic Ordinance s.27A/27A1 the limit is four months from the offence (s.225A(a1)(1) CPL).",
+      "claim": "For camera-based traffic offences under Traffic Ordinance s.27A/27A1 the notice must be sent within four months of the offence (s.225A(a1)(1) CPL).",
       "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
       "raw_snippet": "ארבעה חודשים ממועד ביצוע העבירה",
       "fetched_at": "2026-08-13T00:57:20.915834+00:00",
@@ -434,7 +437,7 @@
     },
     {
       "claim_id": "cpl-229h2-deemed-conviction",
-      "claim": "Once the windows close without a request, the person is treated as convicted and sentenced to the fine in the notice (s.229(h2) CPL).",
+      "claim": "Once the windows close without a request, or after a cancellation request filed in time was refused and no request to be tried followed, the person is treated as convicted and sentenced to the fine in the notice (s.229(h2) CPL).",
       "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
       "raw_snippet": "יראו אותו, בתום המועדים הקבועים בסעיף קטן (א) להגשת בקשות אלה, כאילו הורשע בבית המשפט ונגזר עליו הקנס הנקוב בהודעת תשלום הקנס",
       "fetched_at": "2026-08-13T00:57:20.915834+00:00",
@@ -606,12 +609,10 @@
     },
     {
       "claim_id": "tlv-objection-form-covers-parking-and-natz",
-      "claim": "Tel Aviv's objection form covers both parking tickets and bus-lane (nat\"z) tickets; verified HTTP 200 on 2026-08-13.",
-      "source_url": "https://www5.tel-aviv.gov.il/TlvFormCollection/Parking/ObjectionReport/",
-      "raw_snippet": "בקשה לביטול דוח חניה או נתיב תחבורה ציבורית",
-      "fetched_at": "2026-08-13T01:29:06.019877+00:00",
-      "verified_via": "browser",
-      "verified_at": "2026-08-13T01:29:06.019877+00:00",
+      "claim": "Tel Aviv-Yafo municipality: the online inquiry covers both parking tickets and bus-lane (nat\"z) tickets.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "בקשות בנוגע לדוחות חניה או נת\"צ (לביטול, להסבה, להישפט)",
+      "fetched_at": "2026-12-24",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
@@ -619,16 +620,2324 @@
     },
     {
       "claim_id": "ref-mot-offence-code-table",
-      "claim": "טבלת סמלי העבירות של משרד התחבורה, מאגר data.gov.il, היא הרשימה המחייבת של סמלי עבירות תעבורה וכוללת עמודת ניקוד לכל סמל. היא המקור לערכי הנקודות שבטבלה בסקיל.",
+      "claim": "טבלת סמלי העבירות של משרד התחבורה, מאגר data.gov.il, היא רשימה של סמלי עבירות תעבורה וכוללת עמודת ניקוד לכל סמל. היא המקור לערכי הנקודות שבטבלה בסקיל.",
       "source_url": "https://data.gov.il/he/datasets/ministry_of_transport/tavlat-simlei-averot",
       "raw_snippet": "טבלת סמלי עבירות",
       "source_label": "data.gov.il dataset landing page",
-      "verified_via": "dataset resolved through the CKAN package_show API; 1,550 records available via datastore_search",
-      "verified_at": "2026-08-17",
-      "fetched_at": "2026-08-17",
+      "verified_via": "browser: dataset page opened 2026-12-24, title and heading read",
+      "verified_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-225a-4m-sent",
+      "claim": "s.225A(a1): camera offences: barred if the notice was not yet sent when the period passed.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "אם כתב האישום, ההזמנה או הודעת תשלום הקנס טרם נשלחו ועברה תקופה כמפורט להלן",
+      "fetched_at": "2026-12-23T00:12:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-mail15",
+      "claim": "s.5(a)(3): registered mail deemed served 15 days after dispatch.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "יראו את ההודעה כאילו הומצאה כדין אם חלפו 15 ימים מיום שנשלחה בדואר רשום",
+      "fetched_at": "2026-12-23T00:11:54Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cplr-44a",
+      "claim": "Criminal Procedure Regulations 44A: registered mail deemed served after 15 days.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "אם חלפו חמישה עשר ימים מיום שנשלחה בדואר רשום, זולת אם הוכיח הנמען שלא קיבל",
+      "fetched_at": "2026-12-23T00:12:07Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-30",
+      "claim": "s.229(a)(1): cancellation request within 30 days of service. (סעיף 229)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "הגיש לתובע, תוך שלושים ימים מיום ההמצאה, בקשה לביטול",
+      "fetched_at": "2026-12-23T00:12:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "center-demand",
+      "claim": "Fines Center Law s.5(a): no collection steps before a payment demand is sent.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%9C%D7%92%D7%91%D7%99%D7%99%D7%AA_%D7%A7%D7%A0%D7%A1%D7%95%D7%AA%2C_%D7%90%D7%92%D7%A8%D7%95%D7%AA_%D7%95%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA",
+      "raw_snippet": "לא יינקטו הליכים לגביית החוב לפי חוק זה בטרם תישלח לחייב דרישה לתשלום החוב",
+      "fetched_at": "2026-12-23T00:13:24Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "center-tax",
+      "claim": "Fines Center Law s.3(b): collection under the Tax Collection Ordinance.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%9C%D7%92%D7%91%D7%99%D7%99%D7%AA_%D7%A7%D7%A0%D7%A1%D7%95%D7%AA%2C_%D7%90%D7%92%D7%A8%D7%95%D7%AA_%D7%95%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA",
+      "raw_snippet": "בהתאם להוראות פקודת המסים (גביה)",
+      "fetched_at": "2026-12-23T00:13:24Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-levels",
+      "claim": "First Schedule levels: 100, 250, 500, 750, 1,000 or 1,500 NIS (100 ₪, 250 ₪, 500 ₪, 750 ₪, 1,000 ₪, 1,500 ₪).",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "100, 250, 500, 750, 1,000 או 1,500 שקלים חדשים",
+      "fetched_at": "2026-12-23T00:11:54Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-red1500",
+      "claim": "First Schedule: disobeying a traffic light, 1,500 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אי־ציות נוהג רכב לרמזור למעט אי־ציות לכיוון הנסיעה ברמזור",
+      "fetched_at": "2026-12-23T00:11:54Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-parking250",
+      "claim": "First Schedule: Regulation 72(a) sub-items for bicycle lane, junction, vehicle entrance, crossing and double parking, 250 NIS; other parking items in the same block 100, 250, 500 and 1,000 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "72(א)(2), (3), (4), (6) ו־(10)",
+      "fetched_at": "2026-12-23T00:11:54Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-overtake",
+      "claim": "First Schedule: overtaking in a junction, Regulation 47(e)(4), 500 NIS; not completing before a junction 250 NIS; 47(a) and 47(e)(2) 250; 47(e)(3) and 47(g) 500; 47(h) 750.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אי־השלמת עקיפה לפני צומת",
+      "fetched_at": "2026-12-23T00:11:54Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-stop4",
+      "claim": "Sixth Schedule: stop sign, failure to stop only, 4 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "אי ציות לתמרור ב–37 – אי עצירה בלבד",
+      "fetched_at": "2026-12-23T00:12:04Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-belt4",
+      "claim": "Sixth Schedule: passenger not wearing a seatbelt, 4 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "נוסע שאינו חגור בחגורת בטיחות",
+      "fetched_at": "2026-12-23T00:12:04Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-over4",
+      "claim": "Sixth Schedule: Regulation 47(a) and 47(e)(2), 4 points; sign A-30.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "עקיפה שלא מצד שמאל או עקיפה או סטיה אחרי תמרור א–30",
+      "fetched_at": "2026-12-23T00:12:04Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-over6",
+      "claim": "Sixth Schedule: Regulation 47(e)(3) and (4), 6 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "עקיפות – לפני מעבר חציה, בצומת או אי השלמת עקיפה לפני צומת",
+      "fetched_at": "2026-12-23T00:12:04Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-over6h",
+      "claim": "Sixth Schedule: Regulation 47(h), over 4,000 kg, 6 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "רכב מעל 4,000 ק״ג, העוקף שלא כדין רכב עוקף",
+      "fetched_at": "2026-12-23T00:12:04Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-over8",
+      "claim": "Sixth Schedule: Regulation 47(e)(1) and (g), 8 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "עקיפה כשהראות לקויה לפני צומת",
+      "fetched_at": "2026-12-23T00:12:04Z",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "courts-55a-local-affairs",
+      "claim": "Courts Law s.55(a): the local-affairs court hears offences under the Municipalities Ordinance, the Local Councils Ordinance and bylaws made under them. (סעיף 55)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+      "raw_snippet": "בית משפט לענינים מקומיים ידון בעבירות לפי פקודת העיריות, פקודת המועצות המקומיות",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229A-local-affairs-fines",
+      "claim": "Criminal Procedure Law s.229A: a fine for a fine offence imposed by a local-authority inspector, or by the local-affairs court, is paid to the local authority.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "שהטיל מפקח שהוא עובד רשות מקומית או שהוטל בבית משפט לעניינים מקומיים",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "fines-order-parking-1000",
+      "claim": "Traffic Order (Fine Offences): Regulation 72(a)(16), stopping or parking in a disabled bay, 1,000 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "72(א)(16) 1,000",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-9b-payment-final",
+      "claim": "s.9(b): payment makes the decision to impose a fine final. (סעיף 9)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "רואים את ההחלטה להטיל קנס בעניינו כהחלטה סופית להטיל קנס",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-6b2-four-months",
+      "claim": "s.6(b)(2): camera violations, the driver may be served within 1 year of the violation or 4 months of the proof, the later, capped at 2 years. (סעיף 6)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אם לא עברו ארבעה חודשים מהמועד שבו הוכיח בעל הרכב כי לא חלה עליו אחריות כאמור",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-6a-one-year",
+      "claim": "s.6(a): 1 year from the violation, tested by sending. (סעיף 6)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אם עברה שנה מיום ביצוע ההפרה וטרם נשלחה בשלה הודעה כאמור",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-22b-fixed-rate",
+      "claim": "s.22(b): the tribunal may not change the fine rate in the First Schedule. (סעיף 22)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "בית דין לתעבורה אינו רשאי לשנות את שיעור הקנס הקבוע בתוספת הראשונה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-230-floor",
+      "claim": "s.230: on conviction the fine is not below the notice amount unless special circumstances exist.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "לא יפחת הקנס מהסכום הנקוב בהודעת תשלום הקנס, אלא אם כן ראה בית המשפט נסיבות מיוחדות",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-10-limitation",
+      "claim": "s.10: limitation of penalties. (סעיף 10)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "עונש שהוטל לא יתחילו בביצועו, ואם נפסק ביצועו לא ימשיכו בו",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "center-5c-waiver",
+      "claim": "Fines Center Law s.5C: waiver of interest and late additions. (סעיף 5ג)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%9C%D7%92%D7%91%D7%99%D7%99%D7%AA_%D7%A7%D7%A0%D7%A1%D7%95%D7%AA%2C_%D7%90%D7%92%D7%A8%D7%95%D7%AA_%D7%95%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA",
+      "raw_snippet": "מנהל המרכז רשאי לפטור חייב, על פי בקשתו, מתשלום, ריבית ותוספת פיגורים",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-no-uturn-sign-6",
+      "claim": "Sixth Schedule: disobeying signs 428 to 431, 6 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "פניות אסורות לפי תמרורים 428 עד 431",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "pts-uturn-aggravated-8",
+      "claim": "Sixth Schedule: dangerous U-turn in aggravated circumstances, 8 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "פניית פרסה תוך סיכון עוברי דרך בנסיבות מחמירות",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "fees-criminal-appeal-exempt",
+      "claim": "Court Fees Regulations 20(8): a criminal appeal is exempt from a fee, except a private complaint.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98_%28%D7%90%D7%92%D7%A8%D7%95%D7%AA%29",
+      "raw_snippet": "ערעור פלילי ובקשה לדיון נוסף בענין פלילי, למעט פתיחת הליך של קובלנה פרטית",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-first-schedule-ordinance-parking",
+      "claim": "Administrative Traffic Violations Law, First Schedule, heading of item 1 (Traffic Ordinance violations): parking violations are excluded unless enforced by a police officer or a s.29 appointee.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "הפרות לפי פקודת התעבורה, למעט של הוראות המנויות בפסקאות (1) עד (3) להגדרה ”הפרת חניה“ שבסעיף 3(ה) לחוק, ובלבד שאינן נאכפות על ידי מפקח שהוא שוטר או שהוסמך לפי סעיף 29 לחוק",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-first-schedule-regulations-parking",
+      "claim": "Administrative Traffic Violations Law, First Schedule, heading of item 2 (Traffic Regulations violations): the same parking exclusion.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "הפרות לפי תקנות התעבורה, למעט של הוראות המנויות בפסקאות (1) עד (3) להגדרה ”הפרת חניה“ שבסעיף 3(ה) לחוק, ובלבד שאינן נאכפות על ידי מפקח שהוא שוטר או שהוסמך לפי סעיף 29 לחוק",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cplr-42a-filing-address",
+      "claim": "Criminal Procedure Regulations 42(a): a request to be tried is served at the address on the notice form.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "והיא תומצא לפי המען הרשום בטופס, תוך התקופה הקבועה בהודעה לתשלום הקנס",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/letter-templates.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-request-to-be-tried-filing",
+      "claim": "Tel Aviv-Yafo municipality: requests about parking tickets, including a request to be tried, are filed by online form or through the contact routes on the ticket.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "יש להגיש באמצעות פנייה מקוונת או בהתאם לדרכי ההתקשרות המופיעות על גבי הדוח",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-request-forwarded-to-local-affairs-court",
+      "claim": "Tel Aviv-Yafo municipality: a request to be tried over a parking ticket is passed on to the local-affairs court.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "הבקשה תועבר לבית המשפט לעניינים מקומיים בתל אביב-יפו",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "center-1-excludes-municipal",
+      "claim": "Fines Center Law s.1: debts payable to a local authority are excluded, subject to a temporary provision.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%9C%D7%92%D7%91%D7%99%D7%99%D7%AA_%D7%A7%D7%A0%D7%A1%D7%95%D7%AA%2C_%D7%90%D7%92%D7%A8%D7%95%D7%AA_%D7%95%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA",
+      "raw_snippet": "ולמעט חוב המשולם לרשות מקומית",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "interp-10c-rest-day",
+      "claim": "Interpretation Law s.10(c): statutory days of rest, recess or shabbaton count in a period unless they are its last days. This covers holidays that are statutory rest days, not only Saturday. (סעיף 10)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%A9%D7%A0%D7%95%D7%AA",
+      "raw_snippet": "במנין ימי תקופה יבואו גם ימי מנוחה, פגרה או שבתון שעל פי חיקוק, זולת אם הם הימים האחרונים שבתקופה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "interp-10a-day-count",
+      "claim": "Interpretation Law s.10(a): a period of days counted from a given day does not include that day, so day 30 and day 90 are still inside the window. (סעיף 10)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%A9%D7%A0%D7%95%D7%AA",
+      "raw_snippet": "מקום שנקבעה תקופה קצובה במספר ימים או שבועות מיום פלוני, אותו יום לא יבוא במנין",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "adm-9c-refund",
+      "claim": "s.9(c): a fine cancelled after payment is refunded. (סעיף 9)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "יוחזר למפר סכום הקנס ששולם",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-10-chet-3-years",
+      "claim": "s.10(a)(3): 3 years for a chet. (סעיף 10)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "בחטא – שלוש שנים",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-10-avon-10-years",
+      "claim": "s.10(a)(2): 10 years for an avon. (סעיף 10)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "בעוון – עשר שנים",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229a1-other-driver-90",
+      "claim": "s.229(a)(1): a cancellation request on the ground that someone else drove, stopped or parked may be filed within 90 days of service. (סעיף 229)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "אם הגיש לתובע את הבקשה לביטול בתוך תשעים ימים מיום ההמצאה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "cpl-229a-after-refusal-30",
+      "claim": "s.229(a), closing paragraph: after a cancellation request, a request to be tried only within 30 days of service of the decision. (סעיף 229)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "אלא תוך שלושים ימים מיום המצאת ההודעה על החלטת התובע בענין הביטול",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "cplr-41b-new-notice",
+      "claim": "Criminal Procedure Regulations 41(b): if a ticket left on the vehicle was not paid and no trial was requested in time, a new notice is served on the registered owner.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "תומצא לבעל הרכב הרשום ברשות הרישוי הודעת תשלום קנס חדשה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-8b-late-hasagah",
+      "claim": "s.8(b): a late hasagah may be heard if reasons beyond the person's control prevented filing and it was filed as soon as the obstacle was removed. (סעיף 8)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "והיא הוגשה מייד לאחר שהוסרה המניעה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-8c-payment-after-refusal",
+      "claim": "s.8(c): when a hasagah is refused, payment is due 30 days from the decision. (סעיף 8)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "והמועד לתשלום הקנס יהיה 30 ימים מיום שניתנה החלטה לדחות את ההשגה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "adm-19c-extension",
+      "claim": "s.19(c): the tribunal may extend the arar deadline for special reasons. (סעיף 19)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "בית דין לתעבורה רשאי להאריך את המועדים האמורים בסעיף קטן (ב), מטעמים מיוחדים שיירשמו",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "trib-4a-extension-request",
+      "claim": "Traffic tribunal regulations 4(a): an extension request is filed without delay, in writing and with an affidavit.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "יגיש בלא דיחוי לבית הדין בקשה בכתב בצירוף תצהיר על כך",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-sign304-0",
+      "claim": "Ministry of Transport offence-code table: code 7376, disobeying sign 304 (portable stop sign), 0 points.",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=a2dd714b-e012-46e4-a996-6307f8b46fc5&q=7376&limit=5",
+      "raw_snippet": "אי ציות לתמרור 304 (עצור! תמרור נייד)",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "fines-order-817-100",
+      "claim": "Traffic Order (Fine Offences): disobeying sign 817 (paid parking place), 100 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "אי ציות לתמרור 817",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-part7-points",
+      "claim": "Traffic Regulations: the points system is Part 7 (חלק ז').",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "שיטת הניקוד בעבירות ובהפרות תעבורה",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "metadata.json",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-544b-final-decision-points",
+      "claim": "Regulation 544(b): on a final administrative decision the driver is charged the points set for the violation.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "התקבלה החלטה סופית לגבי נהג",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-driver-unbelted-passenger-2",
+      "claim": "Sixth Schedule: driving a vehicle with an unbelted passenger, 2 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "נהיגה ברכב שבו נוסע לא חגור",
+      "fetched_at": "2026-12-23",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "kz-arar-after-payment",
+      "claim": "Kol Zchut: an arar can be filed with the traffic tribunal even if the fine was paid, provided the time for filing it has not passed.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A8%D7%A2%D7%95%D7%A8_%D7%A2%D7%9C_%D7%93%D7%95%D7%97_%D7%AA%D7%A0%D7%95%D7%A2%D7%94_%D7%9C%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A7%D7%A0%D7%A1",
+      "raw_snippet": "ניתן להגיש ערר לבית הדין לתעבורה גם אם הקנס כבר שולם, בתנאי שלא חלף הזמן להגשת הערר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-child-under-8-reg-83a",
+      "claim": "Sixth Schedule, 8 points: driving a child not strapped in the required safety or booster seat (reg. 83A, children under 8).",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "הסעת ילד שאינו רתום במושב בטיחות או במושב מגביה, לפי העניין",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "fine-child-3-to-8",
+      "claim": "Administrative Law First Schedule item 139: child aged 3 to under 8, 750 NIS (item 138: under 3, 1,000).",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אם הנוסע הוא ילד שמלאו לו שלוש שנים וטרם מלאו לו שמונה שנים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "fine-child-8-to-14",
+      "claim": "Administrative Law First Schedule item 141: unbelted child aged 8 to under 14, 500 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אם הנוסע הוא ילד שמלאו לו שמונה שנים וטרם מלאו לו ארבע עשרה שנים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-544b-points-charged",
+      "claim": "תקנה 544(ב): בהחלטה סופית לגבי הפרה שבתוספת השישית הנהג מחויב בנקודות שנקבעו לה. Regulation 544(b): on a final decision the driver is charged the points set for the violation.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "התקבלה החלטה סופית לגבי נהג בשל הפרה מן ההפרות המפורטות בתוספת השישית, יחויב בנקודות כמספר שנקבע בה לצד אותה הפרה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nech-2a-conditions",
+      "claim": "Disabled Parking Law s.2(a) (סעיף 2): a disabled person may park the car carrying their permit where parking is not allowed, if all four conditions hold.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "נכה רשאי להחנות את רכבו הנושא תג נכה (להלן – הרכב), במקום שאין החניה מותרת בו אם התקיימו כל אלה:",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "nech-2a1-bay",
+      "claim": "Disabled Parking Law s.2(a)(1), condition 1: no regulated disabled bay nearby, or it was taken.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "בסמוך למקום האמור, אין מקום חניה מוסדר לנכים או שהוא לא היה פנוי בזמן החניה;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nech-2a2-other-spot",
+      "claim": "Disabled Parking Law s.2(a)(2), condition 2: no other permitted spot nearby, or it was taken.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "בסמוך למקום האמור לא מצוי מקום אחר שהחניה בו מותרת או שהוא לא היה פנוי בזמן החניה;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nech-2a3-no-danger",
+      "claim": "Disabled Parking Law s.2(a)(3), condition 3: no danger to road users and free passage for pedestrians, strollers and wheelchairs.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "החניה נעשית באופן שאין בה סיכון לעוברי דרך ואין היא מונעת מעבר חופשי להולכי רגל, לעגלות ילדים או לעגלות נכים;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nech-2a4-no-disruption",
+      "claim": "Disabled Parking Law s.2(a)(4), condition 4: no real disruption to traffic.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "החניה אינה גורמת להפרעה ממשית לתנועה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nech-2b-companion",
+      "claim": "Disabled Parking Law s.2(b): also applies to a person accompanying the disabled person who drives for them.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "הוראות סעיף קטן (א) יחולו גם על אדם המתלווה אל הנכה והנוהג עבורו ברכב.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "nech-3-junction-12m",
+      "claim": "Disabled Parking Law s.3(1) (סעיף 3): the permission does not apply in a junction or within 12 m of it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "בתוך צומת או בתחום שנים־עשר מטרים ממנו, פרט לקטע שסימנה רשות תימרור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "nech-3-crossing-12m",
+      "claim": "Disabled Parking Law s.3(3): the permission does not apply in a crossing or 12 m before it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "בתוך מעבר חציה או בתחום שנים־עשר מטרים לפניו;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "nech-3a-photo",
+      "claim": "Disabled Parking Law s.3A(a) (סעיף 3א): a fine notice to a car with a permit requires a photo of one of the listed circumstances, and the notice must say the car was photographed and that the owner will get the photo.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "ועל גבי הודעת תשלום הקנס צוין כי הרכב צולם וכי הצילום יומצא לבעל הרכב",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "nech-3a-c-police",
+      "claim": "Disabled Parking Law s.3A(c): the photo rule does not apply to a notice served by a police officer.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "לא יחולו על הודעת תשלום קנס שהומצאה בידי שוטר.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "sign-818-red-white-curb",
+      "claim": "Sign 818, a curb painted red and white: any stopping or parking on the road beside it is prohibited, unless needed to comply with the law.",
+      "source_url": "https://www.gov.il/BlobFolder/policy/2020_tamrur_0/he/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA%20%D7%95%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%9C%D7%94%D7%A6%D7%91%D7%AA%20%D7%AA%D7%9E%D7%A8%D7%95%D7%A8%D7%99%D7%9D%202024.pdf",
+      "raw_snippet": "אבני שפה צבועות אדום-לבן",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-22a-unlawful-sign-defence",
+      "claim": "תקנה 22(א), Regulation 22(a): a good defence if the accused proves the sign was placed, marked or set unlawfully.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "תהיה הגנה טובה לנאשם אם יוכיח שהתמרור הוצב, סומן או נקבע שלא כדין.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-no-stopping-places",
+      "claim": "תקנה 72(א), Regulation 72(a): places where stopping and parking are prohibited unless a sign says otherwise.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "לא יעצור אדם רכב, לא יעמידנו, לא יחנהו ולא ישאירנו עומד, כולו או חלק ממנו, באחד המקומות המנויים להלן",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-junction-12m",
+      "claim": "Regulation 72(a)(3): in a junction or within 12 m of it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "בתוך צומת או בתחום שנים עשר מטר ממנו, פרט לקטע שסימנה רשות תימרור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-crossing-12m",
+      "claim": "Regulation 72(a)(6): in a crossing or 12 m before it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "בתוך מעבר חציה או בתחום שנים עשר מטר לפניו;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-76a-sign-permits",
+      "claim": "תקנה 76(א), Regulation 76(a): stopping or parking is allowed where a sign permits it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "מותר לעצור, להעמיד או להחנות רכב בכל מקום שיש בו תמרור המתיר עצירה, עמידה או חניה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-3b-company-x4",
+      "claim": "Administrative Traffic Violations Law s.3(b)(1) (סעיף 3): non-parking violation in a vehicle registered to a company, the fine is four times the amount.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "יהיה שיעור הקנס בשל הפרת התעבורה גבוה פי ארבעה משיעור הקנס בשל אותה הפרה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "ord-30c-company-x4",
+      "claim": "Traffic Ordinance s.30(c) (סעיף 30): the same four-times rule on the criminal track, except parking offences.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יהא שיעור הקנס בשל עבירת הקנס גבוה פי ארבעה מן השיעור שנקבע לאותה עבירה בצו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-3c-doubling",
+      "claim": "Administrative Traffic Violations Law s.3(c)(1): a non-parking fine of 500 NIS or more is doubled after three earlier qualifying violations in three consecutive years.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "וקדמו לה שלוש הפרות תעבורה או עבירות תעבורה, למעט הפרות חניה או עבירות חניה, בשלוש שנים רצופות",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-3c2-rental-excluded",
+      "claim": "Administrative Traffic Violations Law s.3(c)(2): the doubling does not apply to car-rental companies.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "הוראות סעיף קטן זה לא יחולו על חברה שפעילותה העסקית העיקרית היא השכרת רכב",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-20a-online-system",
+      "claim": "Administrative Traffic Violations Law s.20(a) (סעיף 20): arar proceedings, including filing, are run through an online system.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ינהל את הליכי הערר, לרבות הגשת כתבי בי־דין ומסמכים נוספים וצפייה בהחלטות ובמועדי דיון, באמצעות מערכת מקוונת",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "trib-2a-online-filing",
+      "claim": "Traffic tribunal regulations 2(a): an arar is opened by filing in the online system.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "ערר ייפתח בהגשת כתב ערר לבית הדין באמצעות המערכת המקוונת לפי תקנה 23.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "trib-2d-documents-affidavit",
+      "claim": "Traffic tribunal regulations 2(d): facts are verified by attached documents or an affidavit.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "עובדות בכתב הערר יאומתו במסמכים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "trib-3a-copy-of-decision",
+      "claim": "Traffic tribunal regulations 3(a): a copy of the decision is attached.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "לכתב הערר יצורף העתק צילומי של ההחלטה נושא הערר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-22c-spread",
+      "claim": "Administrative Traffic Violations Law s.22(c): the tribunal may spread the payment.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "רשאי, ביוזמתו או לבקשת העורר, לפרוס את תשלום הקנס.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229h1-refund",
+      "claim": "Criminal Procedure Law s.229(h1): if a fine notice is cancelled after payment, the sum is refunded.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "בוטלה הודעת תשלום קנס לאחר שהקנס שולם, יוחזר סכום הקנס ששולם.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-5a-digital-service",
+      "claim": "Administrative Traffic Violations Law s.5(a)(2): service can be to the digital address registered in the Population Registry.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "למען הדיגיטלי של האדם כהגדרתו בחוק מרשם האוכלוסין",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "regs-83a-exclusions",
+      "claim": "Regulation 83A(b): the child-seat duty does not cover a bus other than a private minibus, a taxi or a motorcycle.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "למעט אוטובוס שאינו אוטובוס זעיר פרטי, מונית ואופנוע",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-reg124-stays-criminal",
+      "claim": "Tel Aviv-Yafo municipality: tickets under Traffic Ordinance s.2(a) or Traffic Regulation 124 (תקנה 124) are not on the administrative track.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "(למעט דוחות שנערכו בגין עבירות לפי סעיף 2(א) לפקודת התעבורה או לפי תקנה 124 לתקנות התעבורה).",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "fines-order-sign-818-250",
+      "claim": "Traffic Order (Fine Offences): disobeying sign 818 outside an increased-fine zone, 250 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "אי ציות לתמרורים 432, 433 ו־435, 507, 511 עד 513, 815, 818 ו־820, למעט באזור קנס מוגדל",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "ord-27b-proof-of-driver",
+      "claim": "Traffic Ordinance s.27B(a) (סעיף 27ב): the owner is treated as the driver unless they prove who drove or parked, or to whom they handed possession.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "זולת אם הוכיח מי נהג ברכב, העמידו או החנהו כאמור או אם הוכיח למי מסר את החזקה ברכב",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "points-549f-no-repeat",
+      "claim": "Regulation 549(f): the same measure is not imposed twice for the same points, except a theory test.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "נקודות שבשלהן הוטל אמצעי תיקון מסוים, לא יוטל בשלהן אותו אמצעי תיקון פעם נוספת, למעט מבחן עיוני בנהיגה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-225a-two-years-driver",
+      "claim": "s.225A(a) CPL: once the owner proved non-liability, the driver can be served up to two years from the offence.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "למי שנהג ברכב אם לא עברו שנתיים מיום ביצוע העבירה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-6a-two-years-driver",
+      "claim": "Administrative Traffic Violations Law s.6(a): the driver can be served up to two years from the violation.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ניתן להמציא הודעה על החלטה להטיל קנס בשל ההפרה למי שנהג ברכב, אם לא עברו שנתיים מיום ביצועה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-over10",
+      "claim": "Sixth Schedule: Regulation 47(d) and 47(e)(5), overtaking when the road is not clear or on a solid line, 10 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "עקיפת רכב כשהדרך לא פנויה או על קו הפרדה רצוף",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-speed8-urban",
+      "claim": "Sixth Schedule: 21-30 km/h over the limit on an urban road, 8 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "מהירות מעל 20 קמ״ש עד 30 קמ״ש מעל למותר בדרך עירונית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-speed10-urban",
+      "claim": "Sixth Schedule: more than 30 km/h over the limit on an urban road, 10 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "מהירות מעל 30 קמ״ש מעל למותר בדרך עירונית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pts-red10",
+      "claim": "Sixth Schedule: driving through a red light, 10 points.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "נסיעה ברמזור באור אדום בניגוד לרמזור ה–1",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229a2-request-90-days",
+      "claim": "s.229(a)(2) CPL: a request to be tried is filed within 90 days of service. (סעיף 229)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "הודיע, תוך תשעים ימים מיום ההמצאה, בדרך שנקבעה בתקנות, שיש ברצונו להישפט על העבירה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-transfer-deadline",
+      "claim": "Tel Aviv-Yafo: a parking or bus-lane (nat\"z) ticket can be transferred to the driver within 90 days of receipt and no later than the last payment date on the ticket.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "בקשה להסבת דוח על שם הנהג ניתן להגיש בתוך 90 ימים מיום קבלת הדוח, ולא יאוחר מהתאריך אחרון לתשלום המצוין בדוח.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "jerusalem-transfer-deadline",
+      "claim": "Jerusalem: a parking ticket can be transferred to the driver within 90 days of receipt and no later than the last payment date on the ticket.",
+      "source_url": "https://jeronlineforms.jerusalem.muni.il/Parking?rqstType=2",
+      "raw_snippet": "בקשה להסבה ניתן להגיש תוך 90 ימים מיום קבלת הדוח ולא יאוחר מהתאריך האחרון לתשלום, המצוין בדוח",
+      "fetched_at": "2026-12-24",
+      "verified_via": "browser",
+      "verified_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "haifa-parking-page",
+      "claim": "Haifa municipality: the parking page is the route for contesting a parking ticket.",
+      "source_url": "https://www.haifa.muni.il/operation/parking/",
+      "raw_snippet": "כיצד ניתן לערער על דוח חניה שקיבלתי?",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229d-refused-as-not-filed",
+      "claim": "s.229(d) CPL: when a cancellation request is refused, the late-payment additions apply as if it had not been filed. (סעיף 229)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "ואולם הוראות סעיף קטן (ב) יחולו כאילו לא הוגשה הבקשה לביטול לתובע",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "cpl-229b-unpaid-and-no-request",
+      "claim": "s.229(b) CPL: the additions apply when the fine was not paid on time and no request to be tried was made. (סעיף 229)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "לא שילם אדם את הקנס במועד ולא הודיע שיש ברצונו להישפט על העבירה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "penal-67a-30-percent",
+      "claim": "Penal Law s.67(a): the late-payment addition is a single 30% of the unpaid fine. (סעיף 67)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+      "raw_snippet": "תיווסף עליו תוספת פיגור בשיעור 30 אחוזים מן הקנס או מחלקו שלא שולם",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "penal-239-false-affidavit",
+      "claim": "Penal Law s.239: knowingly making a false affidavit is an offence. (סעיף 239)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+      "raw_snippet": "מי שביודעין מוסר תצהיר שקר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-199-appeal-45-days",
+      "claim": "s.199 CPL: an appeal of a verdict is filed within 45 days. (סעיף 199)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "התקופה להגשת הערעור היא ארבעים וחמישה ימים מיום מתן פסק הדין",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-228c-aggravated-summons",
+      "claim": "s.228(c) CPL: in aggravated circumstances a summons is given, not a fine notice.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "לא ימסור הודעת תשלום קנס אלא הזמנה למשפט",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "cplr-42b-receipt",
+      "claim": "Criminal Procedure Regulations 42(b): the registered-mail receipt is evidence of the sending date.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "בדואר רשום תהיה ראיה לתאריך המשלוח",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/letter-templates.md"
+      ]
+    },
+    {
+      "claim_id": "cplr-42a-stub",
+      "claim": "Criminal Procedure Regulations 42(a) (תקנה 42): a request to be tried is made on the stub of the notice form.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "הודעה על בקשה להישפט לפי סעיף 229(א) לחוק, תהיה על גבי הספח שבטופס 8א",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/letter-templates.md"
+      ]
+    },
+    {
+      "claim_id": "adm-1-accident-excluded",
+      "claim": "Administrative Traffic Violations Law s.1: a violation that caused an accident with injury or property damage is not on the administrative track.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "נגרמה תאונת דרכים שבה נפגע אדם או ניזוק רכוש",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "order-2-accident-excluded",
+      "claim": "Traffic Order (Fine Offences) s.2: an offence that caused an accident with injury or property damage is not a fine offence.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "נגרמה תאונת דרכים שבה נפגע אדם או ניזוק רכוש",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-2d-indictment",
+      "claim": "Administrative Traffic Violations Law s.2(d): a prosecutor may indict as long as no notice imposing a fine was served.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ובלבד שטרם הומצאה למפר הודעה על החלטה להטיל קנס",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-4b-photo",
+      "claim": "Administrative Traffic Violations Law s.4(b): the inspector attaches the photo or says how to get it. (סעיף 4)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ואם לא ניתן לצרפו להודעה – יפרט את הדרכים לקבלת צילום כאמור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-36-inspect-file",
+      "claim": "Administrative Traffic Violations Law s.36(a): the recipient may view and copy the file, on a request within two years of service. (סעיף 36)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ובלבד שבקשת המפר לעיין בחומר כאמור תוגש בתוך שנתיים מיום שהומצאה לו ההודעה כאמור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-8c-late-decision",
+      "claim": "Administrative Traffic Violations Law s.8(c): a late decision on a hasagah does not cancel the fine. (סעיף 8)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "חלפה התקופה האמורה ולא התקבלה החלטה בהשגה, אין בכך כדי לבטל את ההחלטה להטיל קנס",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-22a-powers",
+      "claim": "Administrative Traffic Violations Law s.22(a): the tribunal may confirm, change or cancel the decision, or return the matter. (סעיף 22)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "לאשר את ההחלטה להטיל קנס, לשנותה, לבטלה ולקבל החלטה אחרת במקומה או להחזיר את העניין עם הוראות",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-22b-other-violation",
+      "claim": "Administrative Traffic Violations Law s.22(b): the tribunal may change the violation attributed to the person. (סעיף 22)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אך הוא רשאי לשנות את הפרת התעבורה המיוחסת למפר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-24a-appeal-court",
+      "claim": "Administrative Traffic Violations Law s.24(a): a final tribunal decision is appealed to the traffic magistrates court. (סעיף 24)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "על החלטה סופית של בית דין לתעבורה בערר ניתן לערער לבית משפט שלום לענייני תעבורה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-24d-no-stay",
+      "claim": "Administrative Traffic Violations Law s.24(d): an appeal does not postpone payment unless the court orders it. (סעיף 24)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "אין בהגשת ערעור לפי סעיף זה כדי לעכב את תשלום הקנס בשל הפרת תעבורה, אלא אם כן בית המשפט הורה על כך",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "appeal-reg-4a-60-days",
+      "claim": "Appeal regulations 4(a) (תקנה 4): 60 days to appeal a final tribunal decision.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_%28%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F_%D7%91%D7%A2%D7%A8%D7%A2%D7%95%D7%A8%29",
+      "raw_snippet": "המועד להגשת ערעור על החלטה סופית של בית הדין כמשמעותה בסעיף 24(א) לחוק הוא שישים ימים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "appeal-reg-4b-30-days",
+      "claim": "Appeal regulations 4(b) (תקנה 4): 30 days to ask for leave to appeal another decision.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_%28%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F_%D7%91%D7%A2%D7%A8%D7%A2%D7%95%D7%A8%29",
+      "raw_snippet": "המועד להגשת בקשת רשות ערעור על החלטה אחרת של בית הדין הוא שלושים ימים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "govil-appeal-municipal-court",
+      "claim": "gov.il: an appeal on a fine by a municipal inspector goes to the local-affairs court of the area.",
+      "source_url": "https://www.gov.il/he/service/request-appeal-decision-traffic-court",
+      "raw_snippet": "לבית משפט לעניינים מקומיים שבאזור שיפוטו מצויה הרשות המקומית הנוגעת בדבר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "govil-appeal-free",
+      "claim": "gov.il lists the appeal service as free of charge.",
+      "source_url": "https://www.gov.il/he/service/request-appeal-decision-traffic-court",
+      "raw_snippet": "השירות ניתן ללא תשלום",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "trib-30-summer-recess",
+      "claim": "Traffic tribunal regulations 30 (תקנה 30): summer recess from 21 July to 5 September.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "תקופת פגרת קיץ מיום 21 ביולי ועד יום 5 בספטמבר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "trib-32-recess-not-counted",
+      "claim": "Traffic tribunal regulations 32 (תקנה 32): summer recess days are not counted for the deadlines under the Law unless the tribunal orders otherwise.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "ימי פגרת הקיץ לא יבואו במניין הימים לצורך המועדים הקבועים לפי החוק אלא אם כן הורה בית הדין אחרת",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "trib-16-new-facts",
+      "claim": "Traffic tribunal regulations 16 (תקנה 16): facts and grounds not raised in the arar are not heard unless justice requires it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "לא ייזקק בית דין לעובדה או לנימוק שלא הועלו בכתב ערר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "kz-arar-online-address",
+      "claim": "Kol Zchut: an arar is filed on the Justice Ministry tribunals site, https://unicourt.justice.gov.il/ (choose the traffic tribunal, then open a file).",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A8%D7%A2%D7%95%D7%A8_%D7%A2%D7%9C_%D7%93%D7%95%D7%97_%D7%AA%D7%A0%D7%95%D7%A2%D7%94_%D7%9C%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A7%D7%A0%D7%A1",
+      "raw_snippet": "ניתן להגיש את הערר באמצעות אתר בתי הדין של משרד המשפטים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "kz-municipal-hasagah",
+      "claim": "Kol Zchut: a hasagah on a municipal ticket is filed as the ticket or the municipality site says.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A8%D7%A2%D7%95%D7%A8_%D7%A2%D7%9C_%D7%93%D7%95%D7%97_%D7%AA%D7%A0%D7%95%D7%A2%D7%94_%D7%9C%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A7%D7%A0%D7%A1",
+      "raw_snippet": "ניתן להגיש את ההשגה על-פי ההנחיות על-גבי הדוח או באתר האינטרנט של הרשות המקומית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md",
+        "references/letter-templates.md"
+      ]
+    },
+    {
+      "claim_id": "kz-tribunal-helpline",
+      "claim": "Kol Zchut: the tribunal helpline is *2317.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A8%D7%A2%D7%95%D7%A8_%D7%A2%D7%9C_%D7%93%D7%95%D7%97_%D7%AA%D7%A0%D7%95%D7%A2%D7%94_%D7%9C%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A7%D7%A0%D7%A1",
+      "raw_snippet": "למוקד הטלפוני של בית הדין בטלפון",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "ord-71a1-disabled-tag",
+      "claim": "Traffic Ordinance s.71A1(a) (סעיף 71א1): the holder of a Ninth Schedule disabled tag may drive the vehicle in a public-transport lane, except a mass-transit lane.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "רשאי לנהוג ברכב שלגביו ניתן התג האמור בנתיב שיועד לתחבורה ציבורית, למעט בנתיב שיועד, על פי תמרור, לרכב להסעת המונים שאינו אוטובוס",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "ord-71a1-b-companion",
+      "claim": "Traffic Ordinance s.71A1(b): also a person accompanying the disabled person and driving for them.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יחולו גם על אדם המתלווה אל הנכה והנוהג בעבורו ברכב",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "ord-ninth-schedule-437",
+      "claim": "Traffic Ordinance, Ninth Schedule: a disabled tag that matches sign 437, leg-paralysed.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "תג נכה התואם במראהו את תמרור 437",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "ord-71a2-rescue-security",
+      "claim": "Traffic Ordinance s.71A2(a) (סעיף 71א2): vehicles in the Sixteenth Schedule may drive in the lane.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "הנוהג ברכב המיועד להצלת חיי אדם, שמירה על הביטחון או על שלום הציבור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "ord-27a1c-no-notice",
+      "claim": "Traffic Ordinance s.27A1(c) (סעיף 27א1): no municipal notice to a vehicle lawfully allowed in the lane, including one with a Ninth Schedule tag.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "לרבות למי שניתן לגבי רכבו תג נכה כמפורט בתוספת התשיעית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "ord-27a1d-sign-in-photo",
+      "claim": "Traffic Ordinance s.27A1(d): the photo shows the sign relevant to the offence.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "והתמרור הנוגע לעבירה המתועדת",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "ord-27a1-lane-definition",
+      "claim": "Traffic Ordinance s.27A1, definition: the lane is closed except to a local train, bus or taxi, a turning vehicle as signed, and vehicles the sign names.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "רכב המבצע פנייה בהתאם לסימון המופיע על גבי התמרור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "ord-27b-taken-without-consent",
+      "claim": "Traffic Ordinance s.27B(a) (סעיף 27ב): the owner is not liable if it is proved the vehicle was taken without their knowledge and consent.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "הוכח שהרכב נלקח ממנו בלי ידיעתו ובלי הסכמתו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-38a-crossing-lane",
+      "claim": "Regulation 38(a) (תקנה 38): a marked lane may be crossed to enter or leave premises.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "לשם חצייתם כדי להיכנס לחצרים או לצאת מהם",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-23b-officer-direction",
+      "claim": "Regulation 23(b) (תקנה 23): directions of an officer or authorised inspector are obeyed even against a sign.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "הציות כאמור חובה הוא אף אם ההוראה או האות הם בניגוד לתקנות או בניגוד לתמרורים",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551b-hearing-30-days",
+      "claim": "Regulation 551(b) (תקנה 551): within 30 days the driver may write asking to be heard, and the measure is postponed.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "בבקשה להשמיע את טענותיו; פנה נהג כאמור – יידחה ביצוע אמצעי התיקון",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551a-six-months",
+      "claim": "Regulation 551(a) (תקנה 551): the course is done within six months.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יבוצעו בתוך שישה חודשים מיום שההודעה על אמצעי התיקון נמסרה לנהג",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551a1-absence-20-percent",
+      "claim": "Regulation 551(a1): absence of more than 20% or three failures counts as not done.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "ונעדר מעל 20% משעות הלימוד בקורס, או נכשל שלוש פעמים במבחן שבסופו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551a2-postponement",
+      "claim": "Regulation 551(a2): one postponement on request; the six months run from the day the Licensing Authority received the request.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "דחייה כאמור תיעשה פעם אחת בלבד ולתקופה של שישה חודשים מיום שקיבלה רשות הרישוי את הבקשה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551e-licence-suspended",
+      "claim": "Regulation 551(e): the licence may be suspended until the course is done, deposit within 7 days.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "רשאית רשות הרישוי להתלות את רישיונו של הנהג",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551c1-deposit",
+      "claim": "Regulation 551(c1): the suspension period does not run until the licence is deposited.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "לא תובא במניין התקופה שחלפה עד שהפקיד את רישיונו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-550c-personal-delivery",
+      "claim": "Regulation 550(c) (תקנה 550): a suspension notice handed over starts 30 days later.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יראו אותו כמי שיודע על הפסילה ומועד תחילתה יהיה 30 ימים מיום מסירת ההודעה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-546a1-highest-only",
+      "claim": "Regulation 546(a1) (תקנה 546): a reasoned request to record only the highest.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "בקשה כאמור תהיה מנומקת ויצורפו לה אסמכתאות",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-545c1-pending-appeal",
+      "claim": "Regulation 545(c1) (תקנה 545): points are not counted while an appeal is pending.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "לא תביא רשות הרישוי בחשבון את הנקודות בשל העבירה או ההפרה האמורה, עד למתן פסק דין סופי",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-545b-late-information",
+      "claim": "Regulation 545(b) (תקנה 545): no points if the information arrived 12 months or more later.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "התקבל 12 חודשים או יותר ממועד ההרשעה או ממועד ההחלטה הסופית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-547e-revive",
+      "claim": "Regulation 547(e) (תקנה 547): lapsed points count again if points are recorded for an offence within the period.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "חדלו נקודות מלהיות נקודות תקפות, ולאחר מכן נרשמו לחובתו של נהג נקודות",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-547a-until-completed",
+      "claim": "Regulation 547(a) (תקנה 547): points stay valid until the measure is completed.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "או שטרם בוצעו כל אמצעי התיקון שהטילה רשות הרישוי בשלהן",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "order-sidewalk-250-conditions",
+      "claim": "Traffic Order (Fine Offences): sidewalk parking with two wheels only, 130 cm left free, parking allowed on the road: 250 NIS; otherwise 500 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "בהעמדת שני גלגלים בלבד על המדרכה ובלבד שנותר מעבר של 130 ס״מ לפחות על המדרכה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "order-speed-20-urban",
+      "claim": "Traffic Order (Fine Offences): up to 20 km/h over on an urban road, 250 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "בדרך עירונית עד 20 קמ״ש מעל המותר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "order-licence-not-carried",
+      "claim": "Traffic Order (Fine Offences): Regulation 9(a), not carrying the driving licence, 100 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%28%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A7%D7%A0%D7%A1%29",
+      "raw_snippet": "9(א) 100",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-stop-line",
+      "claim": "Regulation 72(a)(7) (תקנה 72): 12 m before a stop line.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "בתחום שנים עשר מטר לפני קו עצירה;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-single-lane",
+      "claim": "Regulation 72(a)(9): beside an unbroken line on a single lane.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "שבו קיים בכיוון הנסיעה נתיב אחד בלבד המסומן בקו הפרדה בלתי מרוסק;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-bridge-tunnel",
+      "claim": "Regulation 72(a)(11): a bridge or tunnel and 50 m.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "על גשר או בתוך מנהרה או בתחום 50 מטרים לפניה או לאחריה;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-rail",
+      "claim": "Regulation 72(a)(8): 20 m of a rail crossing.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "מעשרים מטרים מהפס הקרוב ביותר של מפגש מסילת הברזל עד עשרים מטרים אחרי המפגש;",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "regs-72a-railing",
+      "claim": "Regulation 72(a)(13): by a pedestrian safety rail.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "בצד מעקה בטיחות להולכי רגל בשפת הכביש",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "nech-3a-b-service-237",
+      "claim": "Disabled Parking Law s.3A(b) (סעיף 3א): service is under s.237 of the Criminal Procedure Law.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%A0%D7%99%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "raw_snippet": "תהיה לפי הוראות סעיף 237 לחוק סדר הדין הפלילי",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-237-registered-receipt",
+      "claim": "s.237(a) CPL (סעיף 237): service by hand or by registered mail with confirmation of delivery.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "במשלוח מכתב רשום לפי מענו של האדם, התאגיד או חבר בני האדם, עם אישור מסירה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "police-paid-ticket-cancellation",
+      "claim": "Police procedure 02.231.06: a cancellation request filed in time is examined even if the fine was paid.",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/police_039/he/police_1.pdf",
+      "raw_snippet": "תשלום הקנס כשלעצמו אינו עילה לדחיית בקשה לביטול",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "police-paid-ticket-transfer",
+      "claim": "Police procedure 02.231.06: a paid ticket can be transferred to the driver while the time for it is open.",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/police_039/he/police_1.pdf",
+      "raw_snippet": "אם הקנס שולם ולא חלף המועד לבקשת הסבה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "comptroller-warning-no-criteria",
+      "claim": "State Comptroller 2021: the guidelines for municipal prosecutors set no criteria for converting a ticket to a warning.",
+      "source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2021/71C/2021-71c-401-Tviah-Ironit.docx",
+      "raw_snippet": "הביקורת העלתה כי בהנחיות לתובעים העירוניים לא נקבעו אמות מידה להמרת דוח באזהרה.",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ],
+      "verified_via": "docx downloaded from the State Comptroller library and read as text, 2026-12-24",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "claim_id": "comptroller-warning-rate",
+      "claim": "State Comptroller 2021: some municipal prosecutors converted tickets to warnings.",
+      "source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2021/71C/2021-71c-401-Tviah-Ironit.docx",
+      "raw_snippet": "שיעור הדוחות שהומרו באזהרה היה 47.8%",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ],
+      "verified_via": "docx downloaded from the State Comptroller library and read as text, 2026-12-24",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "claim_id": "comptroller-warning-no-authority",
+      "claim": "State Comptroller 2021: one municipal prosecutor held there is no authority to register a warning.",
+      "source_url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2021/71C/2021-71c-401-Tviah-Ironit.docx",
+      "raw_snippet": "אין אפשרות להמיר דוח באזהרה וכי לתובע אין סמכות לנקוט בדרך של רישום אזהרה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ],
+      "verified_via": "docx downloaded from the State Comptroller library and read as text, 2026-12-24",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "claim_id": "tlv-48-hours",
+      "claim": "Tel Aviv-Yafo: requests can be filed only 48 hours after the ticket was recorded.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "רק לאחר שחלפו 48 שעות ממועד רישום הדוחות",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-no-trial-for-natz",
+      "claim": "Tel Aviv-Yafo: no request to be tried for bus-lane tickets from 8.2.2026.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "לא ניתן להגיש בקשה להישפט בנוגע לדוחות נסיעה בנתיב תחבורה ציבורית שנערכו מ- 8.2.2026",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-stage2-from-9-august",
+      "claim": "Tel Aviv-Yafo: fines of 750 NIS or more are handled on the administrative track for tickets from 9.8.2026.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "דוחות שנערכו מ- 09.08.2026 ואילך וסכום הקנס בהם הוא 750 ₪ ומעלה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-traffic-information-certificate",
+      "claim": "Tel Aviv-Yafo: contesting a doubled fine requires a traffic information certificate from a police station.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "תעודת מידע תעבורתי",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "tlv-rental-contract",
+      "claim": "Tel Aviv-Yafo: a rental-car transfer requires the rental contract.",
+      "source_url": "https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx",
+      "raw_snippet": "חוזה השכרת רכב",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "govil-pay-card-transfer",
+      "claim": "gov.il police fine payment: by credit card or bank transfer.",
+      "source_url": "https://www.gov.il/he/service/police_fine_payment",
+      "raw_snippet": "ניתן לשלם בכרטיס אשראי או בהעברה בנקאית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "govil-pay-post-office",
+      "claim": "gov.il police fine payment: in cash at a post office.",
+      "source_url": "https://www.gov.il/he/service/police_fine_payment",
+      "raw_snippet": "במזומן באחד מ",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551a-from-service",
+      "claim": "Regulation 551(a) (תקנה 551): the six months for a course and test run from the day the notice was served on the driver.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יבוצעו בתוך שישה חודשים מיום שההודעה על אמצעי התיקון נמסרה לנהג",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-550b-mail-15",
+      "claim": "Regulation 550(b) (תקנה 550): a course notice sent by registered mail counts as served 15 days after mailing.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יראו אותה כמסורה לנהג בתום 15 ימים מיום משלוחה, זולת אם הוכיח שלא קיבל את ההודעה מסיבות שאינן תלויות בו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551b-from-notification",
+      "claim": "Regulation 551(b) (תקנה 551): 30 days from the day the driver was notified of the suspension.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "רשאי לפנות בכתב לרשות הרישוי בתוך 30 ימים מיום שהודע לו לפי תקנה 550",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "regs-551e-seven-days",
+      "claim": "Regulation 551(e) (תקנה 551): the licence is deposited within 7 days of service of the notice.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+      "raw_snippet": "יפקיד את רישיונו בידי רשות הרישוי בתוך 7 ימים מיום שהומצאה לו ההודעה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "adm-9d-final",
+      "claim": "Administrative Law s.9(d) (סעיף 9): with no payment, and no hasagah or arar, the decision becomes final when the periods end.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "רואים את ההחלטה להטיל קנס בתום המועדים האמורים כהחלטה סופית להטיל קנס",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-5a4-new-notice",
+      "claim": "Administrative Law s.5(a)(4) (סעיף 5): unpaid ticket left on the vehicle, no hasagah or arar in time: a new notice is served on the owner.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ולא הוגשו לגביה השגה או ערר בתוך התקופה להגשתם, תומצא לבעל הרכב הודעה חדשה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "adm-19c-system-fault",
+      "claim": "Administrative Law s.19(c) (סעיף 19): an online system fault that prevented filing counts as a special reason.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "יראו תקלה במערכת המקוונת שמנעה הגשת ערר באחד מהמועדים הקבועים באותו סעיף קטן, כטעם מיוחד",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-10-start",
+      "claim": "Criminal Procedure Law s.10(a) (סעיף 10): counted from the day the verdict became final or the day enforcement stopped, whichever is later.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "אם מיום שפסק הדין נעשה לחלוט, או מיום ההפסקה, הכל לפי המאוחר יותר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-200-from-service",
+      "claim": "Criminal Procedure Law s.200 (סעיף 200): for a verdict given in absence, the appeal period runs from service.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "יתחילו התקופות האמורות בסעיף 199 לגבי הנאשם, מיום שהומצאו לו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-240a2-absence",
+      "claim": "Criminal Procedure Law s.240(a)(2) (סעיף 240): a defendant who does not appear is treated as admitting the facts, unless counsel appeared.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "יראוהו כמודה בכל העובדות שנטענו בכתב האישום, זולת אם התייצב סניגור מטעמו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-130h-cancel-verdict",
+      "claim": "Criminal Procedure Law s.130(h) (סעיף 130): a request to cancel a verdict given in absence, within 30 days of its service.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "בקשה לפי סעיף קטן זה תוגש תוך שלושים ימים מהיום שהומצא לנאשם פסק הדין",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "trib-17-absence",
+      "claim": "Tribunal regulation 17 (תקנה 17): the arar may be struck out or dismissed if the appellant does not appear.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "למחוק או לדחות את הערר או לדחות את הדיון למועד אחר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "trib-17b-seven-days",
+      "claim": "Tribunal regulation 17(b) (תקנה 17): a request to cancel or change that decision, within 7 days of its service. Regulation 36 has another start day for a party who was summoned and did not appear.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "לבקש את ביטולה או את שינויה, בתוך שבעה ימים מיום המצאתה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "appeal-reg-5b9-fee",
+      "claim": "Appeal regulation 5(b)(9) (תקנה 5): the notice of appeal states the court fee, or the regulation that exempts the appellant.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_%28%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F_%D7%91%D7%A2%D7%A8%D7%A2%D7%95%D7%A8%29",
+      "raw_snippet": "אם המערער פטור מאגרה, יפנה לתקנה הפוטרת אותו מתשלומה לפי תקנות האגרות",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cplr-42a-delivery",
+      "claim": "Criminal Procedure Regulation 42(a) (תקנה 42): the request is delivered at the address on the form within the period.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "והיא תומצא לפי המען הרשום בטופס, תוך התקופה הקבועה בהודעה לתשלום הקנס",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/letter-templates.md"
+      ]
+    },
+    {
+      "claim_id": "police-paid-then-refused",
+      "claim": "Police procedure 02.231.06: paid, then the cancellation request refused: no request-to-be-tried form is sent, only a late request to the court under s.230 (סעיף 230).",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/police_039/he/police_1.pdf",
+      "raw_snippet": "ונדחתה והקנס שולם-לא יישלח ספח בקשה להישפט אל הפונה והוא יוכל לבקש מבית המשפט להישפט באיחור",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "trib-36-start-day",
+      "claim": "Tribunal regulation 36 (תקנה 36): for a party who was duly summoned and did not appear, the days set in the regulations run from the day the decision was given.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "לא התייצב בעל דין אף שזומן כדין, יימנה המועד מיום מתן ההחלטה כאילו ניתנה לפניו",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL_HE.md",
+        "SKILL.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "trib-25a-online-service",
+      "claim": "Tribunal regulation 25(a) (תקנה 25): tribunal decisions are served on the appellant in the online system, or by email if the appellant chose that.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "המצאת החלטה, הזמנה לדיון או כל מסמך אחר (להלן – מסמך) מאת בית הדין לעורר תיעשה באופן מקוון באמצעות המערכת המקוונת",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "govil-late-request-court",
+      "claim": "gov.il: a request for more time to ask to be tried, after the time has passed, is made to the traffic court or the local-affairs court.",
+      "source_url": "https://www.gov.il/he/service/request-for-extension-to-be-tried",
+      "raw_snippet": "להאריך את הזמן להגשת הבקשה להישפט, אם עבר הזמן שהוקצב לכך",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229e-late-cancellation",
+      "claim": "Criminal Procedure Law s.229(e) (סעיף 229): a prosecutor may hear a late cancellation request.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "תובע רשאי לדון בבקשה שהוגשה לאחר המועדים האמורים בסעיף קטן (א)",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/fine-types.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "adm-9a-payment-90",
+      "claim": "Administrative Law s.9(a) (סעיף 9): the fine is paid within 90 days of service, unless a hasagah or arar was filed.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ישלם, בתוך 90 ימים מיום ההמצאה, את הקנס הנקוב בהודעה כאמור, אלא אם כן הגיש השגה או ערר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-19d-payment",
+      "claim": "Administrative Law s.19(d) (סעיף 19): if an arar was filed, payment is due 30 days from the final decision confirming the fine.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "יהיה המועד לתשלום הקנס בשל הפרת התעבורה 30 ימים מיום שניתנה החלטה סופית של בית דין לתעבורה בערר",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "adm-24b-other-decisions",
+      "claim": "Administrative Law s.24(b) (סעיף 24): leave to appeal is for the other decisions the section lists.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "החלטה שניתנה לאחר ההחלטה הסופית של בית דין לתעבורה ואינה נבלעת בה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-130h-reasons",
+      "claim": "Criminal Procedure Law s.130(h) (סעיף 130): the court may cancel a verdict given in absence for a justified reason for the absence or to prevent a miscarriage of justice.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "אם נוכח שהיתה סיבה מוצדקת לאי התייצבותו או אם ראה שהדבר דרוש כדי למנוע עיוות דין; בקשה לפי סעיף קטן זה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "cpl-229a-payment-90",
+      "claim": "Criminal Procedure Law s.229(a) (סעיף 229): the fine is paid within 90 days of service.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "ישלם, תוך תשעים ימים מיום ההמצאה, את הקנס הנקוב בהודעה",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-9d-refused-hasagah",
+      "claim": "Administrative Law s.9(d) (סעיף 9): the same applies where a hasagah was filed in time and refused, with no arar.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "או הגיש בזמן השגה והיא נדחתה, רואים את ההחלטה להטיל קנס בתום המועדים האמורים כהחלטה סופית",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-10d-written-request",
+      "claim": "Administrative Law s.10(d) (סעיף 10): a waiver request to the competent authority is made in writing.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "בקשה לפי סעיף קטן (ג) תהיה בכתב, והגורם המוסמך רשאי להחליט בה על יסוד הכתב בלבד",
+      "fetched_at": "2026-12-24",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "adm-19d-other-period",
+      "claim": "Administrative Law s.19(d) (סעיף 19): the tribunal or the court may order payment within another period.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "רשאי בית דין לתעבורה או בית משפט, לפי העניין, לצוות שהקנס בשל הפרת התעבורה ישולם בתוך תקופה שקבע ובתנאים שקבע",
+      "fetched_at": "2026-12-26",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "cpl-130h-late-consent",
+      "claim": "Criminal Procedure Law s.130(h) (סעיף 130): after the 30 days the court may hear the request if it was filed with the prosecutor's consent.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+      "raw_snippet": "רשאי בית המשפט לדון בבקשה שהוגשה לאחר מועד זה אם הבקשה הוגשה בהסכמת התובע",
+      "fetched_at": "2026-12-26",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "trib-22-extension",
+      "claim": "Tribunal regulation 22 (תקנה 22): the tribunal may extend a period set in the regulations for special reasons.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "בית דין רשאי להאריך מועד שקבע וכן להאריך מטעמים מיוחדים שיירשמו גם מועד שקבוע בתקנות אלה",
+      "fetched_at": "2026-12-26",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
+      ]
+    },
+    {
+      "claim_id": "adm-19d-deferred-addition",
+      "claim": "Administrative Law s.19(d) (סעיף 19): the tribunal or court may order the late-payment addition on a deferred sum.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA",
+      "raw_snippet": "ורשאי הוא לקבוע שעל סכום הקנס שתשלומו נדחה או על חלק ממנו תשולם תוספת פיגור",
+      "fetched_at": "2026-12-26",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "scripts/deadline-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "trib-35-written-affidavit",
+      "claim": "Tribunal regulation 35 (תקנה 35): a request is made in writing, with an affidavit if it raises facts.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%AA_%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%95%D7%AA_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%94%D7%9C_%D7%91%D7%91%D7%99%D7%AA_%D7%93%D7%99%D7%9F_%D7%9C%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94)",
+      "raw_snippet": "כל בקשה לפי תקנות אלה תוגש בכתב, ואם היא מעלה טענות שבעובדה, תהיה נתמכת בתצהיר",
+      "fetched_at": "2026-12-26",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/appeal-grounds.md"
       ]
     }
   ]

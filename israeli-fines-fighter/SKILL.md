@@ -1,6 +1,6 @@
 ---
 name: israeli-fines-fighter
-description: 'Appeal parking tickets, traffic fines and bus-lane (nat"z) tickets in Israel: generates Hebrew appeal letters, explains deadlines, and covers the administrative track under the Administrative Traffic Violations Law (hasagah 30 days, arar to the traffic tribunal 90 days, no request to be tried), why a nat"z ticket is not a parking ticket, why a municipal ticket cannot be converted to a warning, the points system, and when the late-payment surcharge can be waived. Use when a user receives a knasa (fine) and wants to understand their options, draft an appeal, or calculate penalty points.'
+description: 'Appeal parking tickets, traffic fines and bus-lane (nat"z) tickets in Israel: drafts Hebrew appeal letters the user checks and completes, explains deadlines, and covers the administrative track under the Administrative Traffic Violations Law (hasagah 30 days, arar to the traffic tribunal 90 days, or 30 after a hasagah decision, no request to be tried), why a nat"z ticket is not a parking ticket, what to know before asking for a warning instead of a fine, the points system, and when the late-payment surcharge can be waived. Use when a user receives a knasa (fine) and wants to understand their options, draft an appeal, or calculate penalty points.'
 license: MIT
 ---
 
@@ -15,22 +15,24 @@ Any text this tool drafts is an automatic draft for your personal preparation on
 
 ## Problem
 
-Getting fined in Israel is stressful and confusing. Parking tickets arrive with cryptic violation codes, traffic fines carry penalty points that accumulate toward license suspension, and there are TWO different appeal windows running in parallel for both fine types: a **30-day cancellation request (bakasha le-bitul)** to the prosecutor or municipality, and a **90-day court-hearing request (bakasha le-hishafet)** OR 30 days from the rejection of a cancellation request. Once the payment date passes without payment or an appeal, a statutory late-payment addition (tosefet pigur) plus interest starts accruing on the fine. This skill helps users hit both windows, decide whether to appeal, and generate a proper Hebrew appeal letter with the right legal grounds.
+Parking tickets arrive with cryptic violation codes, traffic fines carry points that accumulate toward license suspension, and each track has its own deadlines (Steps 2 and 5). A fine not paid by its payment date gets a late-payment addition (tosefet pigur) plus interest, and only some filings prevent that.
 
 ## Instructions
 
+**Before the first answer or draft, quote the whole legal notice, both paragraphs, word for word.** For a user who writes in Hebrew, quote it from `SKILL_HE.md`; for anyone else, quote the English text above. Do not translate, shorten or reword it.
+
 ### Step 1: Identify the Fine Type
 
-Ask the user for the fine details. Israeli fines fall into two main categories:
+Ask the user for the fine details. Two categories:
 
-| Type | Issued By | Hebrew Term | Appeal To |
+| Type | Issued By | Hebrew Term | First stage goes to |
 |------|-----------|-------------|-----------|
-| **Parking fine** (knasa chanaya) | Municipal inspector (paqach) | קנס חנייה / דוח חנייה | Municipality (iriya) |
-| **Traffic fine** (knasa tnu'a) | Police officer or camera | קנס תנועה / דוח תנועה | Police prosecution (tvia'a) or traffic court |
+| **Parking fine** (knasa chanaya) | Usually a municipal inspector (paqach), sometimes a police officer | קנס חנייה / דוח חנייה | The municipality (iriya), or the police if they issued it |
+| **Traffic fine** (knasa tnu'a) | Police officer or camera; sometimes a municipality (such as e-bike and nat"z tickets) | קנס תנועה / דוח תנועה | The authority on the ticket: police prosecution (tvia'a) or municipality |
 
 Key details to collect:
 - Fine number (mispar hadoch)
-- Date received
+- Offence date, and the date the notice was received
 - Violation code or description
 - Amount in NIS
 - Issuing authority (municipality name or "Israel Police")
@@ -39,62 +41,70 @@ Key details to collect:
 
 ### Step 2: Assess the Deadline
 
-There are TWO appeal mechanisms with separate deadlines, applicable to BOTH parking fines and traffic fines:
+**First settle the track.** A parking ticket from a municipal inspector is always criminal-track. Any other ticket is only if the offence predates its stage date (Step 5); otherwise use hasagah then arar, not this table. A few offences stay criminal whatever the date (such as Traffic Regulation 124): the notice states its track. An offence that caused an accident with injury or property damage, or one that police or a prosecutor chose to prosecute (for example in aggravated circumstances), goes to court by summons: follow the summons, not these windows. The criminal track has TWO mechanisms:
 
 | Window | Mechanism | Hebrew | Submitted To |
 |---|---|---|---|
-| **30 days from receipt** | Cancellation request (essentially clerk review) | בקשה לביטול / בקשת בירור | Municipality (parking) or Police prosecutor (traffic) |
-| **90 days from receipt** OR **30 days from rejection of a cancellation request** | Court hearing request | בקשה להישפט | Traffic court / municipal court |
+| **30 days from service** | Cancellation request, decided by a prosecutor (s.229(c) CPL) | בקשה לביטול | The authority on the ticket: municipality or police prosecution |
+| **90 days from service** OR **30 days from service of the refusal of a cancellation request** | Request to be tried | בקשה להישפט | The same authority, at the address or online form on the ticket, **not the court** (a late one does go to the court, see below). Heard by the local-affairs court (municipal parking) or traffic court (police) |
 
-Once the payment date on the notice passes without payment or an appeal, a statutory **late-payment addition (tosefet pigur)** plus interest starts accruing. The common framing of "the fine doubles after 30 days" is wrong: the addition is not a doubling and it does not start at day 30. Check the exact current balance with the Fines Collection Center (HaMerkaz LeGviyat Knasot) or on the payment notice itself rather than quoting a percentage.
+**Late-payment addition (tosefet pigur):** a single 30% of the unpaid part (Penal Law s.67(a)), plus interest, after day 90. **A refused cancellation request gives no protection:** the addition applies as if it had never been filed (s.229(d)), unless the user asks to be tried within 30 days of service of the refusal. See "Not paying" in Step 5. Check the balance with the municipality (municipal tickets) or the Fines Collection Center (HaMerkaz LeGviyat Knasot, police fines).
 
 | Timeline | Status | Action |
 |----------|--------|--------|
-| **Day 0-30** | Both windows open | Best time to file בקשה לביטול. Some municipalities offer an early-payment discount in this window. Whether one exists, and how much it is, is set per municipality, so check the notice or the municipality's own page rather than assuming a rate. |
-| **Day 31-90** | Cancellation window closed; court-hearing window still open | File בקשה להישפט before day 90, OR if a בקשה לביטול was rejected, file court request within 30 days of the rejection. |
-| **Day 90+** | Both standard windows closed; late-payment additions accrue | A late request is considered only where the delay itself is justified and documented (for example hospitalization, active reserve service, or being abroad). Otherwise enforcement via Hotza'a Lapo'al, vehicle-registration block (ikuv rishum), additional fees. |
+| **Day 0-30** | Both windows open | The user chooses a route. Filing a בקשה לביטול replaces the 90 days for a בקשה להישפט with 30 days from service of a refusal. |
+| **Day 31-90** | Cancellation window closed, unless the ground is that someone else drove or parked and you prove who (open to day 90, but see Gotcha 7 for transfers); court-hearing window still open | A בקשה להישפט can be filed to the end of day 90, but after a refused בקשה לביטול only within 30 days of service of the refusal. |
+| **From day 91** | Both standard windows closed, unless a cancellation request filed in time is pending or was refused; late-payment additions accrue | After that refusal: request to be tried within 30 days of its service, even after day 90. Otherwise only a late request, where something beyond the person's control prevented filing and it is filed as soon as that ended (document it, for example hospitalization). A late cancellation request goes to the authority on the ticket (s.229(e)). A late **request to be tried goes to the court**, which may also accept other special reasons (s.230; gov.il/he/service/request-for-extension-to-be-tried). Failing that, collection enforcement, such as attachments, and added costs. |
 
-**For parking fines:** the 30-day clock starts from the date the ticket was placed on the vehicle OR the date a notice was mailed to the registered owner.
+If the last day is Saturday or a statutory rest day, the window runs to the next day that is not.
 
-**For traffic fines (breirot mishpat):** by default the fine becomes a court conviction at day 90 if no בקשה להישפט was filed.
+**For parking fines:** the clock starts at service. If a ticket left on the vehicle was not paid and no request to be tried was filed in time, a new notice must be served on the registered owner, and the days run from that service. On the administrative track this applies if it was not paid and no hasagah or arar was filed in time (s.5(a)(4) of its Law).
 
 ### Step 3: Evaluate Appeal Grounds
 
-Not every fine is worth appealing. Help the user assess their case:
+Whether to contest is the user's decision.
 
-**Strong grounds for parking fine appeals:**
+**Grounds to check for a parking fine:**
 
 | Ground | Hebrew Term | Evidence Needed |
 |--------|-------------|-----------------|
-| Missing or obscured signage | שלט חסר / שלט מוסתר | Photos of the location showing no sign or blocked sign |
-| Broken parking meter | מדחן תקול | Photo of meter showing error, receipt attempts |
+| Missing or obscured signage | שלט חסר / שלט מוסתר | Photos showing no sign or a blocked sign, and that nothing else bans parking there |
+| Broken parking meter | מדחן תקול | Photo of the error, payment attempts, and why no other payment way was available |
 | Medical emergency | מצב חירום רפואי | Medical documentation with date/time |
-| Loading/unloading (commercial) | פריקה וטעינה | Business delivery documentation |
+| Loading/unloading (commercial) | פריקה וטעינה | Photo of the sign allowing loading at that hour, delivery documentation |
 | Incorrect vehicle details on ticket | פרטים שגויים בדוח | The ticket itself showing wrong plate number, color, or make |
 | Ticket issued outside enforcement hours | מחוץ לשעות אכיפה | Photo of sign showing hours vs. ticket timestamp |
-| Disabled parking permit (valid) | תג נכה בתוקף | Copy of valid disabled parking permit |
+| Disabled parking permit (valid) | תג נכה בתוקף | Copy of the permit, photo of it displayed, and proof of the conditions in the example below |
 
-**Strong grounds for traffic fine appeals:**
+**Second-rule check: before drafting, look for another sign, marking or rule that defeats the ground.**
+- **Missing or fallen sign:** a red-and-white curb is itself a no-stopping sign (818). Some places are banned with no sign, under Traffic Regulation 72(a), among them: a sidewalk (unless marked for parking), a junction or within 12 m of it, a crossing or 12 m before it, 12 m before a stop line, a vehicle entrance, beside an unbroken line on a single lane, a bus lane or stop, double parking. Check which provision the ticket cites and read the full list. Regulation 22(a) gives a defence where the accused proves the sign was placed, marked or set unlawfully.
+- **Outside the posted hours:** the hours lift only that sign, not a red-and-white curb or a Regulation 72(a) ban.
+- **Loading:** needs a sign that allows it (Regulation 76(a)) or a bylaw.
+- **Disabled permit:** has conditions and excluded places (see the example).
+
+**Grounds to check for a traffic fine:**
 
 | Ground | Hebrew Term | Evidence Needed |
 |--------|-------------|-----------------|
-| Vehicle was sold before violation date | הרכב נמכר | Sale contract (heskhem mechira) with date |
-| Vehicle was stolen | הרכב נגנב | Police report (tlunat mishtara) |
-| Camera malfunction | תקלה במצלמה | Request calibration records from police |
+| Vehicle was sold before violation date | הרכב נמכר | Dated sale contract (heskhem mechira) and proof of who received the car |
+| Vehicle was taken without the owner's knowledge and consent | הרכב נגנב | Usually a police report (tlunat mishtara). File within 30 days to be safe |
+| Camera malfunction | תקלה במצלמה | Ask first for the photo and the evidence file, then for calibration records |
 | Emergency circumstances | נסיבות חירום | Documentation (medical records, police report) |
-| Driver was someone else (owner liability) | נהג אחר | Statutory declaration (tatzir) identifying the actual driver |
+| Driver was someone else (owner liability) | נהג אחר | Proof of who drove or held the car, on the form or declaration (tatzir) the authority asks for. Name only the person who really drove |
 
-**Weak grounds (usually rejected):**
+**Common claims, and the difficulty with each:**
 - "I didn't see the sign" (ignorance of signage is not a defense)
 - "I was only parked for a minute" (duration is irrelevant)
 - "Everyone parks there" (common practice is not a legal defense)
-- "The meter app crashed" (use physical payment as backup)
+- "The meter app crashed" (the authority may answer that another way to pay was available)
 
-### Step 4: Generate the Appeal Letter
+### Step 4: Draft the Appeal Letter
 
-**For parking fines (bakasha leitul knasa chanaya):**
+Use only facts the user gave, leave a marked blank for the rest, and have the user confirm the text before signing. Keep [ID_NUMBER] and [PHONE] as placeholders for them to fill in. Suggest hiding medical detail the letter does not need, and another person's details unless the form requires them. A knowingly false affidavit is an offence (Penal Law s.239).
 
-The appeal letter must be in Hebrew and include:
+**Cancellation request for a parking fine (bakasha le-bitul):**
+
+In Hebrew, with:
 
 ```
 לכבוד
@@ -116,7 +126,7 @@ The appeal letter must be in Hebrew and include:
    [LIST ATTACHED EVIDENCE]
 
 4. בקשה:
-   לאור האמור לעיל, אבקש לבטל את הדוח / להפחית את הקנס.
+   לאור האמור לעיל, אבקש לבטל את הדוח.
 
 בכבוד רב,
 [NAME]
@@ -125,129 +135,84 @@ The appeal letter must be in Hebrew and include:
 [DATE]
 ```
 
-**For traffic fines (bakasha lehisha'fet):**
+**Request to be tried (bakasha le-hishafet), criminal track only.** Use the stub (sefach) on the ticket or the authority's online form, sent to the address on the ticket, not to the court (Criminal Procedure Regulation 42(a)); only a late one goes to the court (Step 2). It does not ask for reasons, and what the user writes may be used in the case. Send it early, because it must be delivered at that address within the period, and keep the registered-mail receipt as evidence of the sending date.
 
-Traffic fine appeals go to the prosecution or court. The letter structure differs:
-
-```
-לכבוד
-תביעות משטרת ישראל / בית המשפט לתעבורה
-
-הנדון: בקשה להישפט בגין דוח תנועה מספר [FINE_NUMBER]
-
-אני הח"מ [NAME], ת.ז. [ID], מבקש/ת להישפט על דוח תנועה מספר [FINE_NUMBER]
-שניתן בתאריך [DATE].
-
-נימוקים:
-[SPECIFIC LEGAL GROUNDS]
-
-[NAME]
-[DATE]
-```
+**Drafts** (hasagah, administrative track; cover letter for a request to be tried, criminal track): `references/letter-templates.md`.
 
 ### Step 5: Submission Guidance
 
-**Parking fine appeals -- submission channels by municipality:**
+**Municipal submission channels:**
 
 | Municipality | Online route |
 |-------------|--------------|
-| Tel Aviv-Yafo | `tel-aviv.gov.il`. The objection form covering BOTH parking and nat"z is at `www5.tel-aviv.gov.il/TlvFormCollection/Parking/ObjectionReport/` (verified 2026-08-13). |
-| Jerusalem | `jerusalem.muni.il` (bot-blocked to scripted clients; loads in a browser). |
-| Haifa | `haifa.muni.il` (verified 2026-08-13). |
+| Tel Aviv-Yafo | https://www.tel-aviv.gov.il/About/Pages/CancelReports.aspx covers parking and nat"z: cancellation, hasagah, request to be tried (not for nat"z offences from 8.2.2026), transfer to the driver (Gotcha 7). Opens 48 hours after the ticket was recorded. Checked 2026-12-24. |
+| Jerusalem | `jerusalem.muni.il` (browser only). Transfer: https://jeronlineforms.jerusalem.muni.il/Parking?rqstType=2 (Gotcha 7). |
+| Haifa | https://www.haifa.muni.il/operation/parking/ |
 | Any other municipality | Use the address and channel printed ON THE TICKET, or the municipality's own site. |
 
-**Do not quote a municipal street address from memory.** Counter desks and department
-addresses move, and the address that binds is the one printed on the ticket. (Earlier versions of
-this skill listed walk-in addresses that could not be verified against the municipalities' own
-pages.) Direct the user to the ticket or the municipal site instead.
+**Never quote a municipal street address from memory.**
 
-**Before anything else: paying the fine ENDS the case against you.**
+**Before the user pays, set out both sides below. The choice is theirs.**
 
-Under s.229(h) of the Criminal Procedure Law, a person who pays the fine "רואים אותו כאילו הודה
-באשמה בפני בית המשפט, הורשע ונשא את עונשו" - they are treated as having confessed, been convicted
-and served the sentence. Payment therefore forfeits every route below AND records the penalty points.
-Never let a user pay "to be safe" while an appeal is pending, and never present the early-payment
-discount as compatible with appealing: they are mutually exclusive choices. The only exceptions are
-where the prosecutor later cancels the notice under s.229(c), or where the court agrees to hear a
-late request to be tried under s.230.
+**Criminal track:** a person who pays the fine "רואים אותו כאילו הודה באשמה בפני בית המשפט, הורשע ונשא את עונשו" (treated as having confessed, been convicted and served the sentence, s.229(h) CPL), and any points are recorded. Someone who already paid can still act: under a 2021 police procedure a cancellation request filed in time is examined even if the fine was paid, but after a refusal no request-to-be-tried form is sent, and only a late request to the court remains (s.230). A transfer to the driver is possible while its time is open. For a municipal ticket, ask the municipality. If the notice is cancelled, the payment is refunded (s.229(h1)).
+
+**Administrative track:** payment is not a conviction, but it makes the decision to impose the fine final (Administrative Traffic Violations Law s.9(b)), and any points are recorded then too (Traffic Regulation 544(b)). Someone who already paid should act before the deadlines pass: according to Kol Zchut an arar can be filed even after payment, while its time is open. The Law does not say whether a hasagah can. A fine cancelled after payment is refunded (s.9(c)).
+
+**Not paying:** on both tracks, once the payment date passes, 30% of the unpaid part is added, plus interest.
+- **Criminal track:** the payment date is 90 days from service. Apart from paying, only a request to be tried in time prevents the addition (s.229(b)), also after a refused cancellation request, and without one the person is treated as convicted (s.229(h2)). This includes parking tickets.
+- **Administrative track:** the payment date is 90 days from service; if a hasagah was refused, 30 days from the day that decision was given; if an arar was filed, 30 days from the final decision, unless the tribunal or court orders another period or conditions, which may include the late-payment addition on a deferred sum (ss.8(c), 9(a), 10, 19(d)). If no hasagah or arar is filed in time, or no arar follows a refused hasagah, the decision becomes final (s.9(d)), with its points.
 
 **Traffic fine options:**
-- **Pay the fine** (only when the user has decided NOT to contest, see above): Online at gov.il (police fine payment service) or at any post office
-- **Cancellation request (bakasha le-bitul):** For police/camera traffic fines the cancellation request goes to the **Driver Inquiries Center (Merkaz Pniyot Nehagim, מפנ"א)** of the traffic prosecution, not to a generic "police station". Camera (A3 / דוח מצלמה) fines route through מפנ"א.
-- **Request a court hearing (bakasha lehisha'fet):** Submit within 90 days. This is the route for offences still on the criminal-procedure track. For offences that have moved to the administrative track (see below), a request to be tried is no longer available at all: the route is hasagah then arar.
-- **Administrative track (Administrative Traffic Violations Law, 5784-2024) -- staged, and stage 2 is now live.** Its s.47(c) rolls breirot mishpat into an administrative regime in two stages, counted from the commencement date of **8 February 2026**:
+- **Pay the fine** (if the user so chooses, see above): police fines online at gov.il by card or bank transfer, or in cash at a post office
+- **Cancellation request (bakasha le-bitul), criminal track only:** police fines, including police cameras, go to the **Driver Inquiries Center (Merkaz Pniyot Nehagim, מפנ"א)** of the traffic prosecution, not to a police station. Municipal tickets go to the municipality.
+- **Request to be tried (bakasha le-hishafet), criminal track only:** within 90 days of service, or 30 days from service of a refusal (Step 4). On conviction the fine may be higher, and is not lower than the notice amount without special circumstances (s.230 CPL).
+- **Appeal of a verdict (criminal track, parking included):** to the district court, within 45 days of the verdict (s.199 CPL), or of its service if it was given in the user's absence (s.200). No agra on a criminal appeal.
+- **Administrative track (Administrative Traffic Violations Law, 5784-2024) -- staged, and stage 2 is now live.** Its s.47(c) rolls breirot mishpat into an administrative regime in two stages, counted from the commencement date of **8 February 2026**. **A parking ticket from a municipal inspector never moves, whatever its date:** the traffic tribunal cannot hear it.
 
   | Stage | In force | Scope per s.47(c) |
   |---|---|---|
   | 1 | 8 February 2026 | Violations whose First Schedule fine is **100 to 500 NIS**, **excluding** Traffic Regulation 54 (speeding) |
-  | 2 | 8 August 2026 | Violations whose fine is **750 to 1,500 NIS**, **and** Regulation 54 speeding offences |
+  | 2 | End of six months from 8 February 2026: 8 August 2026 (Tel Aviv-Yafo applies it from 9 August) | Violations whose fine is **750 to 1,500 NIS**, **and** Regulation 54 speeding offences |
 
-  Both stages are now in effect, so the "tribunal cannot hear speeding / only up to 500 NIS" limitation that applied during stage 1 no longer holds. Verify against the notice itself, which states which track it is on.
-
-  **The date that decides the track is the OFFENCE date, not today's date. Get this wrong and you send the user to the wrong forum.** Under the Law's transitional provision, it does not apply to a breirat mishpat offence committed before the relevant stage date ("הוראות חוק זה לא יחולו לגבי עבירה של ברירת משפט ... שעבר אדם ערב יום התחילה"); those offences stay on the Criminal Procedure Law / Traffic Ordinance track as it stood before, which means bakasha le-bitul and bakasha le-hishafet, not hasagah and arar. So a 1,000 NIS ticket for an offence committed in May 2026 is still criminal-track (its band only crossed over on 8 August 2026), while the same ticket for an offence in September 2026 is administrative. Always ask for the offence date before routing the user.
+  **The date that decides the track is the OFFENCE date, not today's date.** Under the Law's transitional provision, it does not apply to a breirat mishpat offence committed before the relevant stage date ("הוראות חוק זה לא יחולו לגבי עבירה של ברירת משפט ... שעבר אדם ערב יום התחילה"); those offences keep the bakasha le-bitul and bakasha le-hishafet, not hasagah and arar. So a 1,000 NIS offence in May 2026 is criminal-track, and the same offence in September 2026 is administrative. For an offence on 8 August itself, follow the track on the notice.
 
   On the administrative track the two steps are renamed and re-timed:
-  - **hasagah (השגה)** to the competent authority, within **30 days** of service (s.8(a)). If the ground is that the violation was not committed by you (Traffic Ordinance s.27B), the window is **90 days**. The authority must decide within 45 days (s.8(c)).
-  - **arar (ערר)** to the traffic tribunal, within **90 days** of service, or within **30 days** of the decision on a hasagah (s.19(b)). Filing an arar bars a later hasagah on the same decision (s.8(d)).
+  - **hasagah (השגה)** within **30 days** of service (s.8(a)), at the address or form on the notice: a police fine to the Driver Inquiries Center, a municipal one to the municipality. If the ground is that the violation was not committed by you (Traffic Ordinance s.27B), the window is **90 days**. The authority must decide within 45 days, but a late decision does not cancel the fine. After a refusal, payment is due 30 days from the day the decision was given, even if that is before day 90 (s.8(c)).
+  - **arar (ערר)** to the traffic tribunal, within **90 days** of service, or within **30 days** of service of the decision on a hasagah (s.19(b)). Filing an arar bars a later hasagah on the same decision (s.8(d)). It is filed only online, at https://unicourt.justice.gov.il/ (helpline *2317), not with the municipality, the police or a court. Attach the ticket, an ID photo and the documents or affidavit that support the facts. **Put in every fact, ground and document now:** the tribunal may refuse to hear what was left out (tribunal regulation 16).
+  - **Summer recess:** days from 21 July to 5 September are not counted for the arar deadline unless the tribunal orders otherwise (tribunal regulations 30, 32). Aim for the calendar date anyway, and never extend the hasagah or payment date this way.
+  - **What the tribunal can do (s.22):** confirm, change or cancel the decision, return it to the authority, or spread the payment. It cannot change the set amount of a violation, but it can find a different violation, which may change the amount and the points. Details: `references/appeal-grounds.md`.
+  - **Appeal of the tribunal's final decision:** within **60 days** (count from the date of the decision to be safe), to the traffic magistrates' court, or for a municipal fine to the local-affairs court, or the magistrates' court where there is none (s.24; appeal regulation 4). For the other decisions listed in s.24(b): leave to appeal, 30 days, counted the same way. An appeal does not postpone payment unless the court orders it (s.24(d)). gov.il lists no fee, but the notice of appeal must state the court fee or the exemption relied on (appeal regulation 5(b)(9)).
 
-  You may represent yourself or hire a traffic lawyer (orech din letnu'a).
-- **Online submission:** the national Driver Inquiries Center (מפנ"א) service is run by **Israel Police**, not the Ministry of Transport, at `gov.il/he/service/drivers_inquiries_forms` ("פנייה למרכז פניות נהגים ארצי"). It takes the report number, the purpose of the request, and supporting documents. There is no service called "Tzav HaTzav"; earlier versions of this skill invented that name and an `objection_traffic_offense` URL that does not exist.
-- **Plea bargain (hasdarei to'en):** Some offenses allow negotiating a reduced fine or fewer points through the prosecution
+- **Online submission for police fines:** the national Driver Inquiries Center (מפנ"א) service is run by **Israel Police**, not the Ministry of Transport, at `gov.il/he/service/drivers_inquiries_forms` ("פנייה למרכז פניות נהגים ארצי").
+- **Plea bargain (hesder ti'un):** Criminal track only: some cases allow negotiating a reduced fine or fewer points with the prosecution
 
 **Bus-lane fines (nat"z, נת"צ) are their own track. Do not treat them as parking tickets.**
 
-Driving in a public-transport lane is not a parking offence, even though the ticket often arrives from the municipality. Getting this wrong sends the user down the parking route and burns the deadline.
-
 | Question | Answer |
 |---|---|
-| What is the offence? | Failure to obey signs 501 / 503 (public-transport lane) under Traffic Regulation 22(a). Sign 503 marks the lane; sign 501 states who may use it. Where no 501 is posted, only public-service vehicles may drive in it. |
-| Statutory fine | **500 NIS** (First Schedule to the Administrative Traffic Violations Law, item 24). Press reports of higher figures usually describe aggravating circumstances or a different offence. |
+| What is the offence? | Failure to obey signs 501 / 503 (public-transport lane) under Traffic Regulation 22(a). Sign 503 marks the lane; sign 501 states who may use it. By law the lane is closed except to a local train, bus or taxi, a vehicle turning as the sign marks, and other vehicles the sign names (Traffic Ordinance s.27A1), plus the exemptions below. |
+| Statutory fine | **500 NIS** (First Schedule to the Administrative Traffic Violations Law, item 24). It can lawfully be higher: see gotcha 4. |
 | Who enforces it? | Usually a **local authority**, not the police, via fixed cameras. The camera power is Traffic Ordinance s.27A1, and the enforcing municipal employee is a "mefake'ach" under s.28(b) of the Administrative Traffic Violations Law. |
-| Which track? | At 500 NIS and not a Regulation 54 offence, it entered the **administrative track in stage 1 (8 February 2026)**. So: **hasagah then arar, and there is no request to be tried.** |
-| Can it be converted to a warning? | **Not on the administrative track.** For an offence committed BEFORE it crossed over, see the warning subsection below. |
+| Which track? | At 500 NIS and not a Regulation 54 offence, it entered the **administrative track in stage 1 (8 February 2026)**. So for offences from that date: **hasagah then arar, and there is no request to be tried.** An earlier offence is criminal-track. |
 
-**Time limits on ISSUING the ticket, the ground most often missed.** These bite hardest on exactly
-the camera tickets that arrive months late:
+**Time limits on ISSUING the ticket:**
 
-| Situation | Limit on serving a fine notice | Source |
+| Situation | Limit on the notice, or on starting the case | Source |
 |---|---|---|
-| Camera-based traffic offence under Traffic Ordinance s.27A or s.27A1 (this includes nat"z cameras) | **4 months** from the offence | s.225A(a1)(1) CPL |
-| Fine offence generally | **1 year** from the offence | s.225A(a) CPL |
-| Owner proved they were not liable under s.27B, so the actual driver is pursued | 1 year from the offence, or 3 months from that proof, whichever is later, capped at 2 years | s.225A(a2) CPL |
+| Camera-based traffic offence under Traffic Ordinance s.27A or s.27A1 (this includes nat"z cameras) | **4 months** from the offence, tested by when the notice was **sent** | s.225A(a1)(1) CPL; administrative track: s.6(b)(1) of its Law |
+| Fine offence generally | **1 year** from the offence, tested by service on the criminal track and by sending on the administrative track | s.225A(a) CPL; s.6(a) |
+| Actual driver pursued after the owner proved they were not liable | Other limits: `references/appeal-grounds.md`, "Notice sent late" | s.225A CPL; s.6 |
 
-If the notice was served outside these windows, say so first: it disposes of the ticket without
-argument about signage. Always ask when the offence occurred AND when the notice was served.
+If the notice missed these windows, tell the user: it may be a ground to cancel the ticket. Always ask when the offence occurred AND when the notice was sent and served.
 
-Grounds that actually work on a nat"z ticket are substantive, not discretionary: missing, contradictory or unclear signage; faded lane markings; a lane marked as public-transport that also carries a turn arrow permitting all vehicles to turn (a recurring complaint in Tel Aviv); a defect in the notice or in the image; or transferring liability to the actual driver. Check these first, because each disposes of the ticket
-outright: whether the vehicle was permitted in the lane at all (sign 501 commonly permits taxis, and
-motorcycles in some cities), whether the lane was in force at that hour, and whether this was lawful
-use rather than a violation (sign 503 permits "רכב הפונה בצומת הקרוב"). Full list with sources:
-`references/appeal-grounds.md`, "Bus-lane (nat"z) grounds".
+Grounds to check on a nat"z ticket. **Ask first for the photo:** the notice must attach it or say how to get it (administrative Law s.4(b)), it must show the relevant sign (Traffic Ordinance s.27A1(d)), and the recipient may view and copy the file, on request within two years of service (s.36 of that Law).
 
-**"Convert it to a warning" (hamara le-azhara) -- know where this does NOT apply.**
+- **Was the vehicle allowed in the lane?** Taxis, sign 501 permissions, rescue and security vehicles (s.71A2), or a **disabled tag of the Ninth Schedule type** (matching sign 437; Traffic Ordinance s.71A1). Not every disabled permit is this type.
+- The hours of the lane, lawful use, signage, and defects in the notice or image.
 
-Converting a fine to a warning is a **police discretionary practice** for breirot mishpat, requested through the Driver Inquiries Center (מפנ"א). It is a discretion, never an entitlement. Where it does and does not exist:
+Full conditions: `references/appeal-grounds.md`, "Bus-lane (nat"z) grounds".
 
-| Track | Warning available? |
-|---|---|
-| Criminal track (breirat mishpat: offence committed before its band crossed over) | Yes, as a discretionary practice. The statutory hook for dropping the case is s.229(c) CPL, which lets a prosecutor cancel a fine notice where "נסיבות העניין בכללותן אינן מתאימות להמשך קיום ההליכים". |
-| Administrative track | No. The Administrative Traffic Violations Law does not contain the word "azhara" at all; its remedies are hasagah and arar. |
-| Municipal parking | No warning tier. The municipality either cancels the ticket or does not. |
-
-Because the track is fixed by the OFFENCE date, a nat"z or other municipal ticket for an offence
-committed before its band crossed over is still criminal-track, so the request is not pointless there.
-Deemed conviction and collection run for months, so such tickets are still live. Establish the offence
-date before telling a user the route is closed to them.
-
-Do NOT state numeric eligibility criteria (years of licence held, years since the last conviction). Published law-firm summaries disagree with each other on these numbers and no authoritative public source sets them out, so quoting one would be fabrication. Describe the mechanism qualitatively, say it is discretionary, and route the user to מפנ"א.
-
-**Bakasha le-bitul vs. bakasha le-hishafet vs. ercaa (don't conflate these):**
-
-| Step | Hebrew | What it is | When to use |
-|---|---|---|---|
-| 1. Cancellation request | בקשה לביטול | Administrative review by the prosecutor or municipality | First step. Submit within 30 days. No court fee. |
-| 2. Court hearing request | בקשה להישפט | Moves the case to traffic court (or municipal court for parking) | After a cancellation is rejected (within 30 days of rejection), or directly within 90 days of receipt. No agra for filing the request itself. |
-| 3. Appeal of verdict | ערעור (ercaa) | Appeal a court conviction or sentence to the district court | Only AFTER a court hearing produced a verdict you want to overturn. Agra applies; check `court.gov.il` for current rates. |
+**Asking for a warning instead of a fine (hamara le-azhara).** On the criminal track it is a discretionary decision, never an entitlement, and it is asked for in the cancellation request. The administrative Law does not mention a warning; its remedies are hasagah and arar. Before drafting, read `references/appeal-grounds.md`, "Asking for a warning". Do NOT state numeric eligibility criteria from memory.
 
 ### Step 6: Point System Impact (Shitat HaNikud)
 
@@ -260,118 +225,75 @@ When the fine is a traffic violation, calculate the point impact:
 | 36+ | 3-month licence suspension; the Licensing Authority renews the licence at the end of the period (reg. 549(c)) |
 | **72+**, OR 36+ again within 6 years of the last offence that caused a 549(c) suspension | 9-month suspension, renewed only after medical examinations by the authorised physician and the tests under regs. 202-210 (reg. 549(d)) |
 
-Three things this table is deliberately precise about, because the common write-ups get them wrong:
+- **The 36+ tier carries no theory test.** There is no "warning letter" tier and no "theory re-test at 34-36" tier.
 
-- **The 36+ tier carries no theory test.** Reg. 549(c) imposes the suspension and provides for renewal at the end of it, nothing more. Do not tell a user they must re-qualify at this tier.
-- **The 9-month tier has two independent triggers**, and the 72-point one is usually omitted: a driver reaching 72+ valid points hits it directly, without any prior suspension.
-- Measures are cumulative (reg. 549(e)), the same measure is not imposed twice for the same points (reg. 549(f)), and a repeat of the same training cannot be required before a year has passed (reg. 549(b1)).
+**A notice about points has its own deadlines** (full list: `references/fine-types.md`, "Points notices"):
+- **Suspension:** the driver may write to the Licensing Authority within **30 days** of being notified (count from the first day they learned of it) asking to be heard, and that postpones the measure (reg. 551(b)).
+- **Course and test:** within six months of service of the notice. One postponement on request, made in that time: six months **from the day the Licensing Authority received the request**, not added to the first six. Confirm the new date with the Authority (reg. 551(a), (a2)). If not done, the licence may be suspended until it is (reg. 551(e)).
 
-There is no "warning letter" tier and no standalone "theory re-test at 34-36" tier.
+**Point validity:** 2 years from the **offence date** (reg. 547(b)), or 4 years where 22 points or more accumulated within less than two years (reg. 547(c)). From 21.5.2027 it is 1 year for offences of up to 6 points. Points stay until any required measure is completed, and lapsed points can count again. Details: the same file, "Point validity".
 
-**Point validity clock.** Points run from the **offence date**. The base period is **2 years** (reg. 547(b)). It becomes **4 years** where a driver accumulated **22 points or more within less than two years** (reg. 547(c)) - the trigger is 22 within a short window, not "more than 20". From **21.5.2027** the base period splits: 1 year for offences carrying up to 6 points, 2 years for 8 or more (reg. 547(b)(1)-(2)). Expiry is ALSO conditioned on completing any required measures (course/test/suspension): if the driver has not completed the imposed measure, the points (and the obligation) do not lapse when the clock runs out. So both conditions must be met, the validity window elapsed AND the required measures completed.
-
-**Common violation point values:**
-
-| Violation | Points | Regulation |
-|-----------|--------|-----------|
-| Running a red light | 10 | 22(a) |
-| Speeding 21-30 km/h over limit (urban) | 8 | 54(a) |
-| Speeding 31-40 km/h over limit (urban) | 10 | 54(a) |
-| Using mobile phone while driving, not hands-free | 8 if the offence was before 20.8.2026, 10 from 20.8.2026 | 28(b)(1)(a) |
-| Driver not wearing seatbelt | 6 | 83a(b) |
-| Passenger not wearing seatbelt | 2 | 83b(a) |
-| Illegal overtaking | 4-10, depending on the specific offence | 47 |
-
-Point values are read from the Ministry of Transport's offence-code table
-([tavlat simlei averot](https://data.gov.il/he/datasets/ministry_of_transport/tavlat-simlei-averot)),
-which is the authoritative list and carries a points column per offence code. Overtaking spans
-the widest band: overtaking on the right is 4, overtaking before a crossing is 6, in poor
-visibility 8, and crossing a solid line or when the road is not clear is 10. Ask which one the
-notice actually cites rather than assuming.
-
-**This table deliberately does not list fine amounts.** Amounts are set by ministerial order,
-are index-linked, and differ between the police track and municipal parking, so any figure
-written here would be wrong for some readers and stale for the rest. Read the amount off the
-user's own notice, which is authoritative for their case. This is the same rule as Gotcha 4
-below.
+**Point values of common violations** are in `references/fine-types.md`, from the Sixth Schedule to the Traffic Regulations. Take the exact offence and date from the notice (using a phone while driving, not hands-free, is 8 points before 20.8.2026 and 10 from that date).
 
 ## Gotchas
 
-1. **Municipal vs. police fines are different legal regimes.** Parking tickets from a municipal inspector (paqach) follow the municipal objection route (bakasha le-bitul to the municipality, and a request to be tried if it is rejected); the online traffic tribunal has no jurisdiction over municipal parking tickets. Traffic fines from police or cameras are **breirot mishpat** on the criminal-procedure track. The 30-day / 90-day mechanics in Step 2 mirror each other in practice, but the two tracks rest on different statutes, so a parking case that reaches court goes to the administrative-affairs track, not the traffic court. Mixing up the appeal route wastes the deadline.
+1. **Municipal vs. police fines are different legal regimes.** Municipal parking tickets go to the municipality, and in court to the local-affairs court, not the traffic court. Police and camera fines are **breirot mishpat** on the criminal track, unless the offence date puts them on the administrative track (Step 5).
 
-2. **The 30-day and 90-day deadlines are from receipt date, not violation date.** For mailed notices, receipt date is presumed to be a few days after mailing. If the user says "I got a fine from 2 months ago," clarify when they actually received the notice.
+2. **The 30-day and 90-day deadlines are from receipt date, not violation date.** Registered mail counts as served 15 days after mailing, or on arrival if that is earlier, unless the addressee proves they did not receive it for reasons outside their control and not because they avoided it (then the days may not have started). On the administrative track service can also be digital or by hand, and the days run from that. Ask when they actually received it.
 
-3. **Owner liability (achrayut ba'alim) is the default for camera fines.** The registered vehicle owner receives camera fines regardless of who was driving. The owner can transfer liability by submitting a statutory declaration (tatzir) naming the actual driver within 90 days.
+3. **Owner liability (achrayut ba'alim) is the default for camera fines.** To transfer it, see "I got a camera fine" under Troubleshooting.
 
-4. **Do NOT fabricate fine amounts.** Israeli fine amounts change by ministerial order and vary by municipality for parking violations. Always advise users to check the amount on their actual fine notice rather than relying on fixed numbers. The amounts in this skill are approximate guidelines.
+4. **Do NOT fabricate fine amounts.** They are set by ministerial order: check the notice. For non-parking tickets, a vehicle registered to a company pays **four times** the amount on either track, unless liability passes to a non-company under s.27B (Traffic Ordinance s.30(c); s.3(b) of the administrative Law). On the administrative track a fine of 500 NIS or more is also **doubled** after three earlier qualifying violations within three years, car-rental companies excluded (s.3(c)).
 
-5. **Appeals are municipality-specific.** Each Israeli municipality has its own appeal form, portal, and process. Do not assume Tel Aviv's process works for Jerusalem or Haifa. Always direct the user to their specific municipality's website.
+5. **Forms differ by municipality.**
 
-6. **Hotza'a Lapoal (collection enforcement) typically triggers after roughly 12 months unpaid**, when the Centre for Collection of Fines (Merkaz Geviya / CEC, part of the Ministry of Justice) opens an execution file. Once that happens, ignoring the file leads to bank-account / wage seizure, license suspension, and travel block. To oppose execution, file a **התנגדות לביצוע (objection to execution)** within 30 days of being served. To negotiate, contact the CEC directly to set up a payment plan (haseder tashlumim). At this stage the original cancellation / court-hearing windows are closed; only "justified-delay" exceptions (איחור מוצדק) can reopen the underlying fine.
+6. **Unpaid police fines go to the Fines Collection Center (CEC)**, which must first send a payment demand and can then collect under the Tax Collection Ordinance, for example by attachments. The user can ask the CEC for a payment plan (hesder tashlumim) and for a waiver of interest and late additions where there were reasonable causes or special personal circumstances (s.5C of its Law). An unpaid municipal fine (parking or nat"z) is owed to the municipality and collected under the same Ordinance. For an old fine, see "Old unpaid fines" in `references/fine-types.md`.
 
-7. **Court fees (agra):** filing a בקשה להישפט or a בקשה לביטול itself does not carry an agra (filing is free). An agra applies only at the ercaa stage if you appeal a conviction. Exact 2026 amounts vary; check `court.gov.il` for current rates rather than quoting a number.
+7. **Transferring a ticket to the driver can close before day 90.** Tel Aviv-Yafo (parking, nat"z) and Jerusalem (parking) accept it within 90 days of receipt and no later than the last payment date on the ticket. Use the earlier date. In other cities, check with the municipality.
 
 ## Examples
 
-### End-to-end: parking fine on a red-and-white curb with a fallen sign
+### Disabled-permit holder ticketed at a no-parking sign
 
-User received a 250 NIS parking ticket yesterday for parking near a red-and-white painted curb. The user has a phone photo showing the "no parking" pole lying flat on the sidewalk at the time of the violation.
-
-1. **Identify fine type.** Issued by a municipal pakach -> parking fine (knasa chanaya). Appeal goes to the municipality, not the police.
-2. **Check deadline.** Day 1 of 30: cancellation window (bakasha le-bitul) is wide open. 90-day court window also open.
-3. **Choose route.** Strongest first step is a bakasha le-bitul to the municipality with the photo evidence. Going straight to court (bakasha le-hishafet) is overkill at this stage.
-4. **Cite legal basis.** Israeli traffic signage rules require visible signage at the point of enforcement. A toppled sign creates a reasonable defence of "missing or obscured signage" (שלט חסר / שלט מוסתר) under the general signage requirements in the Traffic Regulations (Takanot HaTetzu'ah). Don't fabricate a specific clause number; just frame it as "the sign was not visible at the time of the violation, contrary to the signage requirements of the Traffic Regulations."
-5. **Draft the letter.** Use the parking-fine template in Step 4. Fill in fine number, plate, date, location, attach the photo plus a timestamp (EXIF if available), state the ground in one paragraph, sign and date.
-6. **Submit.** Upload via the municipal online portal (e.g. `tel-aviv.gov.il` Resident Portal). Keep the submission confirmation number. If no answer in 90 days, the municipality is required to either cancel the fine or notify the user that it stands.
-7. **If rejected:** within 30 days of the rejection letter, file a בקשה להישפט to move the case to municipal/local-affairs court.
+The user has a valid disabled parking permit and a 250 NIS ticket from a municipal inspector, issued yesterday. Municipal parking, so criminal track: day 1 of both windows. The permit helps only if every condition in Disabled Parking Law s.2(a) is met and the place is not listed in s.3. Before drafting, work through `references/appeal-grounds.md`, "Worked example".
 
 ## Reference Links
 
 | Link | What it is |
 |---|---|
-| gov.il/he/service/drivers_inquiries_forms | Israel Police, national Driver Inquiries Center (מפנ"א) request service. Verified 2026-08-13. Shows 403 to scripted clients; loads normally in a browser. |
-| gov.il/he/service/police_fine_payment | Police fine payment service. Same WAF behaviour as above. |
-| www.court.gov.il | Israeli courts directory (find your local traffic court / שלום מקומי court). Use the `www.` host; the bare `court.gov.il` does not resolve cleanly. Verified 2026-08-13: the host resets scripted connections and did not load in a headless browser either, so treat it as human-browser-only and do not report it as down to the user without checking yourself. |
-| gov.il (search "משרד התחבורה") | Ministry of Transport content now lives under gov.il; the legacy `mot.gov.il` host is deprecated. |
-| kolzchut.org.il (search "שיטת הניקוד בעבירות תנועה") | Canonical citizens-rights write-up of the penalty-point scheme. |
-| nevo.co.il (search "פקודת התעבורה") | Free public mirror of the Traffic Ordinance and Criminal Procedure (Traffic Offences) regulations. |
+| gov.il/he/service/drivers_inquiries_forms | Israel Police, Driver Inquiries Center (מפנ"א). |
+| gov.il/he/service/police_fine_payment | Police fine payment. |
 
 ## Bundled Resources
 
-### references/
+- `references/appeal-grounds.md` -- Grounds
+- `references/fine-types.md` -- Codes, amounts, points notices
+- `references/letter-templates.md` -- Hebrew drafts
 
-- `appeal-grounds.md` -- Comprehensive list of valid appeal grounds with legal basis
-- `fine-types.md` -- Israeli fine categories, violation codes, and amount ranges
-
-### scripts/
-
-- `deadline-calculator.py` -- Calculate remaining days in appeal window based on fine date
+- `scripts/deadline-calculator.py` -- Days left
 
 ## Troubleshooting
 
 ### "My fine grew because I missed a deadline"
 
-The "fine doubles after 30 days" framing is incorrect. The rule depends on which track the fine is on:
+It was not doubled. The addition is a single **30% of the unpaid fine**, plus shekel interest and late-payment charges, on both tracks. The payment dates, and what prevents it: "Not paying" in Step 5.
 
-- **Administrative track** (Administrative Traffic Violations Law): the late-payment addition (tosefet pigur) is **30% of the unpaid fine**, a single addition, per s.10(b)(1), plus shekel interest and late-payment charges under s.10(b)(2). It attaches after the payment date in s.8(c) / 9(a) / 19(d), not at day 30.
-- **Criminal track** (breirot mishpat not moved across): additions under s.229(b) CPL and s.67 of the Penal Law, with a written waiver request under s.229(f)-(g). Details in `references/fine-types.md`.
-- Either way: possible collection fees, vehicle-registration block (ikuv rishum), and enforcement via Hotza'a Lapo'al.
+**Asking in writing to waive the addition:**
+- **Criminal track, parking included:** the prosecutor at the authority on the ticket, for reasonable causes or special personal circumstances, with an affidavit (s.229(f)-(g) CPL).
+- **Administrative track, municipal fine (for example nat"z):** the municipality, where the cause was beyond the person's control or a malfunction of a state or municipal authority (s.10(c)-(d)).
+- **Police fine, either track:** the Fines Collection Center (Gotcha 6).
 
-**Waiver of the surcharge on municipal fines (worth asking for, and widely unknown).** For a fine imposed by a municipal inspector under s.28 (this includes nat"z camera fines), s.10(c) lets the competent authority exempt the person from the late-payment addition, in whole or in part, where the failure to pay on time was for a reason beyond their control, or where the surcharge arose from a malfunction of a state or municipal authority. The request must be in writing (s.10(d)).
-
-If still within the 30-day cancellation window or 90-day court window, file the appropriate request immediately.
-
-After the windows close, a late request to be tried is still possible in limited cases (s.229(h2), s.230, s.229(e) CPL). See `references/fine-types.md`.
+After the windows close, act at once: late filing is possible in limited cases. Criminal track: a late request to be tried goes to the court, not to the authority (Step 2). Administrative track: "Late filing" in `references/appeal-grounds.md`.
 
 ### "I got a camera fine but I wasn't driving"
-The vehicle owner must submit a statutory declaration (tatzir) identifying the actual driver. This transfers liability. The declaration must be submitted within 90 days and include the other driver's full name and ID number.
+Within 90 days of service, the owner must prove who drove or to whom they handed the car (Traffic Ordinance s.27B), on the form or declaration (tatzir) the authority asks for. It must be true. A municipality may close transfers earlier (Gotcha 7). The owner is also not liable if it is proved that the car was taken without their knowledge and consent: file that within 30 days to be safe.
+
+A driver or renter who receives a transferred ticket has their own days from its service, and a holder who had passed the car on can prove that too (s.27B(c)). For a rental car, Tel Aviv-Yafo asks for the rental contract.
 
 ### "I want to go to court over a parking fine"
-A municipal parking ticket is a **breirat kenas under the Criminal Procedure Law**, not an
-administrative-affairs matter. The first step is a בקשה לביטול to the municipality. If that is
-rejected, the next step is a **בקשה להישפט**, which moves the case to בית משפט לעניינים מקומיים as a
-criminal-procedure hearing. It is NOT an erur minhali to an administrative-affairs court. For small fines this is often not cost-effective, but the route
-is the one above.
+File a **בקשה להישפט** with the municipality, not the court, directly or after a refused בקשה לביטול (a late one goes to the court, Step 2). It moves the case to בית משפט לעניינים מקומיים. On conviction the fine can be higher, and is not lower without special circumstances (s.230 CPL).
+
+**Missing the hearing:** unless a lawyer appeared for them, the user is treated as admitting the facts and may be judged in their absence (s.240(a) CPL). A request to cancel the verdict goes to the court that gave it, within 30 days of its service, and needs a justified reason for the absence or a miscarriage of justice; a later request can be heard only if the prosecutor consents (s.130(h)). Separately, the verdict can be appealed within 45 days of its service (Step 5). At the traffic tribunal, a request to cancel the decision is due within only **7 days, counted from the day of the decision** to be safe. The tribunal may extend this for special reasons. Both tribunal requests are made in writing, with an affidavit if they raise facts (tribunal regulations 22, 35). Details: `references/appeal-grounds.md`.
 
 ### "How much does a traffic lawyer cost?"
-Traffic-lawyer fees are not published and vary widely by severity and by firm, so get a quote before deciding rather than working from a figure. The decision rule matters more than the price: for a low-value fine carrying few or no points, self-representation is usually the better trade, while a fine carrying 10 points, or any real risk of licence suspension, is where representation starts to pay for itself.
+Fees vary: get a quote and compare it with the fine, the points and what a conviction would mean. Where the stakes are high, such as 10 points or a risk of licence suspension, it is especially important to consult a traffic lawyer before paying or filing, and early: the deadlines keep running.
